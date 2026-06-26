@@ -1,0 +1,22 @@
+
+services:
+  mongo:
+    image: mongo:6
+    container_name: pina-mongo
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+
+  backend:
+    build: .
+    container_name: pina-backend
+    ports:
+      - "5000:4000"
+    env_file:
+      - .env.docker
+    depends_on:
+      - mongo
+
+volumes:
+  mongo_data:
