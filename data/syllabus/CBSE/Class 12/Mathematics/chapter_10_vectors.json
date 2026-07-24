@@ -1,0 +1,723 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 4,
+    "unit_name": "Vectors and Three-dimensional Geometry",
+    "chapter_number": 10,
+    "chapter_name": "Vectors",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "vectors-and-scalars",
+      "title": "Vectors and Scalars"
+    },
+    {
+      "id": "magnitude-and-direction",
+      "title": "Magnitude and Direction"
+    },
+    {
+      "id": "direction-cosines-and-direction-ratios",
+      "title": "Direction Cosines and Direction Ratios"
+    },
+    {
+      "id": "types-of-vectors",
+      "title": "Types of Vectors"
+    },
+    {
+      "id": "position-vector",
+      "title": "Position Vector"
+    },
+    {
+      "id": "components-of-a-vector",
+      "title": "Components of a Vector"
+    },
+    {
+      "id": "addition-of-vectors",
+      "title": "Addition of Vectors"
+    },
+    {
+      "id": "multiplication-by-scalar",
+      "title": "Multiplication by Scalar"
+    },
+    {
+      "id": "section-formula",
+      "title": "Section Formula"
+    },
+    {
+      "id": "scalar-(dot)-product",
+      "title": "Scalar (Dot) Product"
+    },
+    {
+      "id": "vector-(cross)-product",
+      "title": "Vector (Cross) Product"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Vectors and scalars",
+      "Magnitude and direction",
+      "Direction cosines and direction ratios",
+      "Types of vectors",
+      "Position vector",
+      "Components of a vector",
+      "Addition of vectors",
+      "Multiplication by scalar",
+      "Section formula",
+      "Scalar (dot) product",
+      "Vector (cross) product"
+    ],
+    "learning_objectives": [
+      {
+        "objective": "Understand the fundamental concepts of vectors and scalars."
+      },
+      {
+        "objective": "Learn to calculate magnitude and direction of vectors."
+      },
+      {
+        "objective": "Comprehend direction cosines and direction ratios."
+      },
+      {
+        "objective": "Classify different types of vectors."
+      },
+      {
+        "objective": "Use position vectors in coordinate geometry."
+      },
+      {
+        "objective": "Break down vectors into their components."
+      },
+      {
+        "objective": "Perform vector addition and scalar multiplication."
+      },
+      {
+        "objective": "Apply section formula in vector context."
+      },
+      {
+        "objective": "Compute scalar (dot) product of vectors."
+      },
+      {
+        "objective": "Evaluate vector (cross) product of vectors."
+      }
+    ],
+    "key_concepts": [
+      {
+        "title": "Vectors and Scalars",
+        "explanation": "A vector is a quantity having both magnitude and direction, represented geometrically as a directed line segment. A scalar is a quantity with only magnitude, no direction."
+      },
+      {
+        "title": "Magnitude and Direction",
+        "explanation": "Magnitude is the length of the vector, denoted as |a|. Direction is the orientation of the vector in space, often described using angles with coordinate axes."
+      },
+      {
+        "title": "Direction Cosines and Direction Ratios",
+        "explanation": "Direction cosines are the cosines of angles a vector makes with the positive x, y, and z axes. Direction ratios are proportional to direction cosines."
+      },
+      {
+        "title": "Types of Vectors",
+        "explanation": "Vectors can be classified as zero vector, unit vector, equal vectors, negative of a vector, collinear vectors, coplanar vectors, and position vectors."
+      },
+      {
+        "title": "Position Vector",
+        "explanation": "A position vector represents the position of a point in space relative to the origin, denoted as \\vec{OP} where O is the origin and P is the point."
+      },
+      {
+        "title": "Components of a Vector",
+        "explanation": "A vector in three-dimensional space can be expressed as the sum of its components along the x, y, and z axes: \\vec{a} = a_x\\hat{i} + a_y\\hat{j} + a_z\\hat{k}."
+      },
+      {
+        "title": "Addition of Vectors",
+        "explanation": "Vector addition follows the triangle law or parallelogram law, resulting in a new vector that represents the combined effect of the original vectors."
+      },
+      {
+        "title": "Multiplication by Scalar",
+        "explanation": "Multiplying a vector by a scalar changes its magnitude but not its direction (unless the scalar is negative, which reverses direction)."
+      },
+      {
+        "title": "Section Formula",
+        "explanation": "The section formula helps find the position vector of a point dividing a line segment internally or externally in a given ratio."
+      },
+      {
+        "title": "Scalar (Dot) Product",
+        "explanation": "The dot product of two vectors is a scalar quantity equal to the product of their magnitudes and the cosine of the angle between them."
+      },
+      {
+        "title": "Vector (Cross) Product",
+        "explanation": "The cross product of two vectors is a vector perpendicular to both, with magnitude equal to the product of their magnitudes and the sine of the angle between them."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Vectors and Scalars",
+        "content": "In physics and mathematics, quantities are categorized as vectors or scalars. Scalars include quantities like mass, temperature, and time that have only magnitude. Vectors include quantities like force, velocity, and displacement that have both magnitude and direction. A vector is typically represented as \\vec{a} or \\textbf{a}, with its magnitude denoted as |\\vec{a}| or simply a.",
+        "important_points": [
+          "Scalars have only magnitude",
+          "Vectors have both magnitude and direction",
+          "Vectors are represented graphically by directed line segments"
+        ]
+      },
+      {
+        "section_title": "Magnitude and Direction",
+        "content": "The magnitude of a vector \\vec{a} = a_x\\hat{i} + a_y\\hat{j} + a_z\\hat{k} is calculated as |\\vec{a}| = \\sqrt{a_x^2 + a_y^2 + a_z^2}. Direction is specified using angles α, β, γ that the vector makes with the positive x, y, and z axes respectively.",
+        "important_points": [
+          "Magnitude is always non-negative",
+          "Direction angles satisfy cos²α + cos²β + cos²γ = 1",
+          "Direction is independent of the vector's position in space"
+        ]
+      },
+      {
+        "section_title": "Direction Cosines and Direction Ratios",
+        "content": "For a vector \\vec{a}, direction cosines are l = cosα, m = cosβ, n = cosγ where α, β, γ are angles with x, y, z axes. Direction ratios are proportional to direction cosines and can be written as a:b:c = l:m:n.",
+        "important_points": [
+          "Direction cosines uniquely determine direction",
+          "Direction ratios are not unique",
+          "l² + m² + n² = 1"
+        ]
+      },
+      {
+        "section_title": "Types of Vectors",
+        "content": "Zero vector has zero magnitude and arbitrary direction. Unit vector has magnitude 1. Equal vectors have same magnitude and direction. Negative of a vector has same magnitude but opposite direction. Collinear vectors are parallel to the same line. Coplanar vectors lie in the same plane. Position vector locates a point relative to origin.",
+        "important_points": [
+          "Zero vector is denoted as \\vec{0}",
+          "Unit vector in direction of \\vec{a} is \\hat{a} = \\vec{a}/|\\vec{a}|",
+          "Collinear vectors are scalar multiples of each other"
+        ]
+      },
+      {
+        "section_title": "Position Vector",
+        "content": "The position vector of point P(x,y,z) is \\vec{OP} = x\\hat{i} + y\\hat{j} + z\\hat{k}. It represents the vector from origin O to point P. The magnitude gives the distance of P from origin.",
+        "important_points": [
+          "Position vector depends on coordinate system",
+          "Magnitude of position vector is distance from origin",
+          "Used to locate points in space"
+        ]
+      },
+      {
+        "section_title": "Components of a Vector",
+        "content": "Any vector \\vec{a} in 3D space can be expressed as \\vec{a} = a_x\\hat{i} + a_y\\hat{j} + a_z\\hat{k}, where a_x, a_y, a_z are components along x, y, z axes. The components can be positive, negative, or zero.",
+        "important_points": [
+          "Components are projections on coordinate axes",
+          "Magnitude |\\vec{a}| = \\sqrt{a_x^2 + a_y^2 + a_z^2}",
+          "Components depend on coordinate system choice"
+        ]
+      },
+      {
+        "section_title": "Addition of Vectors",
+        "content": "Vector addition follows commutative and associative laws. Geometrically, it can be performed using triangle law or parallelogram law. Algebraically, components are added: if \\vec{a} = a_x\\hat{i} + a_y\\hat{j} + a_z\\hat{k} and \\vec{b} = b_x\\hat{i} + b_y\\hat{j} + b_z\\hat{k}, then \\vec{a} + \\vec{b} = (a_x+b_x)\\hat{i} + (a_y+b_y)\\hat{j} + (a_z+b_z)\\hat{k}.",
+        "important_points": [
+          "Addition is commutative: \\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}",
+          "Addition is associative: \\vec{a} + (\\vec{b} + \\vec{c}) = (\\vec{a} + \\vec{b}) + \\vec{c}",
+          "Resultant vector represents combined effect"
+        ]
+      },
+      {
+        "section_title": "Multiplication by Scalar",
+        "content": "Multiplying a vector \\vec{a} by a scalar k gives k\\vec{a}, which has magnitude |k| times |\\vec{a}|. If k > 0, direction remains same; if k < 0, direction reverses. Algebraically, k\\vec{a} = k(a_x\\hat{i} + a_y\\hat{j} + a_z\\hat{k}) = ka_x\\hat{i} + ka_y\\hat{j} + ka_z\\hat{k}.",
+        "important_points": [
+          "Scalar multiplication changes magnitude",
+          "Negative scalar reverses direction",
+          "Zero scalar gives zero vector"
+        ]
+      },
+      {
+        "section_title": "Section Formula",
+        "content": "For points A and B with position vectors \\vec{a} and \\vec{b}, the position vector \\vec{r} of point P dividing AB in ratio m:n is \\vec{r} = (n\\vec{a} + m\\vec{b})/(m+n) for internal division. For external division, ratio is negative.",
+        "important_points": [
+          "Internal division: ratio m:n > 0",
+          "External division: ratio m:n < 0",
+          "Special case: midpoint when m:n = 1:1"
+        ]
+      },
+      {
+        "section_title": "Scalar (Dot) Product",
+        "content": "The dot product of vectors \\vec{a} and \\vec{b} is \\vec{a} \\cdot \\vec{b} = |\\vec{a}||\\vec{b}|cosθ = a_xb_x + a_yb_y + a_zb_z, where θ is angle between them. It is commutative and distributive over addition.",
+        "important_points": [
+          "Result is a scalar, not a vector",
+          "Maximum when vectors are parallel (θ=0°)",
+          "Minimum when vectors are antiparallel (θ=180°)",
+          "Zero when vectors are perpendicular (θ=90°)"
+        ]
+      },
+      {
+        "section_title": "Vector (Cross) Product",
+        "content": "The cross product of vectors \\vec{a} and \\vec{b} is \\vec{a} \\times \\vec{b} = |\\vec{a}||\\vec{b}|sinθ \\hat{n}, where θ is angle between them and \\hat{n} is unit vector perpendicular to both. In component form, \\vec{a} \\times \\vec{b} = (a_yb_z - a_zb_y)\\hat{i} - (a_xb_z - a_zb_x)\\hat{j} + (a_xb_y - a_yb_x)\\hat{k}.",
+        "important_points": [
+          "Result is a vector perpendicular to both input vectors",
+          "Magnitude equals area of parallelogram formed by vectors",
+          "Anticommutative: \\vec{a} \\times \\vec{b} = -\\vec{b} \\times \\vec{a}",
+          "Zero when vectors are parallel"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Magnitude of a Vector",
+        "formula": "|\\vec{a}| = \\sqrt{a_x^2 + a_y^2 + a_z^2}",
+        "meaning": "Calculates the length of vector \\vec{a} from its components",
+        "usage": "Used to find distance from origin or between points"
+      },
+      {
+        "formula_name": "Direction Cosines",
+        "formula": "l = a_x/|\\vec{a}|, m = a_y/|\\vec{a}|, n = a_z/|\\vec{a}|",
+        "meaning": "Relates components to angles with coordinate axes",
+        "usage": "Determines orientation of vector in space"
+      },
+      {
+        "formula_name": "Dot Product",
+        "formula": "\\vec{a} \\cdot \\vec{b} = a_xb_x + a_yb_y + a_zb_z = |\\vec{a}||\\vec{b}|cosθ",
+        "meaning": "Measures extent of parallelism between vectors",
+        "usage": "Finds angle between vectors, checks orthogonality"
+      },
+      {
+        "formula_name": "Cross Product",
+        "formula": "\\vec{a} \\times \\vec{b} = (a_yb_z - a_zb_y)\\hat{i} - (a_xb_z - a_zb_x)\\hat{j} + (a_xb_y - a_yb_x)\\hat{k}",
+        "meaning": "Produces vector perpendicular to both input vectors",
+        "usage": "Finds normal vector to plane, calculates area of parallelogram"
+      },
+      {
+        "formula_name": "Section Formula (Internal Division)",
+        "formula": "\\vec{r} = \\frac{n\\vec{a} + m\\vec{b}}{m+n}",
+        "meaning": "Finds position vector of point dividing line segment internally",
+        "usage": "Locates points dividing line segments in given ratio"
+      },
+      {
+        "formula_name": "Section Formula (External Division)",
+        "formula": "\\vec{r} = \\frac{n\\vec{a} - m\\vec{b}}{n-m}",
+        "meaning": "Finds position vector of point dividing line segment externally",
+        "usage": "Locates points outside line segment in given ratio"
+      },
+      {
+        "formula_name": "Unit Vector",
+        "formula": "\\hat{a} = \\frac{\\vec{a}}{|\\vec{a}|}",
+        "meaning": "Converts any vector to unit length",
+        "usage": "Normalizes vectors for direction calculations"
+      },
+      {
+        "formula_name": "Angle Between Vectors",
+        "formula": "cosθ = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}||\\vec{b}|}",
+        "meaning": "Calculates angle between two vectors",
+        "usage": "Determines orientation between vectors"
+      },
+      {
+        "formula_name": "Area of Parallelogram",
+        "formula": "Area = |\\vec{a} \\times \\vec{b}|",
+        "meaning": "Calculates area formed by two vectors",
+        "usage": "Used in geometry and physics applications"
+      },
+      {
+        "formula_name": "Projection of Vector",
+        "formula": "Projection of \\vec{b} on \\vec{a} = \\frac{\\vec{a} \\cdot \\vec{b}}{|\\vec{a}|}",
+        "meaning": "Finds component of one vector along another",
+        "usage": "Used in work calculations and vector decompositions"
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Vector",
+        "definition": "A quantity having both magnitude and direction, represented as directed line segment."
+      },
+      {
+        "term": "Scalar",
+        "definition": "A quantity having only magnitude, no direction."
+      },
+      {
+        "term": "Magnitude",
+        "definition": "The length of a vector, denoted |\\vec{a}|."
+      },
+      {
+        "term": "Direction",
+        "definition": "The orientation of a vector in space, specified by angles with coordinate axes."
+      },
+      {
+        "term": "Direction Cosines",
+        "definition": "Cosines of angles a vector makes with positive x, y, z axes."
+      },
+      {
+        "term": "Direction Ratios",
+        "definition": "Proportional to direction cosines, used to specify vector direction."
+      },
+      {
+        "term": "Zero Vector",
+        "definition": "A vector with zero magnitude and arbitrary direction."
+      },
+      {
+        "term": "Unit Vector",
+        "definition": "A vector with magnitude 1, used to specify direction."
+      },
+      {
+        "term": "Position Vector",
+        "definition": "Vector from origin to a point, representing its position in space."
+      },
+      {
+        "term": "Collinear Vectors",
+        "definition": "Vectors parallel to the same line."
+      },
+      {
+        "term": "Coplanar Vectors",
+        "definition": "Vectors lying in the same plane."
+      },
+      {
+        "term": "Dot Product",
+        "definition": "Scalar product of two vectors, equal to product of magnitudes and cosine of angle between them."
+      },
+      {
+        "term": "Cross Product",
+        "definition": "Vector product of two vectors, producing vector perpendicular to both."
+      },
+      {
+        "term": "Section Formula",
+        "definition": "Formula to find position vector of point dividing line segment in given ratio."
+      },
+      {
+        "term": "Scalar Multiplication",
+        "definition": "Multiplication of vector by scalar, changing its magnitude and possibly direction."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Commutative Property of Addition",
+        "statement": "\\vec{a} + \\vec{b} = \\vec{b} + \\vec{a}",
+        "meaning": "Order of vector addition does not affect result"
+      },
+      {
+        "property_name": "Associative Property of Addition",
+        "statement": "(\\vec{a} + \\vec{b}) + \\vec{c} = \\vec{a} + (\\vec{b} + \\vec{c})",
+        "meaning": "Grouping of vectors in addition does not affect result"
+      },
+      {
+        "property_name": "Additive Identity",
+        "statement": "\\vec{a} + \\vec{0} = \\vec{a}",
+        "meaning": "Adding zero vector leaves vector unchanged"
+      },
+      {
+        "property_name": "Additive Inverse",
+        "statement": "\\vec{a} + (-\\vec{a}) = \\vec{0}",
+        "meaning": "Every vector has an opposite that sums to zero vector"
+      },
+      {
+        "property_name": "Distributive Property of Scalar Multiplication",
+        "statement": "k(\\vec{a} + \\vec{b}) = k\\vec{a} + k\\vec{b}",
+        "meaning": "Scalar multiplication distributes over vector addition"
+      },
+      {
+        "property_name": "Associative Property of Scalar Multiplication",
+        "statement": "(k_1k_2)\\vec{a} = k_1(k_2\\vec{a})",
+        "meaning": "Order of scalar multiplication does not affect result"
+      },
+      {
+        "property_name": "Dot Product Commutativity",
+        "statement": "\\vec{a} \\cdot \\vec{b} = \\vec{b} \\cdot \\vec{a}",
+        "meaning": "Dot product is commutative"
+      },
+      {
+        "property_name": "Dot Product Distributivity",
+        "statement": "\\vec{a} \\cdot (\\vec{b} + \\vec{c}) = \\vec{a} \\cdot \\vec{b} + \\vec{a} \\cdot \\vec{c}",
+        "meaning": "Dot product distributes over vector addition"
+      },
+      {
+        "property_name": "Cross Product Anticommutativity",
+        "statement": "\\vec{a} \\times \\vec{b} = -\\vec{b} \\times \\vec{a}",
+        "meaning": "Cross product is anticommutative"
+      },
+      {
+        "property_name": "Cross Product Distributivity",
+        "statement": "\\vec{a} \\times (\\vec{b} + \\vec{c}) = \\vec{a} \\times \\vec{b} + \\vec{a} \\times \\vec{c}",
+        "meaning": "Cross product distributes over vector addition"
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Finding Direction Cosines",
+        "steps": [
+          "Find components a_x, a_y, a_z of vector",
+          "Calculate magnitude |\\vec{a}| = \\sqrt{a_x^2 + a_y^2 + a_z^2}",
+          "Compute l = a_x/|\\vec{a}|, m = a_y/|\\vec{a}|, n = a_z/|\\vec{a}|"
+        ]
+      },
+      {
+        "method_name": "Vector Addition",
+        "steps": [
+          "Express both vectors in component form",
+          "Add corresponding components",
+          "Write result as vector sum"
+        ]
+      },
+      {
+        "method_name": "Scalar Multiplication",
+        "steps": [
+          "Multiply each component by scalar",
+          "Write result as new vector",
+          "Note direction change if scalar is negative"
+        ]
+      },
+      {
+        "method_name": "Finding Dot Product",
+        "steps": [
+          "Express vectors in component form",
+          "Multiply corresponding components",
+          "Sum the products"
+        ]
+      },
+      {
+        "method_name": "Finding Cross Product",
+        "steps": [
+          "Write vectors in component form",
+          "Apply cross product formula",
+          "Simplify to get resultant vector"
+        ]
+      },
+      {
+        "method_name": "Using Section Formula",
+        "steps": [
+          "Identify position vectors of endpoints",
+          "Determine ratio m:n",
+          "Apply section formula for internal or external division"
+        ]
+      },
+      {
+        "method_name": "Finding Unit Vector",
+        "steps": [
+          "Calculate magnitude of vector",
+          "Divide vector by its magnitude",
+          "Result is unit vector in same direction"
+        ]
+      },
+      {
+        "method_name": "Finding Angle Between Vectors",
+        "steps": [
+          "Calculate dot product of vectors",
+          "Find magnitudes of both vectors",
+          "Use cosθ = (\\vec{a}\\cdot\\vec{b})/(|\\vec{a}||\\vec{b}|)",
+          "Take inverse cosine to find angle"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Finding Direction Cosines",
+        "explanation": "Given vector \\vec{a} = 2\\hat{i} + 3\\hat{j} + 6\\hat{k}, find its direction cosines and verify that l² + m² + n² = 1.",
+        "steps": [
+          "Calculate magnitude: |\\vec{a}| = \\sqrt{2^2 + 3^2 + 6^2} = \\sqrt{4 + 9 + 36} = \\sqrt{49} = 7",
+          "Find direction cosines: l = 2/7, m = 3/7, n = 6/7",
+          "Verify: (2/7)² + (3/7)² + (6/7)² = 4/49 + 9/49 + 36/49 = 49/49 = 1"
+        ]
+      },
+      {
+        "title": "Vector Addition",
+        "explanation": "Given vectors \\vec{a} = 3\\hat{i} - 2\\hat{j} + 5\\hat{k} and \\vec{b} = -2\\hat{i} + 4\\hat{j} - \\hat{k}, find \\vec{a} + \\vec{b}.",
+        "steps": [
+          "Write vectors in component form",
+          "Add x-components: 3 + (-2) = 1",
+          "Add y-components: -2 + 4 = 2",
+          "Add z-components: 5 + (-1) = 4",
+          "Result: \\vec{a} + \\vec{b} = 1\\hat{i} + 2\\hat{j} + 4\\hat{k}"
+        ]
+      },
+      {
+        "title": "Scalar Multiplication",
+        "explanation": "Given vector \\vec{a} = 4\\hat{i} - 3\\hat{j} + 2\\hat{k}, find 2\\vec{a} and -3\\vec{a}.",
+        "steps": [
+          "For 2\\vec{a}: Multiply each component by 2 → 8\\hat{i} - 6\\hat{j} + 4\\hat{k}",
+          "For -3\\vec{a}: Multiply each component by -3 → -12\\hat{i} + 9\\hat{j} - 6\\hat{k",
+          "Note direction reversal in -3\\vec{a}"
+        ]
+      },
+      {
+        "title": "Dot Product",
+        "explanation": "Given vectors \\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k} and \\vec{b} = -\\hat{i} + 2\\hat{j} + 4\\hat{k}, find \\vec{a} \\cdot \\vec{b}.",
+        "steps": [
+          "Multiply x-components: 2 × (-1) = -2",
+          "Multiply y-components: 3 × 2 = 6",
+          "Multiply z-components: (-1) × 4 = -4",
+          "Sum products: -2 + 6 + (-4) = 0",
+          "Result: \\vec{a} \\cdot \\vec{b} = 0"
+        ]
+      },
+      {
+        "title": "Cross Product",
+        "explanation": "Given vectors \\vec{a} = 2\\hat{i} + 3\\hat{j} - \\hat{k} and \\vec{b} = -\\hat{i} + 2\\hat{j} + 4\\hat{k}, find \\vec{a} \\times \\vec{b}.",
+        "steps": [
+          "Write determinant form",
+          "Calculate i-component: (3)(4) - (-1)(2) = 12 + 2 = 14",
+          "Calculate j-component: -[(2)(4) - (-1)(-1)] = -(8 - 1) = -7",
+          "Calculate k-component: (2)(2) - (3)(-1) = 4 + 3 = 7",
+          "Result: \\vec{a} \\times \\vec{b} = 14\\hat{i} - 7\\hat{j} + 7\\hat{k}"
+        ]
+      },
+      {
+        "title": "Section Formula",
+        "explanation": "Given points A(1,2,3) and B(4,5,6), find point P dividing AB in ratio 2:3.",
+        "steps": [
+          "Position vectors: \\vec{a} = \\hat{i} + 2\\hat{j} + 3\\hat{k}, \\vec{b} = 4\\hat{i} + 5\\hat{j} + 6\\hat{k}",
+          "Apply section formula: \\vec{r} = (3\\vec{a} + 2\\vec{b})/(2+3)",
+          "Calculate: (3(1,2,3) + 2(4,5,6))/5 = ((3+8)/5, (6+10)/5, (9+12)/5)",
+          "Result: P(11/5, 16/5, 21/5)"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Confusing direction cosines with direction ratios",
+        "correction": "Direction cosines are specific values between -1 and 1 that satisfy l² + m² + n² = 1, while direction ratios are proportional values that can be any real numbers."
+      },
+      {
+        "mistake": "Forgetting that dot product is a scalar, not a vector",
+        "correction": "The dot product always results in a scalar quantity, never a vector."
+      },
+      {
+        "mistake": "Incorrectly applying cross product formula",
+        "correction": "Remember the cross product formula involves a determinant with alternating signs for the j-component."
+      },
+      {
+        "mistake": "Assuming all vectors are in the same plane",
+        "correction": "Vectors in three-dimensional space may not be coplanar unless specifically stated."
+      },
+      {
+        "mistake": "Mixing up internal and external division in section formula",
+        "correction": "Internal division uses positive ratio while external division uses negative ratio."
+      },
+      {
+        "mistake": "Forgetting to check if vectors are perpendicular when dot product is zero",
+        "correction": "A zero dot product indicates perpendicular vectors, but verify with angle calculation if needed."
+      },
+      {
+        "mistake": "Incorrectly calculating magnitude of vector",
+        "correction": "Magnitude is always the positive square root of sum of squares of components."
+      },
+      {
+        "mistake": "Confusing scalar multiplication with vector multiplication",
+        "correction": "Scalar multiplication changes magnitude and possibly direction, while vector multiplication (dot or cross) produces different types of results."
+      }
+    ],
+    "exam_notes": [
+      {
+        "note": "Always express vectors in component form for calculations"
+      },
+      {
+        "note": "Remember that zero vector has zero magnitude but undefined direction"
+      },
+      {
+        "note": "Direction cosines must satisfy l² + m² + n² = 1"
+      },
+      {
+        "note": "Dot product is zero when vectors are perpendicular"
+      },
+      {
+        "note": "Cross product is zero when vectors are parallel"
+      },
+      {
+        "note": "Section formula works for both 2D and 3D vectors"
+      },
+      {
+        "note": "Unit vector has magnitude 1"
+      },
+      {
+        "note": "Angle between vectors is always taken as the smallest angle (0° to 180°)"
+      },
+      {
+        "note": "Vector addition follows triangle law and parallelogram law"
+      },
+      {
+        "note": "Scalar multiplication changes magnitude but preserves direction (unless scalar is negative)"
+      }
+    ],
+    "quick_revision_points": [
+      {
+        "point": "Vector has magnitude and direction, scalar has only magnitude"
+      },
+      {
+        "point": "Magnitude of vector \\vec{a} = \\sqrt{a_x^2 + a_y^2 + a_z^2}"
+      },
+      {
+        "point": "Direction cosines: l = a_x/|\\vec{a}|, m = a_y/|\\vec{a}|, n = a_z/|\\vec{a}|"
+      },
+      {
+        "point": "Unit vector: \\hat{a} = \\vec{a}/|\\vec{a}|"
+      },
+      {
+        "point": "Vector addition: \\vec{a} + \\vec{b} = (a_x+b_x)\\hat{i} + (a_y+b_y)\\hat{j} + (a_z+b_z)\\hat{k}"
+      },
+      {
+        "point": "Scalar multiplication: k\\vec{a} = ka_x\\hat{i} + ka_y\\hat{j} + ka_z\\hat{k}"
+      },
+      {
+        "point": "Dot product: \\vec{a} \\cdot \\vec{b} = a_xb_x + a_yb_y + a_zb_z = |\\vec{a}||\\vec{b}|cosθ"
+      },
+      {
+        "point": "Cross product: \\vec{a} \\times \\vec{b} = (a_yb_z - a_zb_y)\\hat{i} - (a_xb_z - a_zb_x)\\hat{j} + (a_xb_y - a_yb_x)\\hat{k}"
+      },
+      {
+        "point": "Section formula: \\vec{r} = (n\\vec{a} + m\\vec{b})/(m+n) for internal division"
+      },
+      {
+        "point": "Zero dot product ⇒ perpendicular vectors, zero cross product ⇒ parallel vectors"
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Vector",
+        "meaning": "A mathematical object with magnitude and direction, represented as directed line segment."
+      },
+      {
+        "term": "Scalar",
+        "meaning": "A quantity with only magnitude, no direction."
+      },
+      {
+        "term": "Magnitude",
+        "meaning": "The length or size of a vector."
+      },
+      {
+        "term": "Direction",
+        "meaning": "The orientation of a vector in space."
+      },
+      {
+        "term": "Direction Cosines",
+        "meaning": "Cosines of angles a vector makes with coordinate axes."
+      },
+      {
+        "term": "Direction Ratios",
+        "meaning": "Proportional values indicating vector direction."
+      },
+      {
+        "term": "Zero Vector",
+        "meaning": "Vector with zero magnitude and arbitrary direction."
+      },
+      {
+        "term": "Unit Vector",
+        "meaning": "Vector with magnitude 1, used to specify direction."
+      },
+      {
+        "term": "Position Vector",
+        "meaning": "Vector from origin to a point, representing its position."
+      },
+      {
+        "term": "Collinear Vectors",
+        "meaning": "Vectors parallel to the same line."
+      },
+      {
+        "term": "Coplanar Vectors",
+        "meaning": "Vectors lying in the same plane."
+      },
+      {
+        "term": "Dot Product",
+        "meaning": "Scalar product of two vectors."
+      },
+      {
+        "term": "Cross Product",
+        "meaning": "Vector product of two vectors, perpendicular to both."
+      },
+      {
+        "term": "Section Formula",
+        "meaning": "Formula to find point dividing line segment in given ratio."
+      },
+      {
+        "term": "Scalar Multiplication",
+        "meaning": "Multiplication of vector by scalar, changing magnitude and possibly direction."
+      }
+    ],
+    "final_summary": "This chapter introduces the fundamental concepts of vectors and their operations. It begins with the distinction between vectors and scalars, followed by methods to calculate magnitude and direction. The chapter covers direction cosines and ratios, various types of vectors, and the concept of position vectors. Vector operations including addition, scalar multiplication, and section formula are explained with their geometric interpretations. The chapter concludes with two important vector products - the scalar (dot) product and vector (cross) product - along with their properties and applications. These concepts form the foundation for understanding three-dimensional geometry and are essential for solving problems in physics and engineering."
+  }
+}

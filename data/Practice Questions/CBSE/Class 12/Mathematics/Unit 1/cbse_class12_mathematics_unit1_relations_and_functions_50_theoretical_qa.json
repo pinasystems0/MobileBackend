@@ -1,0 +1,566 @@
+{
+  "metadata": {
+    "document_type": "Theoretical Question Answers",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 1,
+    "unit_name": "Relations and Functions",
+    "chapter_name": "Relations and Functions",
+    "academic_year": "2025-26",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "TQ1",
+      "topic": "Meaning of relation",
+      "question": "Define a relation in set theory.",
+      "marks": 1,
+      "answer": "A relation R from a set A to a set B is a subset of the Cartesian product A × B. It consists of ordered pairs (a, b) where a ∈ A and b ∈ B.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ2",
+      "topic": "Relation as subset of A × B",
+      "question": "How is a relation represented as a subset of A × B?",
+      "marks": 1,
+      "answer": "A relation R from set A to set B is defined as R ⊆ A × B, meaning it contains only those ordered pairs (a, b) where a is from A and b is from B.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ3",
+      "topic": "Meaning of relation",
+      "question": "What is the domain of a relation R defined from set A to set B?",
+      "marks": 1,
+      "answer": "The domain of a relation R is the set of all first elements of the ordered pairs in R, i.e., {a ∈ A | (a, b) ∈ R for some b ∈ B}.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ4",
+      "topic": "Meaning of relation",
+      "question": "What is the range of a relation R defined from set A to set B?",
+      "marks": 1,
+      "answer": "The range of a relation R is the set of all second elements of the ordered pairs in R, i.e., {b ∈ B | (a, b) ∈ R for some a ∈ A}.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ5",
+      "topic": "Reflexive relation",
+      "question": "Define a reflexive relation on a set A.",
+      "marks": 1,
+      "answer": "A relation R on a set A is reflexive if for every element a ∈ A, (a, a) ∈ R.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ6",
+      "topic": "Reflexive relation",
+      "question": "Give an example of a reflexive relation on the set {1, 2, 3}.",
+      "marks": 1,
+      "answer": "R = {(1,1), (2,2), (3,3), (1,2)} is a reflexive relation on {1, 2, 3} since every element is related to itself.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ7",
+      "topic": "Symmetric relation",
+      "question": "Define a symmetric relation on a set A.",
+      "marks": 1,
+      "answer": "A relation R on a set A is symmetric if for every (a, b) ∈ R, (b, a) ∈ R.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ8",
+      "topic": "Symmetric relation",
+      "question": "Give an example of a symmetric relation on the set {1, 2, 3}.",
+      "marks": 1,
+      "answer": "R = {(1,2), (2,1), (3,3)} is a symmetric relation on {1, 2, 3} since (a, b) ∈ R implies (b, a) ∈ R.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ9",
+      "topic": "Transitive relation",
+      "question": "Define a transitive relation on a set A.",
+      "marks": 1,
+      "answer": "A relation R on a set A is transitive if for every (a, b) ∈ R and (b, c) ∈ R, (a, c) ∈ R.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ10",
+      "topic": "Transitive relation",
+      "question": "Give an example of a transitive relation on the set {1, 2, 3}.",
+      "marks": 1,
+      "answer": "R = {(1,2), (2,3), (1,3)} is a transitive relation on {1, 2, 3} since (1,2) and (2,3) imply (1,3) is in R.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ11",
+      "topic": "Equivalence relation",
+      "question": "Define an equivalence relation on a set A.",
+      "marks": 1,
+      "answer": "An equivalence relation on a set A is a relation that is reflexive, symmetric, and transitive.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ12",
+      "topic": "Equivalence relation",
+      "question": "Give an example of an equivalence relation on the set of integers.",
+      "marks": 1,
+      "answer": "The relation R defined by aRb if a - b is divisible by 3 is an equivalence relation on the set of integers.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ13",
+      "topic": "Meaning of function",
+      "question": "Define a function from set A to set B.",
+      "marks": 1,
+      "answer": "A function f from set A to set B is a relation such that every element of A is related to exactly one element of B. It is denoted as f: A → B.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ14",
+      "topic": "Meaning of function",
+      "question": "What is the difference between a relation and a function?",
+      "marks": 2,
+      "answer": "A relation may relate an element of A to multiple elements of B, while a function relates each element of A to exactly one element of B.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ15",
+      "topic": "Meaning of function",
+      "question": "What is the domain and codomain of a function f: A → B?",
+      "marks": 1,
+      "answer": "The domain of f is set A, and the codomain is set B. The range is the set of all images of elements of A under f.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ16",
+      "topic": "Meaning of function",
+      "question": "Can a function have two different outputs for the same input? Justify.",
+      "marks": 2,
+      "answer": "No, by definition of a function, each input must correspond to exactly one output. If two different outputs exist for the same input, it violates the definition of a function.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ17",
+      "topic": "One-one function",
+      "question": "Define a one-one (injective) function.",
+      "marks": 1,
+      "answer": "A function f: A → B is one-one (injective) if different elements in A have different images in B, i.e., f(a1) = f(a2) implies a1 = a2.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ18",
+      "topic": "One-one function",
+      "question": "Give an example of a one-one function from the set of real numbers to itself.",
+      "marks": 1,
+      "answer": "The function f(x) = 2x + 3 is one-one because if f(a) = f(b), then 2a + 3 = 2b + 3 implies a = b.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ19",
+      "topic": "One-one function",
+      "question": "Is the function f: R → R defined by f(x) = x^2 one-one? Justify.",
+      "marks": 2,
+      "answer": "No, f(x) = x^2 is not one-one because f(2) = f(-2) = 4, but 2 ≠ -2. Different inputs have the same output.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ20",
+      "topic": "One-one function",
+      "question": "How can you check if a function is one-one using its graph?",
+      "marks": 2,
+      "answer": "A function is one-one if no horizontal line intersects its graph more than once. This is known as the horizontal line test.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ21",
+      "topic": "Onto function",
+      "question": "Define an onto (surjective) function.",
+      "marks": 1,
+      "answer": "A function f: A → B is onto (surjective) if every element in B is the image of some element in A, i.e., for every b ∈ B, there exists an a ∈ A such that f(a) = b.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ22",
+      "topic": "Onto function",
+      "question": "Give an example of an onto function from the set {1, 2, 3} to itself.",
+      "marks": 1,
+      "answer": "The function f defined by f(1) = 2, f(2) = 3, f(3) = 1 is onto because every element in the codomain is mapped to by some element in the domain.",
+      "rubric": {
+        "full_marks": "1",
+        "partial_marks": "0"
+      }
+    },
+    {
+      "question_number": "TQ23",
+      "topic": "Onto function",
+      "question": "Is the function f: R → R defined by f(x) = x^2 onto? Justify.",
+      "marks": 2,
+      "answer": "No, f(x) = x^2 is not onto because negative numbers in R are not images of any real number under f.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ24",
+      "topic": "Onto function",
+      "question": "How can you check if a function is onto using its graph?",
+      "marks": 2,
+      "answer": "A function is onto if its graph covers every element of the codomain. For real functions, this means the range must equal the codomain.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ25",
+      "topic": "Reflexive relation",
+      "question": "Is the relation R = {(1,1), (2,2)} reflexive on the set {1, 2, 3}? Justify.",
+      "marks": 2,
+      "answer": "No, R is not reflexive on {1, 2, 3} because the element 3 is not related to itself, i.e., (3,3) ∉ R.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ26",
+      "topic": "Symmetric relation",
+      "question": "Is the relation R = {(1,2), (2,1), (3,3)} symmetric on the set {1, 2, 3}? Justify.",
+      "marks": 2,
+      "answer": "Yes, R is symmetric because for every (a,b) ∈ R, (b,a) ∈ R. For example, (1,2) and (2,1) are both in R.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ27",
+      "topic": "Transitive relation",
+      "question": "Is the relation R = {(1,2), (2,3)} transitive on the set {1, 2, 3}? Justify.",
+      "marks": 2,
+      "answer": "No, R is not transitive because (1,2) ∈ R and (2,3) ∈ R, but (1,3) ∉ R.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ28",
+      "topic": "Equivalence relation",
+      "question": "Is the relation R = {(1,1), (2,2), (3,3), (1,2), (2,1)} an equivalence relation on {1, 2, 3}? Justify.",
+      "marks": 3,
+      "answer": "Yes, R is an equivalence relation because it is reflexive (all elements related to themselves), symmetric ((a,b) ∈ R implies (b,a) ∈ R), and transitive (if (a,b) and (b,c) ∈ R, then (a,c) ∈ R).",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ29",
+      "topic": "Meaning of function",
+      "question": "Can a function be a relation? Justify.",
+      "marks": 2,
+      "answer": "Yes, a function is a special type of relation where each element of the domain is related to exactly one element of the codomain. All functions are relations, but not all relations are functions.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ30",
+      "topic": "One-one function",
+      "question": "Is the function f: R → R defined by f(x) = 3x + 1 one-one? Justify.",
+      "marks": 2,
+      "answer": "Yes, f is one-one because if f(a) = f(b), then 3a + 1 = 3b + 1 implies a = b.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ31",
+      "topic": "Onto function",
+      "question": "Is the function f: R → R defined by f(x) = x^3 onto? Justify.",
+      "marks": 2,
+      "answer": "Yes, f(x) = x^3 is onto because for every real number y, there exists a real number x such that x^3 = y (x = y^(1/3)).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ32",
+      "topic": "Reflexive relation",
+      "question": "Give an example of a relation on the set of real numbers that is reflexive but not symmetric.",
+      "marks": 2,
+      "answer": "The relation R defined by aRb if a ≤ b is reflexive (a ≤ a) but not symmetric (if a ≤ b, it does not imply b ≤ a unless a = b).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ33",
+      "topic": "Symmetric relation",
+      "question": "Give an example of a relation on the set of real numbers that is symmetric but not transitive.",
+      "marks": 2,
+      "answer": "The relation R defined by aRb if |a - b| < 1 is symmetric (if |a - b| < 1, then |b - a| < 1) but not transitive (if |a - b| < 1 and |b - c| < 1, |a - c| may not be less than 1).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ34",
+      "topic": "Transitive relation",
+      "question": "Give an example of a relation on the set of real numbers that is transitive but not reflexive.",
+      "marks": 2,
+      "answer": "The relation R defined by aRb if a < b is transitive (if a < b and b < c, then a < c) but not reflexive (a < a is false).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ35",
+      "topic": "Equivalence relation",
+      "question": "Is the relation R = {(a,b) | a and b have the same parity} an equivalence relation on the set of integers? Justify.",
+      "marks": 3,
+      "answer": "Yes, R is an equivalence relation because it is reflexive (a has the same parity as itself), symmetric (if a has same parity as b, then b has same parity as a), and transitive (if a has same parity as b and b has same parity as c, then a has same parity as c).",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ36",
+      "topic": "Meaning of function",
+      "question": "What is the difference between the range and codomain of a function?",
+      "marks": 2,
+      "answer": "The codomain is the set into which all outputs of the function are constrained, while the range is the set of actual outputs produced by the function. The range is always a subset of the codomain.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ37",
+      "topic": "One-one function",
+      "question": "How can you prove that a function is one-one without using the definition?",
+      "marks": 3,
+      "answer": "You can prove a function is one-one by showing that its inverse is a function. If the inverse relation is also a function, then the original function is one-one.",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ38",
+      "topic": "Onto function",
+      "question": "How can you prove that a function is onto without listing all elements?",
+      "marks": 3,
+      "answer": "You can prove a function is onto by showing that for every element y in the codomain, there exists an element x in the domain such that f(x) = y. This often involves solving f(x) = y for x.",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ39",
+      "topic": "Reflexive relation",
+      "question": "Is the relation R = {(x,y) | x divides y} reflexive on the set of positive integers? Justify.",
+      "marks": 2,
+      "answer": "Yes, R is reflexive because for every positive integer x, x divides x (x | x).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ40",
+      "topic": "Symmetric relation",
+      "question": "Is the relation R = {(x,y) | x divides y} symmetric on the set of positive integers? Justify.",
+      "marks": 2,
+      "answer": "No, R is not symmetric because if x divides y, it does not imply y divides x unless x = y. For example, 2 divides 4 but 4 does not divide 2.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ41",
+      "topic": "Transitive relation",
+      "question": "Is the relation R = {(x,y) | x divides y} transitive on the set of positive integers? Justify.",
+      "marks": 2,
+      "answer": "Yes, R is transitive because if x divides y and y divides z, then x divides z.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ42",
+      "topic": "Equivalence relation",
+      "question": "Is the relation R = {(x,y) | x - y is an even integer} an equivalence relation on the set of integers? Justify.",
+      "marks": 3,
+      "answer": "Yes, R is an equivalence relation because it is reflexive (x - x = 0 is even), symmetric (if x - y is even, then y - x is even), and transitive (if x - y and y - z are even, then x - z is even).",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ43",
+      "topic": "Meaning of function",
+      "question": "What is the difference between a real function and a general function?",
+      "marks": 2,
+      "answer": "A real function is a function whose domain and codomain are subsets of real numbers, while a general function can have any sets as domain and codomain.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ44",
+      "topic": "One-one function",
+      "question": "Is the function f: N → N defined by f(n) = n + 1 one-one? Justify.",
+      "marks": 2,
+      "answer": "Yes, f is one-one because if f(n1) = f(n2), then n1 + 1 = n2 + 1 implies n1 = n2.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ45",
+      "topic": "Onto function",
+      "question": "Is the function f: N → N defined by f(n) = n + 1 onto? Justify.",
+      "marks": 2,
+      "answer": "No, f is not onto because there is no natural number n such that f(n) = 1 (the smallest element in N).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ46",
+      "topic": "Reflexive relation",
+      "question": "Is the relation R = {(a,b) | a ≤ b} reflexive on the set of real numbers? Justify.",
+      "marks": 2,
+      "answer": "Yes, R is reflexive because for every real number a, a ≤ a.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ47",
+      "topic": "Symmetric relation",
+      "question": "Is the relation R = {(a,b) | a ≤ b} symmetric on the set of real numbers? Justify.",
+      "marks": 2,
+      "answer": "No, R is not symmetric because if a ≤ b, it does not imply b ≤ a unless a = b. For example, 1 ≤ 2 but 2 ≤ 1 is false.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ48",
+      "topic": "Transitive relation",
+      "question": "Is the relation R = {(a,b) | a ≤ b} transitive on the set of real numbers? Justify.",
+      "marks": 2,
+      "answer": "Yes, R is transitive because if a ≤ b and b ≤ c, then a ≤ c.",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    },
+    {
+      "question_number": "TQ49",
+      "topic": "Equivalence relation",
+      "question": "Is the relation R = {(a,b) | a and b have the same remainder when divided by 5} an equivalence relation on the set of integers? Justify.",
+      "marks": 3,
+      "answer": "Yes, R is an equivalence relation because it is reflexive (a has same remainder as itself), symmetric (if a has same remainder as b, then b has same remainder as a), and transitive (if a has same remainder as b and b has same remainder as c, then a has same remainder as c).",
+      "rubric": {
+        "full_marks": "3",
+        "partial_marks": "1-2"
+      }
+    },
+    {
+      "question_number": "TQ50",
+      "topic": "Meaning of function",
+      "question": "What is the difference between a function and a mapping? Are they the same?",
+      "marks": 2,
+      "answer": "A function and a mapping are essentially the same concept. Both refer to a rule that assigns to each element of a set (domain) exactly one element of another set (codomain).",
+      "rubric": {
+        "full_marks": "2",
+        "partial_marks": "1"
+      }
+    }
+  ]
+}

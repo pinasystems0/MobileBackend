@@ -36,14 +36,18 @@ router.post(
       }
 
       // 🔥 ALLOWED COMPANY-TYPE USERS
-      if (
-        user.category !== "Educational Institute" &&
-        user.category !== "HR Placement Agency"
-      ) {
+      const allowedCategories = [
+        "Educational Institute",
+        "HR Placement Agency",
+        "Travel Agency",
+        "Hotels & Lodging",
+      ];
+
+      if (!allowedCategories.includes(user.category)) {
         return res.status(400).json({
           success: false,
           message:
-            "Only Educational Institute and HR Placement Agency users allowed",
+            `Only ${allowedCategories.join(", ")} users allowed`,
         });
       }
 

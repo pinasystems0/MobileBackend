@@ -1,0 +1,371 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 1,
+    "unit_name": "Relations and Functions",
+    "chapter_name": "Relations and Functions",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "chapter-overview",
+      "title": "Chapter Overview"
+    },
+    {
+      "id": "syllabus-scope",
+      "title": "Syllabus Scope"
+    },
+    {
+      "id": "learning-objectives",
+      "title": "Learning Objectives"
+    },
+    {
+      "id": "key-concepts",
+      "title": "Key Concepts"
+    },
+    {
+      "id": "types-of-relations",
+      "title": "Types of Relations"
+    },
+    {
+      "id": "functions",
+      "title": "Functions"
+    },
+    {
+      "id": "one-one-and-onto-functions",
+      "title": "One-One and Onto Functions"
+    },
+    {
+      "id": "common-mistakes",
+      "title": "Common Mistakes"
+    },
+    {
+      "id": "exam-notes",
+      "title": "Exam Notes"
+    },
+    {
+      "id": "quick-revision",
+      "title": "Quick Revision Points"
+    },
+    {
+      "id": "glossary",
+      "title": "Glossary"
+    },
+    {
+      "id": "final-summary",
+      "title": "Final Summary"
+    }
+  ],
+  "content": {
+    "chapter_overview": "This chapter introduces the fundamental concepts of relations and functions, which are foundational to higher mathematics. It covers different types of relations such as reflexive, symmetric, transitive, and equivalence relations. Additionally, it explores the nature of functions, including one-one (injective), onto (surjective), and bijective functions, which are essential for understanding mappings between sets.",
+    "syllabus_scope": [
+      "Types of relations: reflexive, symmetric, transitive and equivalence",
+      "One to one and onto functions"
+    ],
+    "learning_objectives": [
+      "Understand the concept of relations and their types",
+      "Learn to identify reflexive, symmetric, transitive, and equivalence relations",
+      "Differentiate between relations and functions",
+      "Understand the definitions and properties of one-one (injective), onto (surjective), and bijective functions",
+      "Apply the concepts to solve problems involving relations and functions"
+    ],
+    "key_concepts": [
+      {
+        "title": "Relations",
+        "explanation": "A relation R from a set A to a set B is a subset of the Cartesian product A × B. It describes how elements from set A are related to elements in set B. Relations can be represented using ordered pairs, tables, graphs, or mappings."
+      },
+      {
+        "title": "Functions",
+        "explanation": "A function is a special type of relation where each element in the domain (set A) is associated with exactly one element in the codomain (set B). Functions are often denoted as f: A → B, where f(x) represents the image of x under the function f."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Relations",
+        "content": "A relation between two sets A and B is a collection of ordered pairs where the first element belongs to set A and the second element belongs to set B. If (a, b) is an ordered pair in the relation R, then we say that a is related to b by R, denoted as aRb.",
+        "important_points": [
+          "Relations can be represented using set-builder notation, roster form, or graphical representation.",
+          "The domain of a relation R is the set of all first elements of the ordered pairs in R.",
+          "The range of a relation R is the set of all second elements of the ordered pairs in R."
+        ]
+      },
+      {
+        "section_title": "Types of Relations",
+        "content": "Relations can be classified based on their properties. The four primary types of relations are reflexive, symmetric, transitive, and equivalence relations.",
+        "important_points": [
+          "A relation R on a set A is reflexive if every element is related to itself, i.e., (a, a) ∈ R for all a ∈ A.",
+          "A relation R on a set A is symmetric if (a, b) ∈ R implies (b, a) ∈ R for all a, b ∈ A.",
+          "A relation R on a set A is transitive if (a, b) ∈ R and (b, c) ∈ R implies (a, c) ∈ R for all a, b, c ∈ A.",
+          "An equivalence relation is a relation that is reflexive, symmetric, and transitive."
+        ]
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Relation",
+        "definition": "A relation R from a set A to a set B is a subset of the Cartesian product A × B. It describes how elements from set A are related to elements in set B."
+      },
+      {
+        "term": "Reflexive Relation",
+        "definition": "A relation R on a set A is reflexive if every element is related to itself, i.e., (a, a) ∈ R for all a ∈ A."
+      },
+      {
+        "term": "Symmetric Relation",
+        "definition": "A relation R on a set A is symmetric if (a, b) ∈ R implies (b, a) ∈ R for all a, b ∈ A."
+      },
+      {
+        "term": "Transitive Relation",
+        "definition": "A relation R on a set A is transitive if (a, b) ∈ R and (b, c) ∈ R implies (a, c) ∈ R for all a, b, c ∈ A."
+      },
+      {
+        "term": "Equivalence Relation",
+        "definition": "An equivalence relation is a relation that is reflexive, symmetric, and transitive."
+      },
+      {
+        "term": "Function",
+        "definition": "A function is a special type of relation where each element in the domain (set A) is associated with exactly one element in the codomain (set B). Functions are often denoted as f: A → B, where f(x) represents the image of x under the function f."
+      },
+      {
+        "term": "One-One Function (Injective)",
+        "definition": "A function f: A → B is one-one (injective) if different elements in A have different images in B, i.e., f(a) = f(b) implies a = b for all a, b ∈ A."
+      },
+      {
+        "term": "Onto Function (Surjective)",
+        "definition": "A function f: A → B is onto (surjective) if every element in B is the image of some element in A, i.e., for every b ∈ B, there exists an a ∈ A such that f(a) = b."
+      },
+      {
+        "term": "Bijective Function",
+        "definition": "A function f: A → B is bijective if it is both one-one and onto."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Reflexive Property",
+        "statement": "A relation R on a set A is reflexive if and only if (a, a) ∈ R for every a ∈ A.",
+        "meaning": "Every element in the set must be related to itself for the relation to be reflexive."
+      },
+      {
+        "property_name": "Symmetric Property",
+        "statement": "A relation R on a set A is symmetric if and only if (a, b) ∈ R implies (b, a) ∈ R for all a, b ∈ A.",
+        "meaning": "If an element a is related to an element b, then b must also be related to a for the relation to be symmetric."
+      },
+      {
+        "property_name": "Transitive Property",
+        "statement": "A relation R on a set A is transitive if and only if (a, b) ∈ R and (b, c) ∈ R implies (a, c) ∈ R for all a, b, c ∈ A.",
+        "meaning": "If an element a is related to an element b and b is related to an element c, then a must also be related to c for the relation to be transitive."
+      },
+      {
+        "property_name": "Equivalence Class",
+        "statement": "If R is an equivalence relation on a set A, then the equivalence class of an element a ∈ A is the set of all elements in A that are related to a, denoted as [a] = {x ∈ A | (a, x) ∈ R}.",
+        "meaning": "Equivalence classes partition the set A into disjoint subsets where all elements in a subset are related to each other."
+      },
+      {
+        "property_name": "One-One Function",
+        "statement": "A function f: A → B is one-one if and only if f(a) = f(b) implies a = b for all a, b ∈ A.",
+        "meaning": "No two distinct elements in the domain can have the same image in the codomain."
+      },
+      {
+        "property_name": "Onto Function",
+        "statement": "A function f: A → B is onto if and only if for every b ∈ B, there exists an a ∈ A such that f(a) = b.",
+        "meaning": "Every element in the codomain must be mapped to by some element in the domain."
+      },
+      {
+        "property_name": "Bijective Function",
+        "statement": "A function f: A → B is bijective if it is both one-one and onto.",
+        "meaning": "There is a perfect pairing between elements of the domain and codomain with no leftovers."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Checking Reflexivity",
+        "steps": [
+          "Consider a relation R on a set A.",
+          "Verify if (a, a) ∈ R for every a ∈ A.",
+          "If yes, the relation is reflexive; otherwise, it is not."
+        ]
+      },
+      {
+        "method_name": "Checking Symmetry",
+        "steps": [
+          "Consider a relation R on a set A.",
+          "For every (a, b) ∈ R, check if (b, a) ∈ R.",
+          "If this holds for all pairs, the relation is symmetric; otherwise, it is not."
+        ]
+      },
+      {
+        "method_name": "Checking Transitivity",
+        "steps": [
+          "Consider a relation R on a set A.",
+          "For every pair (a, b) ∈ R and (b, c) ∈ R, check if (a, c) ∈ R.",
+          "If this holds for all such pairs, the relation is transitive; otherwise, it is not."
+        ]
+      },
+      {
+        "method_name": "Checking One-One Function",
+        "steps": [
+          "Consider a function f: A → B.",
+          "Assume f(a) = f(b).",
+          "Check if a = b.",
+          "If this holds for all a, b ∈ A, the function is one-one."
+        ]
+      },
+      {
+        "method_name": "Checking Onto Function",
+        "steps": [
+          "Consider a function f: A → B.",
+          "For every b ∈ B, find an a ∈ A such that f(a) = b.",
+          "If such an a exists for every b, the function is onto."
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Example 1: Reflexive Relation",
+        "explanation": "Let A = {1, 2, 3} and R = {(1,1), (2,2), (3,3), (1,2)}. Check if R is reflexive.",
+        "steps": [
+          "The relation R contains (1,1), (2,2), and (3,3).",
+          "Since every element in A is related to itself, R is reflexive."
+        ]
+      },
+      {
+        "title": "Example 2: Symmetric Relation",
+        "explanation": "Let A = {1, 2, 3} and R = {(1,2), (2,1), (3,3)}. Check if R is symmetric.",
+        "steps": [
+          "For (1,2) ∈ R, (2,1) ∈ R.",
+          "For (2,1) ∈ R, (1,2) ∈ R.",
+          "For (3,3) ∈ R, (3,3) ∈ R.",
+          "Since the condition holds for all pairs, R is symmetric."
+        ]
+      },
+      {
+        "title": "Example 3: Transitive Relation",
+        "explanation": "Let A = {1, 2, 3} and R = {(1,2), (2,3), (1,3)}. Check if R is transitive.",
+        "steps": [
+          "For (1,2) ∈ R and (2,3) ∈ R, (1,3) ∈ R.",
+          "Since the condition holds, R is transitive."
+        ]
+      },
+      {
+        "title": "Example 4: One-One Function",
+        "explanation": "Let f: R → R be defined by f(x) = 2x + 3. Check if f is one-one.",
+        "steps": [
+          "Assume f(a) = f(b).",
+          "Then 2a + 3 = 2b + 3.",
+          "Simplifying, we get a = b.",
+          "Since a = b, f is one-one."
+        ]
+      },
+      {
+        "title": "Example 5: Onto Function",
+        "explanation": "Let f: R → R be defined by f(x) = x^3. Check if f is onto.",
+        "steps": [
+          "For any y ∈ R, let x = y^(1/3).",
+          "Then f(x) = (y^(1/3))^3 = y.",
+          "Since for every y ∈ R, there exists an x ∈ R such that f(x) = y, f is onto."
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Assuming all relations are reflexive.",
+        "correction": "A relation is reflexive only if every element is related to itself. Not all relations satisfy this condition."
+      },
+      {
+        "mistake": "Confusing symmetric and reflexive relations.",
+        "correction": "A symmetric relation requires that if a is related to b, then b is related to a. A reflexive relation requires that every element is related to itself."
+      },
+      {
+        "mistake": "Assuming all functions are one-one.",
+        "correction": "A function is one-one only if different inputs give different outputs. Not all functions satisfy this condition."
+      },
+      {
+        "mistake": "Assuming all functions are onto.",
+        "correction": "A function is onto only if every element in the codomain is mapped to by some element in the domain. Not all functions satisfy this condition."
+      },
+      {
+        "mistake": "Ignoring the domain and codomain when checking function properties.",
+        "correction": "The properties of one-one and onto depend on the domain and codomain. Always specify these when analyzing functions."
+      }
+    ],
+    "exam_notes": [
+      "Relations and functions are fundamental concepts that appear in various forms in higher mathematics and competitive exams.",
+      "Understanding the properties of relations (reflexive, symmetric, transitive) is crucial for solving problems related to equivalence classes and partitions.",
+      "One-one and onto functions are essential for understanding bijections, which are used in many areas of mathematics, including linear algebra and abstract algebra.",
+      "Always verify the domain and codomain when analyzing functions to avoid mistakes in determining their properties.",
+      "Equivalence relations partition a set into disjoint equivalence classes, which is a powerful concept in many mathematical proofs."
+    ],
+    "quick_revision_points": [
+      "A relation R from A to B is a subset of A × B.",
+      "A relation is reflexive if (a,a) ∈ R for all a ∈ A.",
+      "A relation is symmetric if (a,b) ∈ R implies (b,a) ∈ R.",
+      "A relation is transitive if (a,b) ∈ R and (b,c) ∈ R implies (a,c) ∈ R.",
+      "An equivalence relation is reflexive, symmetric, and transitive.",
+      "A function f: A → B assigns exactly one element of B to each element of A.",
+      "A function is one-one if f(a) = f(b) implies a = b.",
+      "A function is onto if for every b ∈ B, there exists an a ∈ A such that f(a) = b.",
+      "A bijective function is both one-one and onto.",
+      "Equivalence classes partition a set into disjoint subsets."
+    ],
+    "glossary": [
+      {
+        "term": "Cartesian Product",
+        "meaning": "The Cartesian product of two sets A and B, denoted A × B, is the set of all ordered pairs (a, b) where a ∈ A and b ∈ B."
+      },
+      {
+        "term": "Domain",
+        "meaning": "The domain of a relation or function is the set of all first elements of the ordered pairs in the relation or the set of all inputs to the function."
+      },
+      {
+        "term": "Range",
+        "meaning": "The range of a relation is the set of all second elements of the ordered pairs in the relation. For a function, the range is the set of all outputs."
+      },
+      {
+        "term": "Codomain",
+        "meaning": "The codomain of a function f: A → B is the set B, which contains all possible outputs of the function."
+      },
+      {
+        "term": "Equivalence Class",
+        "meaning": "Given an equivalence relation R on a set A, the equivalence class of an element a ∈ A is the set of all elements in A that are related to a, denoted as [a]."
+      },
+      {
+        "term": "Partition",
+        "meaning": "A partition of a set A is a collection of non-empty, disjoint subsets of A whose union is A."
+      },
+      {
+        "term": "Injection",
+        "meaning": "An injection (or one-one function) is a function where distinct inputs map to distinct outputs."
+      },
+      {
+        "term": "Surjection",
+        "meaning": "A surjection (or onto function) is a function where every element in the codomain is mapped to by some element in the domain."
+      },
+      {
+        "term": "Bijection",
+        "meaning": "A bijection is a function that is both an injection and a surjection."
+      }
+    ],
+    "final_summary": "This chapter provides a comprehensive understanding of relations and functions, which are foundational concepts in mathematics. Relations describe how elements from one set are related to elements in another set, and they can be classified based on their properties such as reflexivity, symmetry, and transitivity. Functions are special types of relations where each input has exactly one output. Understanding one-one (injective), onto (surjective), and bijective functions is crucial for higher mathematics. The properties of equivalence relations and the concept of partitioning sets into equivalence classes are also important. Mastery of these concepts will aid in solving complex problems and understanding advanced mathematical theories."
+  },
+  "competency_alignment": [
+    {
+      "competency_type": "Logical Reasoning",
+      "how_this_chapter_supports_it": "This chapter develops logical reasoning by teaching how to analyze and classify relations based on their properties, which is essential for constructing mathematical proofs and solving complex problems."
+    },
+    {
+      "competency_type": "Problem Solving",
+      "how_this_chapter_supports_it": "The concepts of functions and their properties (one-one, onto, bijective) are fundamental tools for problem-solving in various areas of mathematics, including algebra and calculus."
+    },
+    {
+      "competency_type": "Abstract Thinking",
+      "how_this_chapter_supports_it": "Understanding equivalence relations and equivalence classes helps in developing abstract thinking, which is crucial for higher mathematics and theoretical concepts."
+    },
+    {
+      "competency_type": "Mathematical Communication",
+      "how_this_chapter_supports_it": "The ability to define and work with relations and functions improves mathematical communication skills, enabling clearer expression of mathematical ideas and proofs."
+    }
+  ]
+}

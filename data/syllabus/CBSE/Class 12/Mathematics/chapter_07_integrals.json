@@ -1,0 +1,502 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 7,
+    "chapter_name": "Integrals",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "integration-as-inverse-of-differentiation",
+      "title": "Integration as Inverse of Differentiation"
+    },
+    {
+      "id": "integration-by-substitution",
+      "title": "Integration by Substitution"
+    },
+    {
+      "id": "integration-by-partial-fractions",
+      "title": "Integration by Partial Fractions"
+    },
+    {
+      "id": "integration-by-parts",
+      "title": "Integration by Parts"
+    },
+    {
+      "id": "standard-integrals",
+      "title": "Standard Integrals"
+    },
+    {
+      "id": "fundamental-theorem-of-calculus",
+      "title": "Fundamental Theorem of Calculus"
+    },
+    {
+      "id": "properties-of-definite-integrals",
+      "title": "Properties of Definite Integrals"
+    },
+    {
+      "id": "evaluation-of-definite-integrals",
+      "title": "Evaluation of Definite Integrals"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Integration as inverse of differentiation",
+      "Integration by substitution",
+      "Integration by partial fractions",
+      "Integration by parts",
+      "Standard integrals",
+      "Fundamental Theorem of Calculus",
+      "Properties of definite integrals",
+      "Evaluation of definite integrals"
+    ],
+    "learning_objectives": [
+      "Understand integration as the inverse process of differentiation",
+      "Learn various methods of integration including substitution, partial fractions, and integration by parts",
+      "Apply the Fundamental Theorem of Calculus to evaluate definite integrals",
+      "Understand and apply properties of definite integrals",
+      "Evaluate standard integrals and their applications"
+    ],
+    "key_concepts": [
+      {
+        "title": "Integration as Inverse of Differentiation",
+        "explanation": "Integration is the reverse process of differentiation. If a function F(x) is the antiderivative of f(x), then the integral of f(x) with respect to x gives F(x) plus a constant of integration."
+      },
+      {
+        "title": "Integration by Substitution",
+        "explanation": "A method used to simplify integrals by substituting a part of the integrand with a new variable, making the integral easier to evaluate."
+      },
+      {
+        "title": "Integration by Partial Fractions",
+        "explanation": "A technique used to integrate rational functions by expressing them as a sum of simpler fractions whose denominators are factors of the original denominator."
+      },
+      {
+        "title": "Integration by Parts",
+        "explanation": "A method based on the product rule of differentiation, used to integrate products of two functions. It is derived from the formula ∫u dv = uv - ∫v du."
+      },
+      {
+        "title": "Standard Integrals",
+        "explanation": "Integrals of common functions that have known antiderivatives, such as ∫x^n dx, ∫e^x dx, ∫sin(x) dx, etc."
+      },
+      {
+        "title": "Fundamental Theorem of Calculus",
+        "explanation": "Connects differentiation and integration, stating that if F is an antiderivative of f on an interval [a, b], then ∫[a to b] f(x) dx = F(b) - F(a)."
+      },
+      {
+        "title": "Properties of Definite Integrals",
+        "explanation": "Rules that simplify the evaluation of definite integrals, such as linearity, additivity, and symmetry properties."
+      },
+      {
+        "title": "Evaluation of Definite Integrals",
+        "explanation": "The process of computing the value of a definite integral using antiderivatives and the Fundamental Theorem of Calculus."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Integration as Inverse of Differentiation",
+        "content": "Integration is the process of finding a function whose derivative is the given function. If F'(x) = f(x), then F(x) is called the antiderivative or integral of f(x), denoted by ∫f(x) dx = F(x) + C, where C is the constant of integration. This constant arises because the derivative of a constant is zero, so any constant can be added to the antiderivative without changing its derivative.",
+        "important_points": [
+          "The integral of a function is not unique; it includes an arbitrary constant C.",
+          "If two functions have the same derivative, they differ by a constant.",
+          "The process of finding an integral is called integration or anti-differentiation."
+        ]
+      },
+      {
+        "section_title": "Integration by Substitution",
+        "content": "Integration by substitution is used when an integral contains a composite function. The method involves substituting a part of the integrand with a new variable to simplify the integral. This is analogous to the chain rule in differentiation.",
+        "important_points": [
+          "Choose a substitution u = g(x) such that the integral becomes simpler.",
+          "After substitution, change the differential dx to du using du = g'(x) dx.",
+          "Evaluate the integral in terms of the new variable and substitute back to the original variable."
+        ]
+      },
+      {
+        "section_title": "Integration by Partial Fractions",
+        "content": "Partial fraction decomposition is used to integrate rational functions where the degree of the numerator is less than the degree of the denominator. The integrand is expressed as a sum of simpler fractions with linear or quadratic denominators.",
+        "important_points": [
+          "Factorize the denominator completely.",
+          "Express the integrand as a sum of partial fractions.",
+          "Integrate each partial fraction separately.",
+          "Combine the results to get the final integral."
+        ]
+      },
+      {
+        "section_title": "Integration by Parts",
+        "content": "Integration by parts is based on the product rule of differentiation. It is used to integrate products of two functions. The formula is derived from the product rule: d(uv) = u dv + v du, which rearranges to ∫u dv = uv - ∫v du.",
+        "important_points": [
+          "Choose u and dv wisely; LIATE rule (Logarithmic, Inverse trigonometric, Algebraic, Trigonometric, Exponential) can help.",
+          "Differentiate u to get du and integrate dv to get v.",
+          "Apply the formula and simplify the resulting integral."
+        ]
+      },
+      {
+        "section_title": "Standard Integrals",
+        "content": "Standard integrals are integrals of common functions that have known antiderivatives. These include integrals of power functions, exponential functions, trigonometric functions, and inverse trigonometric functions.",
+        "important_points": [
+          "Memorize standard integral formulas for quick evaluation.",
+          "Use substitution or algebraic manipulation to transform integrals into standard forms.",
+          "Combine standard integrals with other methods like partial fractions or integration by parts when necessary."
+        ]
+      },
+      {
+        "section_title": "Fundamental Theorem of Calculus",
+        "content": "The Fundamental Theorem of Calculus links differentiation and integration, showing that they are inverse processes. It consists of two parts: the first part states that integration is the reverse of differentiation, and the second part provides a method to evaluate definite integrals.",
+        "important_points": [
+          "If F is an antiderivative of f on [a, b], then ∫[a to b] f(x) dx = F(b) - F(a).",
+          "This theorem allows us to compute definite integrals using antiderivatives.",
+          "It establishes the connection between the area under a curve and antiderivatives."
+        ]
+      },
+      {
+        "section_title": "Properties of Definite Integrals",
+        "content": "Definite integrals have several properties that simplify their evaluation. These properties include linearity, additivity, and symmetry, which can be used to break down complex integrals into simpler parts.",
+        "important_points": [
+          "∫[a to b] (f(x) + g(x)) dx = ∫[a to b] f(x) dx + ∫[a to b] g(x) dx (Linearity).",
+          "∫[a to b] f(x) dx = -∫[b to a] f(x) dx (Reversal of limits).",
+          "∫[a to a] f(x) dx = 0 (Zero interval).",
+          "If f(x) is even, ∫[-a to a] f(x) dx = 2∫[0 to a] f(x) dx.",
+          "If f(x) is odd, ∫[-a to a] f(x) dx = 0."
+        ]
+      },
+      {
+        "section_title": "Evaluation of Definite Integrals",
+        "content": "Definite integrals are evaluated using the Fundamental Theorem of Calculus. The process involves finding an antiderivative of the integrand and then applying the limits of integration. This method is efficient and avoids the need for Riemann sums.",
+        "important_points": [
+          "Find the antiderivative F(x) of the integrand f(x).",
+          "Evaluate F(x) at the upper limit b and subtract its value at the lower limit a.",
+          "Simplify the result to get the value of the definite integral."
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Basic Integration Formula",
+        "formula": "\\int x^n dx = \\frac{x^{n+1}}{n+1} + C, \\quad n \\neq -1",
+        "meaning": "The integral of x raised to the power n is x raised to the power (n+1) divided by (n+1), plus a constant of integration.",
+        "usage": "Used to integrate power functions where the exponent is not -1."
+      },
+      {
+        "formula_name": "Integration of Exponential Function",
+        "formula": "\\int e^x dx = e^x + C",
+        "meaning": "The integral of the exponential function e^x is e^x plus a constant of integration.",
+        "usage": "Used to integrate functions involving e^x."
+      },
+      {
+        "formula_name": "Integration of Natural Logarithm",
+        "formula": "\\int \\frac{1}{x} dx = \\ln|x| + C",
+        "meaning": "The integral of 1/x is the natural logarithm of the absolute value of x, plus a constant of integration.",
+        "usage": "Used to integrate functions involving 1/x."
+      },
+      {
+        "formula_name": "Integration of Trigonometric Functions",
+        "formula": "\\int \\sin(x) dx = -\\cos(x) + C, \\quad \\int \\cos(x) dx = \\sin(x) + C, \\quad \\int \\sec^2(x) dx = \\tan(x) + C",
+        "meaning": "These formulas give the antiderivatives of sine, cosine, and secant squared functions.",
+        "usage": "Used to integrate basic trigonometric functions."
+      },
+      {
+        "formula_name": "Integration by Substitution",
+        "formula": "Let u = g(x), then \\int f(g(x))g'(x) dx = \\int f(u) du",
+        "meaning": "Substituting u = g(x) simplifies the integral by transforming it into a simpler form in terms of u.",
+        "usage": "Used when the integrand is a composite function."
+      },
+      {
+        "formula_name": "Integration by Parts",
+        "formula": "\\int u dv = uv - \\int v du",
+        "meaning": "This formula is derived from the product rule of differentiation and is used to integrate products of two functions.",
+        "usage": "Used to integrate products of functions where one function is easily differentiable and the other is easily integrable."
+      },
+      {
+        "formula_name": "Partial Fractions Decomposition",
+        "formula": "For a rational function \\frac{P(x)}{Q(x)}, where deg(P) < deg(Q), express it as a sum of simpler fractions based on the factors of Q(x).",
+        "meaning": "Breaking down a complex rational function into simpler fractions that can be integrated individually.",
+        "usage": "Used to integrate rational functions with polynomial denominators."
+      },
+      {
+        "formula_name": "Fundamental Theorem of Calculus",
+        "formula": "\\int_{a}^{b} f(x) dx = F(b) - F(a), \\quad \\text{where} \\quad F'(x) = f(x)",
+        "meaning": "This theorem connects differentiation and integration, allowing the evaluation of definite integrals using antiderivatives.",
+        "usage": "Used to compute the exact value of a definite integral."
+      },
+      {
+        "formula_name": "Linearity of Definite Integrals",
+        "formula": "\\int_{a}^{b} (k_1 f(x) + k_2 g(x)) dx = k_1 \\int_{a}^{b} f(x) dx + k_2 \\int_{a}^{b} g(x) dx",
+        "meaning": "Definite integrals are linear, meaning they can be distributed over addition and scalar multiplication.",
+        "usage": "Used to simplify the evaluation of integrals involving sums or scalar multiples of functions."
+      },
+      {
+        "formula_name": "Additivity of Definite Integrals",
+        "formula": "\\int_{a}^{b} f(x) dx = \\int_{a}^{c} f(x) dx + \\int_{c}^{b} f(x) dx",
+        "meaning": "The integral over an interval can be split into the sum of integrals over subintervals.",
+        "usage": "Used to break down complex integrals into simpler parts."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Antiderivative",
+        "definition": "A function F(x) is called an antiderivative of f(x) if F'(x) = f(x)."
+      },
+      {
+        "term": "Indefinite Integral",
+        "definition": "The integral of a function without specified limits, represented as ∫f(x) dx = F(x) + C, where C is the constant of integration."
+      },
+      {
+        "term": "Definite Integral",
+        "definition": "The integral of a function with specified limits, represented as ∫[a to b] f(x) dx, which gives a numerical value representing the area under the curve of f(x) from a to b."
+      },
+      {
+        "term": "Constant of Integration",
+        "definition": "The arbitrary constant C added to an indefinite integral, representing the family of all antiderivatives of the integrand."
+      },
+      {
+        "term": "Integration by Substitution",
+        "definition": "A method of integration that involves substituting a part of the integrand with a new variable to simplify the integral."
+      },
+      {
+        "term": "Integration by Parts",
+        "definition": "A method of integration based on the product rule of differentiation, used to integrate products of two functions."
+      },
+      {
+        "term": "Partial Fractions",
+        "definition": "A technique used to decompose a rational function into a sum of simpler fractions, making it easier to integrate."
+      },
+      {
+        "term": "Fundamental Theorem of Calculus",
+        "definition": "A theorem that connects differentiation and integration, showing that they are inverse processes and providing a method to evaluate definite integrals."
+      },
+      {
+        "term": "Definite Integral Properties",
+        "definition": "Rules that simplify the evaluation of definite integrals, such as linearity, additivity, and symmetry properties."
+      },
+      {
+        "term": "Standard Integrals",
+        "definition": "Integrals of common functions that have known antiderivatives, such as ∫x^n dx, ∫e^x dx, ∫sin(x) dx, etc."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Linearity of Integration",
+        "statement": "The integral of a sum is the sum of the integrals, and constants can be factored out: ∫(k1f(x) + k2g(x)) dx = k1∫f(x) dx + k2∫g(x) dx.",
+        "meaning": "This property allows us to break down complex integrals into simpler parts and handle scalar multiples easily."
+      },
+      {
+        "property_name": "Additivity of Definite Integrals",
+        "statement": "The integral over an interval [a, b] can be split into the sum of integrals over subintervals [a, c] and [c, b]: ∫[a to b] f(x) dx = ∫[a to c] f(x) dx + ∫[c to b] f(x) dx.",
+        "meaning": "This property simplifies the evaluation of integrals over complex intervals by breaking them into simpler parts."
+      },
+      {
+        "property_name": "Reversal of Limits",
+        "statement": "Reversing the limits of integration changes the sign of the integral: ∫[a to b] f(x) dx = -∫[b to a] f(x) dx.",
+        "meaning": "This property is useful when the limits are given in reverse order or when simplifying expressions."
+      },
+      {
+        "property_name": "Zero Interval",
+        "statement": "The integral over an interval where the upper and lower limits are the same is zero: ∫[a to a] f(x) dx = 0.",
+        "meaning": "This property is a direct consequence of the definition of definite integrals."
+      },
+      {
+        "property_name": "Even Function Property",
+        "statement": "If f(x) is an even function (f(-x) = f(x)), then ∫[-a to a] f(x) dx = 2∫[0 to a] f(x) dx.",
+        "meaning": "This property simplifies the evaluation of integrals of even functions over symmetric intervals."
+      },
+      {
+        "property_name": "Odd Function Property",
+        "statement": "If f(x) is an odd function (f(-x) = -f(x)), then ∫[-a to a] f(x) dx = 0.",
+        "meaning": "This property simplifies the evaluation of integrals of odd functions over symmetric intervals."
+      },
+      {
+        "property_name": "Integration by Substitution Property",
+        "statement": "If u = g(x) is a differentiable function whose range is an interval I, and f is continuous on I, then ∫f(g(x))g'(x) dx = ∫f(u) du.",
+        "meaning": "This property is the foundation of the substitution method in integration."
+      },
+      {
+        "property_name": "Integration by Parts Property",
+        "statement": "If u and v are differentiable functions of x, then ∫u dv = uv - ∫v du.",
+        "meaning": "This property is derived from the product rule of differentiation and is used to integrate products of functions."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Integration by Substitution",
+        "steps": [
+          "Identify a substitution u = g(x) that simplifies the integrand.",
+          "Compute du = g'(x) dx.",
+          "Rewrite the integral in terms of u and du.",
+          "Integrate with respect to u.",
+          "Substitute back to the original variable x."
+        ]
+      },
+      {
+        "method_name": "Integration by Partial Fractions",
+        "steps": [
+          "Factorize the denominator Q(x) completely.",
+          "Express the integrand P(x)/Q(x) as a sum of partial fractions.",
+          "Integrate each partial fraction separately.",
+          "Combine the results to get the final integral."
+        ]
+      },
+      {
+        "method_name": "Integration by Parts",
+        "steps": [
+          "Identify u and dv in the integrand.",
+          "Differentiate u to get du.",
+          "Integrate dv to get v.",
+          "Apply the formula ∫u dv = uv - ∫v du.",
+          "Simplify the resulting integral and solve."
+        ]
+      },
+      {
+        "method_name": "Evaluating Definite Integrals",
+        "steps": [
+          "Find the antiderivative F(x) of the integrand f(x).",
+          "Evaluate F(x) at the upper limit b: F(b).",
+          "Evaluate F(x) at the lower limit a: F(a).",
+          "Compute F(b) - F(a) to get the value of the definite integral."
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Integration by Substitution",
+        "explanation": "Evaluate the integral ∫2x e^{x^2} dx.",
+        "steps": [
+          "Let u = x^2. Then du = 2x dx.",
+          "Rewrite the integral as ∫e^u du.",
+          "Integrate to get e^u + C.",
+          "Substitute back to get e^{x^2} + C."
+        ]
+      },
+      {
+        "title": "Integration by Partial Fractions",
+        "explanation": "Evaluate the integral ∫(3x + 5)/(x^2 - x - 6) dx.",
+        "steps": [
+          "Factorize the denominator: x^2 - x - 6 = (x - 3)(x + 2).",
+          "Express the integrand as A/(x - 3) + B/(x + 2).",
+          "Solve for A and B: 3x + 5 = A(x + 2) + B(x - 3).",
+          "Substitute A = 11/5 and B = 4/5.",
+          "Integrate to get (11/5)ln|x - 3| + (4/5)ln|x + 2| + C."
+        ]
+      },
+      {
+        "title": "Integration by Parts",
+        "explanation": "Evaluate the integral ∫x e^x dx.",
+        "steps": [
+          "Let u = x and dv = e^x dx.",
+          "Then du = dx and v = e^x.",
+          "Apply the formula: ∫x e^x dx = x e^x - ∫e^x dx.",
+          "Integrate to get x e^x - e^x + C.",
+          "Simplify to (x - 1)e^x + C."
+        ]
+      },
+      {
+        "title": "Evaluating Definite Integrals",
+        "explanation": "Evaluate the integral ∫[0 to 1] (3x^2 + 2x + 1) dx.",
+        "steps": [
+          "Find the antiderivative: F(x) = x^3 + x^2 + x.",
+          "Evaluate F(1) = 1 + 1 + 1 = 3.",
+          "Evaluate F(0) = 0 + 0 + 0 = 0.",
+          "Compute F(1) - F(0) = 3 - 0 = 3."
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Forgetting the constant of integration in indefinite integrals.",
+        "correction": "Always add the constant of integration C to indefinite integrals."
+      },
+      {
+        "mistake": "Incorrect substitution in integration by substitution.",
+        "correction": "Ensure that the substitution u = g(x) simplifies the integral and that du = g'(x) dx is correctly computed."
+      },
+      {
+        "mistake": "Choosing u and dv incorrectly in integration by parts.",
+        "correction": "Follow the LIATE rule (Logarithmic, Inverse trigonometric, Algebraic, Trigonometric, Exponential) to choose u and dv wisely."
+      },
+      {
+        "mistake": "Not factorizing the denominator completely in partial fractions.",
+        "correction": "Factorize the denominator completely before expressing the integrand as partial fractions."
+      },
+      {
+        "mistake": "Ignoring the limits of integration when substituting in definite integrals.",
+        "correction": "When substituting in definite integrals, change the limits of integration to match the new variable."
+      },
+      {
+        "mistake": "Misapplying the Fundamental Theorem of Calculus.",
+        "correction": "Ensure that the antiderivative F(x) is correctly evaluated at the upper and lower limits."
+      }
+    ],
+    "exam_notes": [
+      "Always check if the integrand can be simplified before applying integration methods.",
+      "Memorize standard integral formulas for quick evaluation.",
+      "Practice substitution, partial fractions, and integration by parts to gain proficiency.",
+      "Understand the properties of definite integrals to simplify complex integrals.",
+      "Ensure correct application of limits in definite integrals.",
+      "Be careful with signs when reversing limits or dealing with odd/even functions."
+    ],
+    "quick_revision_points": [
+      "Integration is the inverse of differentiation.",
+      "∫x^n dx = x^{n+1}/(n+1) + C, n ≠ -1.",
+      "∫e^x dx = e^x + C.",
+      "∫1/x dx = ln|x| + C.",
+      "∫sin(x) dx = -cos(x) + C.",
+      "∫cos(x) dx = sin(x) + C.",
+      "Integration by substitution: Let u = g(x), then ∫f(g(x))g'(x) dx = ∫f(u) du.",
+      "Integration by parts: ∫u dv = uv - ∫v du.",
+      "Partial fractions: Decompose P(x)/Q(x) into simpler fractions.",
+      "Fundamental Theorem of Calculus: ∫[a to b] f(x) dx = F(b) - F(a).",
+      "Linearity: ∫(k1f(x) + k2g(x)) dx = k1∫f(x) dx + k2∫g(x) dx.",
+      "Additivity: ∫[a to b] f(x) dx = ∫[a to c] f(x) dx + ∫[c to b] f(x) dx.",
+      "Reversal of limits: ∫[a to b] f(x) dx = -∫[b to a] f(x) dx.",
+      "Even function: ∫[-a to a] f(x) dx = 2∫[0 to a] f(x) dx.",
+      "Odd function: ∫[-a to a] f(x) dx = 0."
+    ],
+    "glossary": [
+      {
+        "term": "Antiderivative",
+        "meaning": "A function whose derivative is the given function."
+      },
+      {
+        "term": "Indefinite Integral",
+        "meaning": "The integral of a function without specified limits, including a constant of integration."
+      },
+      {
+        "term": "Definite Integral",
+        "meaning": "The integral of a function with specified limits, representing the area under the curve."
+      },
+      {
+        "term": "Constant of Integration",
+        "meaning": "The arbitrary constant added to an indefinite integral."
+      },
+      {
+        "term": "Substitution",
+        "meaning": "A method of integration that simplifies the integrand by changing variables."
+      },
+      {
+        "term": "Partial Fractions",
+        "meaning": "A technique to decompose a rational function into simpler fractions for easier integration."
+      },
+      {
+        "term": "Integration by Parts",
+        "meaning": "A method to integrate products of two functions using the product rule of differentiation."
+      },
+      {
+        "term": "Fundamental Theorem of Calculus",
+        "meaning": "A theorem connecting differentiation and integration, allowing the evaluation of definite integrals."
+      },
+      {
+        "term": "Linearity",
+        "meaning": "The property that the integral of a sum is the sum of the integrals, and constants can be factored out."
+      },
+      {
+        "term": "Additivity",
+        "meaning": "The property that the integral over an interval can be split into the sum of integrals over subintervals."
+      }
+    ],
+    "final_summary": "This chapter covers the concept of integration as the inverse process of differentiation, various methods of integration including substitution, partial fractions, and integration by parts, and the evaluation of definite integrals using the Fundamental Theorem of Calculus. Key topics include standard integrals, properties of definite integrals, and their applications. Understanding these concepts is essential for solving problems in calculus and applying integration to real-world scenarios."
+  }
+}

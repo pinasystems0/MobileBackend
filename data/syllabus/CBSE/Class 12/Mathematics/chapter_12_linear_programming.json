@@ -1,0 +1,356 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 5,
+    "unit_name": "Linear Programming",
+    "chapter_number": 12,
+    "chapter_name": "Linear Programming",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "chapter-overview",
+      "title": "Chapter Overview"
+    },
+    {
+      "id": "syllabus-scope",
+      "title": "Syllabus Scope"
+    },
+    {
+      "id": "learning-objectives",
+      "title": "Learning Objectives"
+    },
+    {
+      "id": "key-concepts",
+      "title": "Key Concepts"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Introduction and terminology of Linear Programming",
+      "Constraints, objective function, and optimization in Linear Programming",
+      "Graphical method for solving Linear Programming problems with two variables",
+      "Feasible and infeasible regions in the context of Linear Programming",
+      "Optimal feasible solutions and their determination"
+    ],
+    "learning_objectives": [
+      "Understand the basic terminology and concepts of Linear Programming",
+      "Learn to formulate Linear Programming problems with constraints and objective functions",
+      "Master the graphical method for solving two-variable Linear Programming problems",
+      "Identify feasible and infeasible regions on the graph",
+      "Determine optimal feasible solutions using corner point method"
+    ],
+    "key_concepts": [
+      {
+        "title": "Linear Programming",
+        "explanation": "Linear Programming is a mathematical technique used for optimizing a linear objective function subject to linear constraints. It helps in making the best possible decisions in resource allocation problems."
+      },
+      {
+        "title": "Objective Function",
+        "explanation": "A linear function that needs to be maximized or minimized in a Linear Programming problem, representing the goal of the optimization."
+      },
+      {
+        "title": "Constraints",
+        "explanation": "Linear inequalities or equations that represent the limitations or restrictions on the decision variables in a Linear Programming problem."
+      },
+      {
+        "title": "Feasible Region",
+        "explanation": "The set of all possible points that satisfy all the constraints of a Linear Programming problem, represented graphically as a region on the coordinate plane."
+      },
+      {
+        "title": "Optimal Solution",
+        "explanation": "A point in the feasible region that gives the maximum or minimum value of the objective function, representing the best possible solution to the problem."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Introduction to Linear Programming",
+        "content": "Linear Programming (LP) is a mathematical method used for optimizing a linear objective function, subject to linear equality and inequality constraints. It finds applications in various fields such as economics, business, engineering, and military operations. The fundamental components of an LP problem include decision variables, objective function, and constraints. Decision variables represent the quantities to be determined, while the objective function defines the goal of optimization. Constraints are the restrictions that limit the values of decision variables.",
+        "important_points": [
+          "LP deals with linear relationships between variables",
+          "The objective function and constraints must be linear",
+          "Decision variables are non-negative in standard LP problems",
+          "LP problems can be classified as maximization or minimization problems"
+        ]
+      },
+      {
+        "section_title": "Constraints and Objective Function",
+        "content": "Constraints in LP problems are expressed as linear inequalities or equations. They represent the limitations on resources, capacities, or other factors. The objective function is a linear expression that needs to be maximized or minimized. The standard form of an LP problem includes non-negative decision variables, a linear objective function, and linear constraints.",
+        "important_points": [
+          "Constraints can be of the form ≤, ≥, or =",
+          "All constraints must be satisfied simultaneously",
+          "The objective function guides the optimization process",
+          "Non-negativity constraints are common in LP problems"
+        ]
+      },
+      {
+        "section_title": "Graphical Method for Two Variables",
+        "content": "The graphical method is used to solve LP problems with two decision variables. It involves plotting the constraints on a coordinate plane to identify the feasible region. The optimal solution, if it exists, will be at one of the corner points of the feasible region. This method provides a visual representation of the problem and helps in understanding the relationship between constraints and the objective function.",
+        "important_points": [
+          "Only applicable for problems with two decision variables",
+          "Constraints are plotted as straight lines",
+          "Feasible region is the intersection of all constraint regions",
+          "Corner points are evaluated for optimal solution"
+        ]
+      },
+      {
+        "section_title": "Feasible and Infeasible Regions",
+        "content": "The feasible region is the set of all points that satisfy all the constraints of an LP problem. It represents all possible solutions that meet the given restrictions. An infeasible region consists of points that violate at least one constraint. The feasible region can be bounded (finite area) or unbounded (infinite area). The optimal solution, if it exists, will always be at a corner point of the feasible region.",
+        "important_points": [
+          "Feasible region is convex",
+          "Corner points are vertices of the feasible region",
+          "Infeasible problems have no solution",
+          "Unbounded feasible regions may lead to unbounded solutions"
+        ]
+      },
+      {
+        "section_title": "Optimal Feasible Solutions",
+        "content": "An optimal feasible solution is a point in the feasible region that gives the maximum or minimum value of the objective function. The fundamental theorem of LP states that if an optimal solution exists, it must occur at a corner point of the feasible region. The corner point method involves evaluating the objective function at each corner point to find the optimal solution.",
+        "important_points": [
+          "Optimal solution may not exist for infeasible problems",
+          "Multiple optimal solutions may exist",
+          "Unbounded problems have no finite optimal solution",
+          "Sensitivity analysis helps understand solution stability"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Standard Form of Linear Programming Problem",
+        "formula": "Maximize or Minimize Z = c₁x₁ + c₂x₂ + ... + cₙxₙ subject to a₁₁x₁ + a₁₂x₂ + ... + a₁ₙxₙ ≤ b₁, a₂₁x₁ + a₂₂x₂ + ... + a₂ₙxₙ ≤ b₂, ..., aₘ₁x₁ + aₘ₂x₂ + ... + aₘₙxₙ ≤ bₘ, x₁, x₂, ..., xₙ ≥ 0",
+        "meaning": "Z represents the objective function to be optimized, x₁, x₂, ..., xₙ are decision variables, c₁, c₂, ..., cₙ are coefficients of the objective function, aᵢⱼ are coefficients of constraints, and bᵢ are right-hand side constants of constraints.",
+        "usage": "Used to formulate LP problems in standard form for analysis and solution."
+      },
+      {
+        "formula_name": "Corner Point Method",
+        "formula": "Evaluate Z = c₁x₁ + c₂x₂ at each corner point (x₁, x₂) of the feasible region to find the optimal solution.",
+        "meaning": "The objective function is evaluated at each vertex of the feasible region to determine which point gives the maximum or minimum value.",
+        "usage": "Used in graphical method to find optimal solutions for two-variable LP problems."
+      },
+      {
+        "formula_name": "Feasibility Condition",
+        "formula": "A point (x₁, x₂) is feasible if it satisfies all constraints: aᵢ₁x₁ + aᵢ₂x₂ ≤ bᵢ for all i, and x₁, x₂ ≥ 0",
+        "meaning": "A point is feasible if it lies within the feasible region defined by all constraints.",
+        "usage": "Used to check whether a given solution satisfies all problem constraints."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Linear Programming",
+        "definition": "A mathematical technique for optimizing a linear objective function subject to linear constraints."
+      },
+      {
+        "term": "Decision Variables",
+        "definition": "Variables that represent the quantities to be determined in an optimization problem."
+      },
+      {
+        "term": "Objective Function",
+        "definition": "A linear function that needs to be maximized or minimized in an optimization problem."
+      },
+      {
+        "term": "Constraints",
+        "definition": "Linear inequalities or equations that represent limitations or restrictions in an optimization problem."
+      },
+      {
+        "term": "Feasible Region",
+        "definition": "The set of all points that satisfy all the constraints of an optimization problem."
+      },
+      {
+        "term": "Infeasible Region",
+        "definition": "The set of points that violate at least one constraint of an optimization problem."
+      },
+      {
+        "term": "Optimal Solution",
+        "definition": "A point in the feasible region that gives the maximum or minimum value of the objective function."
+      },
+      {
+        "term": "Corner Point",
+        "definition": "A vertex of the feasible region where two or more constraint boundaries intersect."
+      },
+      {
+        "term": "Bounded Feasible Region",
+        "definition": "A feasible region with finite area, ensuring the existence of optimal solutions."
+      },
+      {
+        "term": "Unbounded Feasible Region",
+        "definition": "A feasible region with infinite area, which may lead to unbounded solutions."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Convexity of Feasible Region",
+        "statement": "The feasible region of a Linear Programming problem is always convex.",
+        "meaning": "Any line segment joining two points in the feasible region lies entirely within the feasible region."
+      },
+      {
+        "property_name": "Existence of Optimal Solution",
+        "statement": "If the feasible region is bounded and non-empty, an optimal solution exists.",
+        "meaning": "A bounded feasible region guarantees the existence of at least one optimal solution."
+      },
+      {
+        "property_name": "Corner Point Property",
+        "statement": "If an optimal solution exists, it must occur at a corner point of the feasible region.",
+        "meaning": "The optimal solution can be found by evaluating the objective function only at the corner points."
+      },
+      {
+        "property_name": "Fundamental Theorem of Linear Programming",
+        "statement": "If a linear programming problem has an optimal solution, then at least one optimal solution is a corner point of the feasible region.",
+        "meaning": "The optimal solution can be found among the corner points of the feasible region."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Formulating a Linear Programming Problem",
+        "steps": [
+          "Identify the decision variables",
+          "Formulate the objective function to be maximized or minimized",
+          "List all the constraints as linear inequalities or equations",
+          "Include non-negativity constraints for decision variables",
+          "Ensure all expressions are linear"
+        ]
+      },
+      {
+        "method_name": "Graphical Method for Two Variables",
+        "steps": [
+          "Plot each constraint as a straight line on the coordinate plane",
+          "Identify the feasible region by shading the area that satisfies all constraints",
+          "Find the corner points of the feasible region by solving pairs of constraint equations",
+          "Evaluate the objective function at each corner point",
+          "Select the point that gives the optimal value of the objective function"
+        ]
+      },
+      {
+        "method_name": "Corner Point Method",
+        "steps": [
+          "Identify all corner points of the feasible region",
+          "Evaluate the objective function at each corner point",
+          "Compare the values to find the maximum or minimum",
+          "Select the corner point that gives the optimal value"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Maximizing Profit for a Manufacturing Problem",
+        "explanation": "A company produces two products A and B. Each unit of A requires 2 hours of machine time and 1 hour of labor, while each unit of B requires 1 hour of machine time and 3 hours of labor. The company has 100 hours of machine time and 90 hours of labor available per week. The profit per unit is ₹20 for A and ₹30 for B. Formulate and solve the LP problem to maximize weekly profit.",
+        "steps": [
+          "Define decision variables: Let x₁ = number of units of product A, x₂ = number of units of product B",
+          "Form objective function: Maximize Z = 20x₁ + 30x₂",
+          "List constraints: 2x₁ + x₂ ≤ 100 (machine time), x₁ + 3x₂ ≤ 90 (labor time), x₁ ≥ 0, x₂ ≥ 0",
+          "Plot constraints: Draw lines 2x₁ + x₂ = 100 and x₁ + 3x₂ = 90",
+          "Identify feasible region: The area satisfying all constraints",
+          "Find corner points: (0,0), (50,0), (30,20), (0,30)",
+          "Evaluate objective function at each corner point",
+          "Select optimal solution: (30,20) gives maximum profit of ₹1200"
+        ]
+      },
+      {
+        "title": "Minimizing Cost for a Diet Problem",
+        "explanation": "A dietitian needs to design a diet using two types of food F₁ and F₂. Each unit of F₁ provides 2 units of vitamin A and 1 unit of vitamin B, while each unit of F₂ provides 1 unit of vitamin A and 2 units of vitamin B. The diet must contain at least 8 units of vitamin A and 10 units of vitamin B. The cost per unit is ₹4 for F₁ and ₹5 for F₂. Formulate and solve the LP problem to minimize cost.",
+        "steps": [
+          "Define decision variables: Let x₁ = units of food F₁, x₂ = units of food F₂",
+          "Form objective function: Minimize Z = 4x₁ + 5x₂",
+          "List constraints: 2x₁ + x₂ ≥ 8 (vitamin A), x₁ + 2x₂ ≥ 10 (vitamin B), x₁ ≥ 0, x₂ ≥ 0",
+          "Plot constraints: Draw lines 2x₁ + x₂ = 8 and x₁ + 2x₂ = 10",
+          "Identify feasible region: The area satisfying all constraints",
+          "Find corner points: (0,8), (2,4), (10,0)",
+          "Evaluate objective function at each corner point",
+          "Select optimal solution: (2,4) gives minimum cost of ₹28"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Ignoring non-negativity constraints",
+        "correction": "Always include x₁ ≥ 0, x₂ ≥ 0, etc. in LP problems as decision variables typically represent quantities that cannot be negative."
+      },
+      {
+        "mistake": "Incorrectly plotting constraints",
+        "correction": "Ensure constraints are plotted accurately by finding two points on each line and drawing straight lines. Check which side of the line satisfies the inequality."
+      },
+      {
+        "mistake": "Missing corner points",
+        "correction": "Identify all corner points by solving pairs of constraint equations. Missing any corner point may lead to incorrect optimal solution."
+      },
+      {
+        "mistake": "Evaluating objective function incorrectly",
+        "correction": "Double-check calculations when evaluating the objective function at corner points. Small arithmetic errors can lead to wrong conclusions."
+      },
+      {
+        "mistake": "Assuming all feasible regions are bounded",
+        "correction": "Not all feasible regions are bounded. Some problems have unbounded feasible regions which may lead to unbounded solutions."
+      }
+    ],
+    "exam_notes": [
+      "Understand the difference between maximization and minimization problems",
+      "Remember to include non-negativity constraints for all decision variables",
+      "Practice plotting constraints accurately on graph paper",
+      "Identify all corner points by solving pairs of constraint equations",
+      "Evaluate objective function carefully at each corner point",
+      "Check whether the feasible region is bounded or unbounded",
+      "Understand that optimal solution occurs at corner points of feasible region",
+      "Be prepared to interpret real-world problems into mathematical LP formulations",
+      "Practice solving different types of LP problems to build confidence",
+      "Understand the significance of each component in LP problem formulation"
+    ],
+    "quick_revision_points": [
+      "Linear Programming optimizes linear objective function subject to linear constraints",
+      "Decision variables must be non-negative",
+      "Feasible region is where all constraints are satisfied",
+      "Optimal solution occurs at corner points of feasible region",
+      "Graphical method works only for two-variable problems",
+      "Corner point method evaluates objective function at each vertex",
+      "Bounded feasible regions guarantee optimal solutions",
+      "Unbounded regions may lead to unbounded solutions",
+      "Constraints can be ≤, ≥, or = type",
+      "Objective function guides the optimization process"
+    ],
+    "glossary": [
+      {
+        "term": "Decision Variables",
+        "meaning": "Variables that represent the quantities to be determined in an optimization problem."
+      },
+      {
+        "term": "Objective Function",
+        "meaning": "A linear function that needs to be maximized or minimized in an optimization problem."
+      },
+      {
+        "term": "Constraints",
+        "meaning": "Linear inequalities or equations that represent limitations or restrictions in an optimization problem."
+      },
+      {
+        "term": "Feasible Region",
+        "meaning": "The set of all points that satisfy all the constraints of an optimization problem."
+      },
+      {
+        "term": "Infeasible Region",
+        "meaning": "The set of points that violate at least one constraint of an optimization problem."
+      },
+      {
+        "term": "Corner Point",
+        "meaning": "A vertex of the feasible region where two or more constraint boundaries intersect."
+      },
+      {
+        "term": "Bounded Feasible Region",
+        "meaning": "A feasible region with finite area, ensuring the existence of optimal solutions."
+      },
+      {
+        "term": "Unbounded Feasible Region",
+        "meaning": "A feasible region with infinite area, which may lead to unbounded solutions."
+      },
+      {
+        "term": "Optimal Solution",
+        "meaning": "A point in the feasible region that gives the maximum or minimum value of the objective function."
+      },
+      {
+        "term": "Graphical Method",
+        "meaning": "A method for solving LP problems with two variables by plotting constraints and identifying feasible region."
+      }
+    ],
+    "final_summary": "Linear Programming is a mathematical technique for optimizing a linear objective function subject to linear constraints. The key components include decision variables, objective function, and constraints. The graphical method is used for two-variable problems, where constraints are plotted to identify the feasible region. The optimal solution, if it exists, occurs at a corner point of the feasible region. The corner point method evaluates the objective function at each vertex to find the optimal solution. Understanding the formulation of LP problems, plotting constraints accurately, and identifying corner points are crucial skills. The chapter covers fundamental concepts like feasible and infeasible regions, bounded and unbounded problems, and the properties of LP solutions. Mastery of these concepts enables solving real-world optimization problems efficiently."
+  }
+}

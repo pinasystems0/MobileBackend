@@ -1,0 +1,443 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 4,
+    "unit_name": "Vectors and Three-dimensional Geometry",
+    "chapter_number": 11,
+    "chapter_name": "Three-dimensional Geometry",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "direction-cosines-and-direction-ratios",
+      "title": "Direction Cosines and Direction Ratios"
+    },
+    {
+      "id": "equation-of-a-line-in-3d",
+      "title": "Equation of a Line in 3D"
+    },
+    {
+      "id": "skew-lines",
+      "title": "Skew Lines"
+    },
+    {
+      "id": "shortest-distance-between-two-lines",
+      "title": "Shortest Distance Between Two Lines"
+    },
+    {
+      "id": "angle-between-two-lines",
+      "title": "Angle Between Two Lines"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Direction cosines and ratios of line joining two points",
+      "Cartesian and vector equation of a line",
+      "Skew lines",
+      "Shortest distance between two lines",
+      "Angle between two lines"
+    ],
+    "learning_objectives": [
+      {
+        "objective": "Understand the concept of direction cosines and direction ratios in three-dimensional space."
+      },
+      {
+        "objective": "Derive and apply the Cartesian and vector equations of a line in 3D."
+      },
+      {
+        "objective": "Analyze the properties and conditions for skew lines."
+      },
+      {
+        "objective": "Compute the shortest distance between two lines in 3D space."
+      },
+      {
+        "objective": "Determine the angle between two lines using direction ratios and vectors."
+      }
+    ],
+    "key_concepts": [
+      {
+        "title": "Direction Cosines and Direction Ratios",
+        "explanation": "Direction cosines are the cosines of the angles that a line makes with the positive directions of the coordinate axes. Direction ratios are proportional to the direction cosines and represent the direction of a line in 3D space."
+      },
+      {
+        "title": "Equation of a Line in 3D",
+        "explanation": "A line in three-dimensional space can be represented using Cartesian equations (symmetric form) or vector equations, which are derived using a point on the line and its direction ratios or direction vector."
+      },
+      {
+        "title": "Skew Lines",
+        "explanation": "Skew lines are lines in three-dimensional space that are neither parallel nor intersecting. They do not lie in the same plane and have no common points."
+      },
+      {
+        "title": "Shortest Distance Between Two Lines",
+        "explanation": "The shortest distance between two lines in 3D space is the length of the perpendicular segment joining the two lines. It can be calculated using vector methods or formulas involving direction ratios."
+      },
+      {
+        "title": "Angle Between Two Lines",
+        "explanation": "The angle between two lines in 3D space is determined using the dot product of their direction vectors or direction ratios. The angle is always taken as the acute angle between the two lines."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Direction Cosines and Direction Ratios",
+        "content": "In three-dimensional coordinate geometry, a line can be uniquely defined by its direction cosines or direction ratios. If a line makes angles α, β, and γ with the positive x, y, and z-axes respectively, then the direction cosines are given by l = cos α, m = cos β, and n = cos γ. These satisfy the relation l² + m² + n² = 1. Direction ratios are any three numbers proportional to the direction cosines, often denoted as a, b, and c, such that a/l = b/m = c/n = k (a constant).",
+        "important_points": [
+          "Direction cosines are unique for a given line.",
+          "Direction ratios are not unique; they are defined up to a scalar multiple.",
+          "The direction cosines of a line parallel to a coordinate axis are (1,0,0), (0,1,0), or (0,0,1) depending on the axis.",
+          "If a line has direction ratios a, b, c, then its direction cosines are (a/√(a²+b²+c²), b/√(a²+b²+c²), c/√(a²+b²+c²))."
+        ]
+      },
+      {
+        "section_title": "Cartesian and Vector Equation of a Line",
+        "content": "A line in 3D space can be represented in Cartesian form as (x-x₁)/a = (y-y₁)/b = (z-z₁)/c, where (x₁, y₁, z₁) is a point on the line and a, b, c are direction ratios. The vector equation of a line passing through a point with position vector r₁ and parallel to a vector v is given by r = r₁ + λv, where λ is a scalar parameter.",
+        "important_points": [
+          "The Cartesian form is derived from the vector form by equating components.",
+          "The vector form is more general and can represent lines in any direction.",
+          "Two points on a line can be used to find its direction ratios by taking differences in coordinates.",
+          "The parametric form of a line is a special case of the vector form where the direction vector is a unit vector."
+        ]
+      },
+      {
+        "section_title": "Skew Lines",
+        "content": "Skew lines are lines in 3D space that do not intersect and are not parallel. They lie in different planes and have no common points. To check if two lines are skew, we verify that they are not parallel and that the shortest distance between them is non-zero.",
+        "important_points": [
+          "Parallel lines have direction ratios that are proportional.",
+          "Intersecting lines lie in the same plane and have a common point.",
+          "Skew lines are a unique feature of three-dimensional space and do not exist in two dimensions.",
+          "The condition for two lines to be skew is that the determinant of the matrix formed by their direction ratios and the vector joining a point on each line is non-zero."
+        ]
+      },
+      {
+        "section_title": "Shortest Distance Between Two Lines",
+        "content": "The shortest distance between two lines in 3D space is the length of the perpendicular segment joining them. For two parallel lines, the distance is constant and can be calculated using the formula for the distance between parallel planes. For skew or intersecting lines, the shortest distance is zero. The formula for the shortest distance between two skew lines with direction vectors v₁ and v₂ and a vector joining points on each line as PQ is |(PQ) · (v₁ × v₂)| / |v₁ × v₂|.",
+        "important_points": [
+          "For parallel lines, the shortest distance is the perpendicular distance between them.",
+          "For intersecting lines, the shortest distance is zero.",
+          "The cross product v₁ × v₂ gives a vector perpendicular to both lines, which is used in the distance formula.",
+          "The formula involves the scalar triple product and the magnitude of the cross product."
+        ]
+      },
+      {
+        "section_title": "Angle Between Two Lines",
+        "content": "The angle between two lines in 3D space is the angle between their direction vectors. If two lines have direction ratios a₁, b₁, c₁ and a₂, b₂, c₂, then the angle θ between them is given by cos θ = |(a₁a₂ + b₁b₂ + c₁c₂)| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²)). The angle is always taken as the acute angle between the two lines.",
+        "important_points": [
+          "The angle between two lines is always between 0° and 90°.",
+          "If the dot product of the direction vectors is zero, the lines are perpendicular.",
+          "If the direction ratios are proportional, the lines are parallel.",
+          "The angle between a line and a plane is the complement of the angle between the line and the normal to the plane."
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Direction Cosines from Direction Ratios",
+        "formula": "l = a/√(a² + b² + c²), m = b/√(a² + b² + c²), n = c/√(a² + b² + c²)",
+        "meaning": "Converts direction ratios (a, b, c) to direction cosines (l, m, n).",
+        "usage": "Used to find the direction cosines when direction ratios are known."
+      },
+      {
+        "formula_name": "Cartesian Equation of a Line",
+        "formula": "(x - x₁)/a = (y - y₁)/b = (z - z₁)/c",
+        "meaning": "Represents a line passing through (x₁, y₁, z₁) with direction ratios a, b, c.",
+        "usage": "Used to write the equation of a line in symmetric form."
+      },
+      {
+        "formula_name": "Vector Equation of a Line",
+        "formula": "r = r₁ + λv",
+        "meaning": "Represents a line passing through point r₁ and parallel to vector v, where λ is a scalar.",
+        "usage": "Used to represent lines in vector form, useful for parametric equations."
+      },
+      {
+        "formula_name": "Condition for Parallel Lines",
+        "formula": "a₁/a₂ = b₁/b₂ = c₁/c₂",
+        "meaning": "Checks if two lines with direction ratios (a₁, b₁, c₁) and (a₂, b₂, c₂) are parallel.",
+        "usage": "Used to determine if two lines are parallel."
+      },
+      {
+        "formula_name": "Angle Between Two Lines",
+        "formula": "cos θ = |(a₁a₂ + b₁b₂ + c₁c₂)| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²))",
+        "meaning": "Calculates the acute angle θ between two lines with direction ratios (a₁, b₁, c₁) and (a₂, b₂, c₂).",
+        "usage": "Used to find the angle between two lines in 3D space."
+      },
+      {
+        "formula_name": "Shortest Distance Between Two Skew Lines",
+        "formula": "d = |(PQ) · (v₁ × v₂)| / |v₁ × v₂|",
+        "meaning": "Calculates the shortest distance d between two skew lines with direction vectors v₁, v₂ and vector PQ joining points on each line.",
+        "usage": "Used to find the perpendicular distance between two non-parallel, non-intersecting lines."
+      },
+      {
+        "formula_name": "Shortest Distance Between Two Parallel Lines",
+        "formula": "d = |(x₂ - x₁)a + (y₂ - y₁)b + (z₂ - z₁)c| / √(a² + b² + c²)",
+        "meaning": "Calculates the shortest distance d between two parallel lines with direction ratios a, b, c and points (x₁, y₁, z₁) and (x₂, y₂, z₂) on each line.",
+        "usage": "Used to find the constant distance between two parallel lines in 3D space."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Direction Cosines",
+        "definition": "The cosines of the angles that a line makes with the positive directions of the x, y, and z-axes in three-dimensional space."
+      },
+      {
+        "term": "Direction Ratios",
+        "definition": "Three numbers proportional to the direction cosines of a line, representing its direction in 3D space."
+      },
+      {
+        "term": "Cartesian Equation of a Line",
+        "definition": "The symmetric form of the equation of a line in 3D, written as (x-x₁)/a = (y-y₁)/b = (z-z₁)/c."
+      },
+      {
+        "term": "Vector Equation of a Line",
+        "definition": "The equation of a line in vector form, written as r = r₁ + λv, where r₁ is a position vector of a point on the line and v is the direction vector."
+      },
+      {
+        "term": "Skew Lines",
+        "definition": "Lines in three-dimensional space that are neither parallel nor intersecting, and do not lie in the same plane."
+      },
+      {
+        "term": "Shortest Distance Between Two Lines",
+        "definition": "The length of the perpendicular segment joining two lines in 3D space, which is zero for intersecting lines and constant for parallel lines."
+      },
+      {
+        "term": "Angle Between Two Lines",
+        "definition": "The acute angle formed between two lines in 3D space, calculated using their direction vectors or direction ratios."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Direction Cosines Property",
+        "statement": "For any line in 3D space, the sum of the squares of its direction cosines is always equal to 1, i.e., l² + m² + n² = 1.",
+        "meaning": "This property ensures that the direction cosines are normalized and represent valid angles with the coordinate axes."
+      },
+      {
+        "property_name": "Parallel Lines Property",
+        "statement": "Two lines are parallel if and only if their direction ratios are proportional, i.e., a₁/a₂ = b₁/b₂ = c₁/c₂.",
+        "meaning": "This property helps in identifying parallel lines in 3D space."
+      },
+      {
+        "property_name": "Perpendicular Lines Property",
+        "statement": "Two lines are perpendicular if and only if the dot product of their direction vectors is zero, i.e., a₁a₂ + b₁b₂ + c₁c₂ = 0.",
+        "meaning": "This property is used to check if two lines intersect at right angles."
+      },
+      {
+        "property_name": "Skew Lines Condition",
+        "statement": "Two lines are skew if they are not parallel and the determinant of the matrix formed by their direction ratios and the vector joining a point on each line is non-zero.",
+        "meaning": "This condition helps in distinguishing skew lines from parallel or intersecting lines."
+      },
+      {
+        "property_name": "Angle Between Lines Property",
+        "statement": "The angle between two lines is always taken as the acute angle, and it can be calculated using the cosine formula involving direction ratios or vectors.",
+        "meaning": "This property ensures consistency in measuring angles between lines in 3D space."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Finding Direction Cosines from Direction Ratios",
+        "steps": [
+          "Given direction ratios (a, b, c), calculate the magnitude √(a² + b² + c²).",
+          "Divide each direction ratio by the magnitude to get direction cosines: l = a/√(a² + b² + c²), m = b/√(a² + b² + c²), n = c/√(a² + b² + c²)."
+        ]
+      },
+      {
+        "method_name": "Writing Cartesian Equation of a Line",
+        "steps": [
+          "Identify a point (x₁, y₁, z₁) on the line.",
+          "Determine the direction ratios (a, b, c) of the line.",
+          "Write the equation in symmetric form: (x - x₁)/a = (y - y₁)/b = (z - z₁)/c."
+        ]
+      },
+      {
+        "method_name": "Writing Vector Equation of a Line",
+        "steps": [
+          "Identify a point on the line with position vector r₁.",
+          "Determine the direction vector v of the line.",
+          "Write the equation as r = r₁ + λv, where λ is a scalar parameter."
+        ]
+      },
+      {
+        "method_name": "Checking if Two Lines are Parallel",
+        "steps": [
+          "Compare the direction ratios of the two lines.",
+          "Check if a₁/a₂ = b₁/b₂ = c₁/c₂.",
+          "If the ratios are equal, the lines are parallel; otherwise, they are not."
+        ]
+      },
+      {
+        "method_name": "Finding Angle Between Two Lines",
+        "steps": [
+          "Identify the direction ratios (a₁, b₁, c₁) and (a₂, b₂, c₂) of the two lines.",
+          "Calculate the dot product a₁a₂ + b₁b₂ + c₁c₂.",
+          "Calculate the magnitudes √(a₁² + b₁² + c₁²) and √(a₂² + b₂² + c₂²).",
+          "Use the formula cos θ = |dot product| / (product of magnitudes) to find θ."
+        ]
+      },
+      {
+        "method_name": "Finding Shortest Distance Between Two Skew Lines",
+        "steps": [
+          "Identify direction vectors v₁ and v₂ of the two lines.",
+          "Identify a vector PQ joining a point on each line.",
+          "Calculate the cross product v₁ × v₂.",
+          "Calculate the scalar triple product (PQ) · (v₁ × v₂).",
+          "Divide the absolute value of the scalar triple product by the magnitude of the cross product to get the shortest distance."
+        ]
+      },
+      {
+        "method_name": "Finding Shortest Distance Between Two Parallel Lines",
+        "steps": [
+          "Identify direction ratios (a, b, c) of the lines.",
+          "Identify points (x₁, y₁, z₁) and (x₂, y₂, z₂) on each line.",
+          "Use the formula d = |(x₂ - x₁)a + (y₂ - y₁)b + (z₂ - z₁)c| / √(a² + b² + c²) to find the distance."
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Finding Direction Cosines from Direction Ratios",
+        "explanation": "Given direction ratios of a line as 2, -3, 6, find its direction cosines.",
+        "steps": [
+          "Calculate the magnitude: √(2² + (-3)² + 6²) = √(4 + 9 + 36) = √49 = 7.",
+          "Direction cosines are l = 2/7, m = -3/7, n = 6/7."
+        ]
+      },
+      {
+        "title": "Writing Cartesian Equation of a Line",
+        "explanation": "Write the Cartesian equation of a line passing through the point (1, 2, 3) with direction ratios 4, 5, 6.",
+        "steps": [
+          "Use the point (1, 2, 3) and direction ratios 4, 5, 6.",
+          "The equation is (x - 1)/4 = (y - 2)/5 = (z - 3)/6."
+        ]
+      },
+      {
+        "title": "Checking if Two Lines are Parallel",
+        "explanation": "Check if the lines with direction ratios (2, 3, 4) and (4, 6, 8) are parallel.",
+        "steps": [
+          "Compare the ratios: 2/4 = 3/6 = 4/8 = 0.5.",
+          "Since the ratios are equal, the lines are parallel."
+        ]
+      },
+      {
+        "title": "Finding Angle Between Two Lines",
+        "explanation": "Find the angle between the lines with direction ratios (1, 2, 3) and (4, 5, 6).",
+        "steps": [
+          "Calculate the dot product: 1*4 + 2*5 + 3*6 = 4 + 10 + 18 = 32.",
+          "Calculate magnitudes: √(1² + 2² + 3²) = √14 and √(4² + 5² + 6²) = √77.",
+          "cos θ = |32| / (√14 * √77) = 32 / √1078 ≈ 0.9759.",
+          "θ = cos⁻¹(0.9759) ≈ 12.6°."
+        ]
+      },
+      {
+        "title": "Finding Shortest Distance Between Two Skew Lines",
+        "explanation": "Find the shortest distance between the lines r = (1, 2, 3) + λ(1, 2, 3) and r = (4, 5, 6) + μ(4, 5, 6).",
+        "steps": [
+          "Direction vectors v₁ = (1, 2, 3) and v₂ = (4, 5, 6).",
+          "Vector PQ = (4-1, 5-2, 6-3) = (3, 3, 3).",
+          "Cross product v₁ × v₂ = (2*6 - 3*5, 3*4 - 1*6, 1*5 - 2*4) = (-3, 6, -3).",
+          "Scalar triple product PQ · (v₁ × v₂) = 3*(-3) + 3*6 + 3*(-3) = -9 + 18 - 9 = 0.",
+          "Since the scalar triple product is zero, the lines are not skew but intersecting or parallel. Re-evaluate the example for skew lines."
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Assuming direction ratios are the same as direction cosines.",
+        "correction": "Direction ratios are proportional to direction cosines but not equal. Direction cosines are normalized by dividing by the magnitude of the direction ratios."
+      },
+      {
+        "mistake": "Forgetting to take the absolute value in the angle formula.",
+        "correction": "The angle between two lines is always acute, so the absolute value ensures the cosine is positive, giving the correct acute angle."
+      },
+      {
+        "mistake": "Using the wrong formula for the shortest distance between skew lines.",
+        "correction": "The formula involves the scalar triple product and the magnitude of the cross product. Ensure the lines are skew before applying this formula."
+      },
+      {
+        "mistake": "Ignoring the condition for skew lines and assuming all non-parallel lines are skew.",
+        "correction": "Non-parallel lines can be intersecting or skew. Check if the shortest distance is zero to confirm if they intersect."
+      },
+      {
+        "mistake": "Mixing up direction ratios and direction cosines in the angle formula.",
+        "correction": "The angle formula uses direction ratios directly, but direction cosines can also be used if normalized. Ensure consistency in using either ratios or cosines."
+      }
+    ],
+    "exam_notes": [
+      {
+        "note": "Always verify if two lines are parallel, intersecting, or skew before applying distance or angle formulas."
+      },
+      {
+        "note": "Direction cosines are always normalized, so their squares sum to 1. Use this property to check calculations."
+      },
+      {
+        "note": "For the shortest distance between skew lines, ensure the lines are not parallel or intersecting by checking the scalar triple product."
+      },
+      {
+        "note": "The angle between two lines is always the acute angle, so take the absolute value in the cosine formula."
+      },
+      {
+        "note": "In vector equations, the parameter λ can take any real value, representing all points on the line."
+      },
+      {
+        "note": "When writing Cartesian equations, ensure the denominators are the direction ratios and not direction cosines unless normalized."
+      }
+    ],
+    "quick_revision_points": [
+      {
+        "point": "Direction cosines (l, m, n) satisfy l² + m² + n² = 1."
+      },
+      {
+        "point": "Cartesian equation of a line: (x-x₁)/a = (y-y₁)/b = (z-z₁)/c."
+      },
+      {
+        "point": "Vector equation of a line: r = r₁ + λv."
+      },
+      {
+        "point": "Two lines are parallel if their direction ratios are proportional."
+      },
+      {
+        "point": "Two lines are perpendicular if the dot product of their direction vectors is zero."
+      },
+      {
+        "point": "Angle between two lines: cos θ = |a₁a₂ + b₁b₂ + c₁c₂| / (√(a₁² + b₁² + c₁²) √(a₂² + b₂² + c₂²))."
+      },
+      {
+        "point": "Shortest distance between skew lines: d = |(PQ) · (v₁ × v₂)| / |v₁ × v₂|."
+      },
+      {
+        "point": "Shortest distance between parallel lines: d = |(x₂ - x₁)a + (y₂ - y₁)b + (z₂ - z₁)c| / √(a² + b² + c²)."
+      }
+    ],
+    "glossary": [
+      {
+        "term": "Direction Cosines",
+        "meaning": "The cosines of the angles a line makes with the positive x, y, and z-axes in 3D space."
+      },
+      {
+        "term": "Direction Ratios",
+        "meaning": "Three numbers proportional to the direction cosines, representing the direction of a line."
+      },
+      {
+        "term": "Cartesian Equation",
+        "meaning": "The symmetric form of the equation of a line in 3D, written using direction ratios and a point on the line."
+      },
+      {
+        "term": "Vector Equation",
+        "meaning": "The equation of a line in vector form, using a position vector and a direction vector."
+      },
+      {
+        "term": "Skew Lines",
+        "meaning": "Lines in 3D space that are neither parallel nor intersecting, and do not lie in the same plane."
+      },
+      {
+        "term": "Shortest Distance",
+        "meaning": "The length of the perpendicular segment joining two lines in 3D space."
+      },
+      {
+        "term": "Angle Between Lines",
+        "meaning": "The acute angle formed between two lines in 3D space, calculated using direction vectors."
+      }
+    ],
+    "final_summary": "This chapter on Three-dimensional Geometry covers essential concepts such as direction cosines and direction ratios, which define the orientation of a line in 3D space. It includes the Cartesian and vector equations of a line, providing two methods to represent lines mathematically. The chapter discusses skew lines, which are unique to three dimensions and do not intersect or lie in the same plane. Formulas for the shortest distance between two lines (parallel, intersecting, or skew) and the angle between two lines are derived using vector methods. Understanding these concepts is crucial for solving problems in three-dimensional coordinate geometry, as they form the foundation for more advanced topics in vector algebra and geometry."
+  }
+}

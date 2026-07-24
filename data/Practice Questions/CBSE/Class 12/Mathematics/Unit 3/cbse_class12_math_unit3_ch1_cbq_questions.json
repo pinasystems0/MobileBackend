@@ -1,0 +1,816 @@
+{
+  "metadata": {
+    "document_type": "Competency-Based Questions",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 1,
+    "chapter_name": "Continuity and Differentiability",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "CQ1",
+      "question_type": "Assertion-Reason",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analyzing Continuity and Differentiability",
+      "topic": "Continuity and Differentiability",
+      "marks": 4,
+      "question": "Assertion: The function f(x) = |x| is not differentiable at x = 0.\nReason: A function is differentiable at a point if it is continuous at that point.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "C",
+      "explanation": "The function f(x) = |x| is continuous at x = 0 but not differentiable there because the left-hand and right-hand derivatives are not equal. The reason is true but does not correctly explain the assertion.",
+      "reasoning": "The assertion is true as the absolute value function has a sharp corner at x = 0, making it non-differentiable. The reason is true because differentiability implies continuity, but continuity does not necessarily imply differentiability. Hence, the reason does not explain the assertion.",
+      "rubric": {
+        "full_marks": "4 marks for selecting the correct option with valid reasoning",
+        "partial_marks": "2 marks for selecting the correct option without proper reasoning or vice versa"
+      }
+    },
+    {
+      "question_number": "CQ2",
+      "question_type": "Application-Based",
+      "competency": "Problem Solving",
+      "skill_tested": "Applying Chain Rule",
+      "topic": "Chain Rule",
+      "marks": 3,
+      "question": "Find the derivative of the function f(x) = sin(3x^2 + 2x + 1).",
+      "answer": "cos(3x^2 + 2x + 1) * (6x + 2)",
+      "explanation": "Using the chain rule, the derivative of sin(u) is cos(u) * u', where u = 3x^2 + 2x + 1. Thus, u' = 6x + 2.",
+      "reasoning": "The chain rule is applied by differentiating the outer function (sine) and multiplying by the derivative of the inner function (3x^2 + 2x + 1).",
+      "rubric": {
+        "full_marks": "3 marks for correct derivative with proper application of chain rule",
+        "partial_marks": "1 mark for correct derivative without chain rule application or minor calculation errors"
+      }
+    },
+    {
+      "question_number": "CQ3",
+      "question_type": "Scenario-Based",
+      "competency": "Real-World Application",
+      "skill_tested": "Related rates using differentiation",
+      "topic": "Derivative of Implicit Functions",
+      "marks": 4,
+      "question": "A spherical balloon is being inflated so that its volume increases at a rate of 10 cm^3/s. Find the rate at which the radius is increasing when the radius is 5 cm. Given V = (4/3)πr^3.",
+      "answer": "1/(10π) cm/s",
+      "explanation": "Differentiate V = (4/3)πr^3 with respect to time t:\n\ndV/dt = 4πr^2 × dr/dt.\n\nGiven dV/dt = 10 and r = 5,\n\n10 = 4π(25) dr/dt = 100π dr/dt.\n\nSo, dr/dt = 10/(100π) = 1/(10π) cm/s.",
+      "reasoning": "This related rates problem uses implicit differentiation with respect to time.",
+      "rubric": {
+        "full_marks": "Correct differentiation, substitution, and final rate.",
+        "partial_marks": "Correct setup but arithmetic error or incomplete steps."
+      }
+    },
+    {
+      "question_number": "CQ4",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Evaluating Continuity",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "For what value of k is the function f(x) = { (x^2 - 4)/(x - 2), if x ≠ 2; k, if x = 2 } continuous at x = 2?",
+      "answer": "4",
+      "explanation": "The function is continuous at x = 2 if the limit as x approaches 2 equals f(2). Simplifying (x^2 - 4)/(x - 2) = x + 2 for x ≠ 2, the limit is 4. Thus, k must be 4.",
+      "reasoning": "Continuity at a point requires the limit to exist and equal the function value. The limit is found by simplifying the expression and evaluating it at the point.",
+      "rubric": {
+        "full_marks": "3 marks for correct value of k with proper limit evaluation",
+        "partial_marks": "1 mark for correct limit but incorrect assignment to k"
+      }
+    },
+    {
+      "question_number": "CQ5",
+      "question_type": "Interpretation",
+      "competency": "Comprehension",
+      "skill_tested": "Understanding Derivatives of Inverse Trigonometric Functions",
+      "topic": "Derivatives of Inverse Trigonometric Functions",
+      "marks": 3,
+      "question": "The derivative of y = arctan(x) is dy/dx = 1/(1 + x²). Interpret this result geometrically.",
+      "answer": "The slope of the tangent to the curve y = arctan(x) at any point x is 1/(1 + x²).",
+      "explanation": "The derivative represents the instantaneous rate of change of the function, which is the slope of the tangent line at any point on the curve.",
+      "reasoning": "The derivative of arctan(x) is derived using implicit differentiation and the Pythagorean identity. Geometrically, it shows how steep the curve is at any point.",
+      "rubric": {
+        "full_marks": "3 marks for correct interpretation of the derivative",
+        "partial_marks": "1 mark for partial interpretation or missing geometric context"
+      }
+    },
+    {
+      "question_number": "CQ6",
+      "question_type": "Reasoning-Based",
+      "competency": "Logical Deduction",
+      "skill_tested": "Proving Differentiability",
+      "topic": "Derivative of Composite Functions",
+      "marks": 4,
+      "question": "If f(x) = g(h(x)) and both g and h are differentiable, prove that f is differentiable and find f'(x).",
+      "answer": "f'(x) = g'(h(x)) * h'(x)",
+      "explanation": "By the chain rule, the derivative of a composite function f(x) = g(h(x)) is the derivative of the outer function evaluated at the inner function, multiplied by the derivative of the inner function.",
+      "reasoning": "The proof relies on the definition of the derivative and the limit properties. The chain rule is a fundamental result in calculus for differentiating composite functions.",
+      "rubric": {
+        "full_marks": "4 marks for correct proof and derivative expression",
+        "partial_marks": "2 marks for correct derivative but incomplete proof"
+      }
+    },
+    {
+      "question_number": "CQ7",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Using Logarithmic Differentiation",
+      "topic": "Logarithmic Differentiation",
+      "marks": 4,
+      "question": "Differentiate y = x^x using logarithmic differentiation.",
+      "answer": "x^x * (1 + ln(x))",
+      "explanation": "Taking the natural logarithm of both sides, ln(y) = x ln(x). Differentiating implicitly gives (1/y) * y' = ln(x) + 1, so y' = y * (ln(x) + 1) = x^x * (1 + ln(x)).",
+      "reasoning": "Logarithmic differentiation simplifies the differentiation of functions where the variable appears in both the base and exponent. The chain rule and product rule are applied after taking the logarithm.",
+      "rubric": {
+        "full_marks": "4 marks for correct derivative with proper logarithmic differentiation steps",
+        "partial_marks": "2 marks for correct setup but minor errors in differentiation"
+      }
+    },
+    {
+      "question_number": "CQ8",
+      "question_type": "Assertion-Reason",
+      "competency": "Critical Thinking",
+      "skill_tested": "Evaluating Continuity and Differentiability",
+      "topic": "Continuity and Differentiability",
+      "marks": 4,
+      "question": "Assertion: The function f(x) = x^2 is differentiable everywhere.\nReason: A polynomial function is differentiable everywhere.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "A",
+      "explanation": "The function f(x) = x^2 is differentiable everywhere because its derivative f'(x) = 2x exists for all real x. Polynomial functions are differentiable everywhere, so the reason correctly explains the assertion.",
+      "reasoning": "The assertion is true as the derivative of x^2 exists for all x. The reason is also true and provides the correct explanation since polynomial functions are differentiable everywhere.",
+      "rubric": {
+        "full_marks": "4 marks for selecting the correct option with valid reasoning",
+        "partial_marks": "2 marks for selecting the correct option without proper reasoning or vice versa"
+      }
+    },
+    {
+      "question_number": "CQ9",
+      "question_type": "Application-Based",
+      "competency": "Problem Solving",
+      "skill_tested": "Finding Second Order Derivatives",
+      "topic": "Second Order Derivatives",
+      "marks": 3,
+      "question": "Find the second derivative of the function f(x) = e^(2x) * sin(x).",
+      "answer": "e^(2x) * (3 sin(x) + 4 cos(x))",
+      "explanation": "First, find f'(x) = e^(2x) * (2 sin(x) + cos(x)). Then, f''(x) = e^(2x) * (2(2 sin(x) + cos(x)) + (2 cos(x) - sin(x))) = e^(2x) * (4 sin(x) + 2 cos(x) + 2 cos(x) - sin(x)) = e^(2x) * (3 sin(x) + 4 cos(x)).",
+      "reasoning": "The second derivative is found by differentiating the first derivative. The product rule and chain rule are applied to handle the exponential and trigonometric components.",
+      "rubric": {
+        "full_marks": "3 marks for correct second derivative with proper differentiation steps",
+        "partial_marks": "1 mark for correct first derivative but errors in second derivative"
+      }
+    },
+    {
+      "question_number": "CQ10",
+      "question_type": "Scenario-Based",
+      "competency": "Real-World Application",
+      "skill_tested": "Modeling with Parametric Derivatives",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 4,
+      "question": "A particle moves along a curve defined by x = t^2 and y = t^3. Find the slope of the tangent to the curve at t = 1.",
+      "answer": "3/2",
+      "explanation": "The slope of the tangent is dy/dx = (dy/dt)/(dx/dt) = (3t^2)/(2t) = 3t/2. At t = 1, the slope is 3/2.",
+      "reasoning": "For parametric equations, the derivative dy/dx is found by dividing dy/dt by dx/dt. This gives the slope of the tangent line at any point t.",
+      "rubric": {
+        "full_marks": "4 marks for correct slope with proper parametric differentiation",
+        "partial_marks": "2 marks for correct setup but minor calculation errors"
+      }
+    },
+    {
+      "question_number": "CQ11",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Testing continuity at a point",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "Consider the function f(x) = { (x^2 - 1)/(x - 1), if x ≠ 1; 3, if x = 1 }. Is f(x) continuous at x = 1? Justify your answer.",
+      "answer": "No, f(x) is not continuous at x = 1.",
+      "explanation": "For x ≠ 1, f(x) = (x^2 - 1)/(x - 1) = (x-1)(x+1)/(x-1) = x+1.\nHence, lim(x→1) f(x) = 2.\nBut f(1) = 3.\nSince lim(x→1) f(x) ≠ f(1), the function is not continuous at x = 1.",
+      "reasoning": "Continuity at a point requires the limit to exist and equal the function value at that point.",
+      "rubric": {
+        "full_marks": "Correct conclusion with proper limit evaluation and comparison with f(1).",
+        "partial_marks": "Correct idea with minor simplification or presentation errors."
+      }
+    },
+    {
+      "question_number": "CQ12",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Applying chain rule and differentiation techniques",
+      "topic": "Chain Rule",
+      "marks": 3,
+      "question": "Differentiate the function f(x) = cos(5x^3 + 2x) with respect to x.",
+      "answer": "-sin(5x^3 + 2x) * (15x^2 + 2)",
+      "explanation": "Using the chain rule, the derivative of cos(u) is -sin(u) * u', where u = 5x^3 + 2x. The derivative of u is 15x^2 + 2. Combining these, we get f'(x) = -sin(5x^3 + 2x) * (15x^2 + 2).",
+      "reasoning": "The chain rule is applied by first differentiating the outer function (cosine) and then multiplying by the derivative of the inner function (5x^3 + 2x).",
+      "rubric": {
+        "full_marks": "Correctly applies the chain rule and simplifies the expression accurately.",
+        "partial_marks": "Correctly identifies the chain rule but makes minor errors in differentiation or simplification."
+      }
+    },
+    {
+      "question_number": "CQ13",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Applying derivatives to real-world scenarios",
+      "topic": "Derivative of Implicit Functions",
+      "marks": 4,
+      "question": "A ladder 10 meters long is leaning against a vertical wall. If the bottom of the ladder slides away from the wall at a rate of 2 m/s, how fast is the top of the ladder sliding down the wall when the bottom is 6 meters from the wall?",
+      "answer": "-1.5 m/s",
+      "explanation": "Let x be the distance from the wall to the bottom of the ladder and y be the height of the top of the ladder from the ground. By Pythagoras' theorem, x^2 + y^2 = 100. Differentiating both sides with respect to time t, we get 2x(dx/dt) + 2y(dy/dt) = 0. Given dx/dt = 2 m/s and x = 6, we find y = 8. Substituting, 2*6*2 + 2*8*(dy/dt) = 0 => 24 + 16(dy/dt) = 0 => dy/dt = -1.5 m/s.",
+      "reasoning": "The problem involves implicit differentiation and related rates. The negative sign indicates the height is decreasing.",
+      "rubric": {
+        "full_marks": "Correctly sets up the equation, differentiates implicitly, and solves for the required rate with proper units.",
+        "partial_marks": "Correctly sets up the equation and differentiates but makes errors in solving for dy/dt or units."
+      }
+    },
+    {
+      "question_number": "CQ14",
+      "question_type": "Reasoning-Based",
+      "competency": "Reasoning",
+      "skill_tested": "Logical reasoning and proof",
+      "topic": "Derivatives of Inverse Trigonometric Functions",
+      "marks": 3,
+      "question": "Prove that the derivative of y = arcsin(x) is dy/dx = 1 / sqrt(1 - x^2) using implicit differentiation.",
+      "answer": "dy/dx = 1 / sqrt(1 - x^2)",
+      "explanation": "Let y = arcsin(x). Then sin(y) = x. Differentiating both sides with respect to x, we get cos(y) * dy/dx = 1. Solving for dy/dx, dy/dx = 1 / cos(y). Since sin(y) = x, cos(y) = sqrt(1 - x^2). Thus, dy/dx = 1 / sqrt(1 - x^2).",
+      "reasoning": "The proof uses implicit differentiation and the Pythagorean identity for sine and cosine.",
+      "rubric": {
+        "full_marks": "Correctly uses implicit differentiation and Pythagorean identity to derive the derivative.",
+        "partial_marks": "Correctly sets up the implicit differentiation but makes errors in solving for dy/dx or applying the identity."
+      }
+    },
+    {
+      "question_number": "CQ15",
+      "question_type": "Assertion-Reason",
+      "competency": "Analysis",
+      "skill_tested": "Evaluating assertions and reasons",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "Assertion: The function f(x) = x^(1/3) is continuous at x = 0.\nReason: A function is continuous at a point if the left-hand limit, right-hand limit, and the function value at that point are equal.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "(A) Both assertion and reason are true and reason is the correct explanation of assertion.",
+      "explanation": "The function f(x) = x^(1/3) is continuous at x = 0 because lim(x→0) f(x) = 0 = f(0). The reason correctly explains the assertion as it states the condition for continuity at a point.",
+      "reasoning": "The function is continuous at x = 0, and the reason correctly describes the condition for continuity.",
+      "rubric": {
+        "full_marks": "Correctly evaluates both assertion and reason and their relationship.",
+        "partial_marks": "Correctly identifies the truth of assertion and reason but does not fully explain their relationship."
+      }
+    },
+    {
+      "question_number": "CQ16",
+      "question_type": "Interpretation",
+      "competency": "Interpretation",
+      "skill_tested": "Interpreting mathematical concepts",
+      "topic": "Logarithmic Differentiation",
+      "marks": 3,
+      "question": "Explain why logarithmic differentiation is useful for differentiating functions of the form f(x) = g(x)^h(x).",
+      "answer": "Logarithmic differentiation simplifies the differentiation of functions of the form g(x)^h(x) by taking the natural logarithm of both sides, converting the exponent into a product, and then differentiating using the chain rule.",
+      "explanation": "Taking the natural logarithm of both sides of y = g(x)^h(x) gives ln(y) = h(x) * ln(g(x)). Differentiating both sides with respect to x using the chain rule and product rule yields (1/y) * y' = h'(x) * ln(g(x)) + h(x) * (g'(x)/g(x)). Solving for y' gives y' = y * [h'(x) * ln(g(x)) + h(x) * (g'(x)/g(x))].",
+      "reasoning": "Logarithmic differentiation is particularly useful for functions where both the base and exponent are functions of x, as it simplifies the differentiation process.",
+      "rubric": {
+        "full_marks": "Provides a clear and accurate explanation of the usefulness of logarithmic differentiation.",
+        "partial_marks": "Provides a partially correct explanation but lacks clarity or completeness."
+      }
+    },
+    {
+      "question_number": "CQ17",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying differentiation techniques to specific cases",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 4,
+      "question": "Given the parametric equations x = t^2 + 1 and y = t^3 - t, find dy/dx in terms of t.",
+      "answer": "(3t^2 - 1) / (2t)",
+      "explanation": "To find dy/dx, we use the formula dy/dx = (dy/dt) / (dx/dt). Differentiating y with respect to t gives dy/dt = 3t^2 - 1. Differentiating x with respect to t gives dx/dt = 2t. Thus, dy/dx = (3t^2 - 1) / (2t).",
+      "reasoning": "The derivative of parametric equations is found by dividing the derivative of y with respect to t by the derivative of x with respect to t.",
+      "rubric": {
+        "full_marks": "Correctly applies the formula for dy/dx in parametric form and simplifies the expression accurately.",
+        "partial_marks": "Correctly identifies the formula but makes minor errors in differentiation or simplification."
+      }
+    },
+    {
+      "question_number": "CQ18",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Critical thinking and problem-solving",
+      "topic": "Second Order Derivatives",
+      "marks": 3,
+      "question": "If f(x) = e^(2x) * sin(3x), find f''(x).",
+      "answer": "e^(2x) * (-5 sin(3x) + 12 cos(3x))",
+      "explanation": "First, find f'(x) using the product rule: f'(x) = e^(2x) * 2 * sin(3x) + e^(2x) * 3 * cos(3x) = e^(2x) * [2 sin(3x) + 3 cos(3x)]. Then, find f''(x) by differentiating f'(x) again: f''(x) = e^(2x) * 2 * [2 sin(3x) + 3 cos(3x)] + e^(2x) * [6 cos(3x) - 9 sin(3x)] = e^(2x) * [4 sin(3x) + 6 cos(3x) + 6 cos(3x) - 9 sin(3x)] = e^(2x) * [-5 sin(3x) + 12 cos(3x)].",
+      "reasoning": "The second derivative is found by applying the product rule twice, differentiating the exponential and trigonometric components.",
+      "rubric": {
+        "full_marks": "Correctly applies the product rule twice and simplifies the expression accurately.",
+        "partial_marks": "Correctly applies the product rule but makes minor errors in differentiation or simplification."
+      }
+    },
+    {
+      "question_number": "CQ19",
+      "question_type": "Reasoning-Based",
+      "competency": "Reasoning",
+      "skill_tested": "Chain rule proof",
+      "topic": "Chain Rule",
+      "marks": 3,
+      "question": "If f(x) = g(h(x)), where g and h are differentiable, show that f is differentiable and find f'(x).",
+      "answer": "f'(x) = g'(h(x)) h'(x)",
+      "explanation": "Using the increment method, let Δh = h(x+Δx) - h(x). Then\n\n[f(x+Δx)-f(x)]/Δx = [g(h(x)+Δh)-g(h(x))]/Δh × Δh/Δx.\n\nAs Δx → 0, Δh → 0. The first factor tends to g'(h(x)) and the second tends to h'(x). Hence f'(x) = g'(h(x))h'(x).",
+      "reasoning": "This is the standard chain rule derived from the limit definition of derivative.",
+      "rubric": {
+        "full_marks": "Correct statement and derivation of the chain rule.",
+        "partial_marks": "Correct formula with incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ20",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Applying differentiation techniques to specific functions",
+      "topic": "Exponential and Logarithmic Functions",
+      "marks": 3,
+      "question": "Differentiate the function f(x) = 5^x * ln(x) with respect to x.",
+      "answer": "5^x * ln(5) * ln(x) + 5^x / x",
+      "explanation": "Using the product rule, f'(x) = d/dx [5^x] * ln(x) + 5^x * d/dx [ln(x)]. The derivative of 5^x is 5^x * ln(5), and the derivative of ln(x) is 1/x. Thus, f'(x) = 5^x * ln(5) * ln(x) + 5^x / x.",
+      "reasoning": "The product rule is applied by differentiating each component of the product separately and then combining the results.",
+      "rubric": {
+        "full_marks": "Correctly applies the product rule and differentiates each component accurately.",
+        "partial_marks": "Correctly identifies the product rule but makes minor errors in differentiation or simplification."
+      }
+    },
+    {
+      "question_number": "CQ21",
+      "question_type": "Case-Based",
+      "competency": "Analyzing",
+      "skill_tested": "Application of continuity concept",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "A company's profit function is given by P(x) = (x^3 - 4x^2 + 5x - 2)/(x - 1) for x ≠ 1 and P(1) = 3. The CEO claims the profit function is continuous at x = 1. Verify this claim by evaluating the limit as x approaches 1 and comparing it with P(1).",
+      "answer": "The function is not continuous at x = 1.",
+      "explanation": "To check continuity at x = 1, we need to verify if lim(x→1) P(x) = P(1). First, factor the numerator: x^3 - 4x^2 + 5x - 2 = (x - 1)(x^2 - 3x + 2). So P(x) = (x^2 - 3x + 2) for x ≠ 1. lim(x→1) P(x) = lim(x→1) (x^2 - 3x + 2) = 1 - 3 + 2 = 0. Since P(1) = 3 ≠ 0, the function is not continuous at x = 1.",
+      "reasoning": "The limit exists and equals 0, but the function value at x = 1 is 3, violating the continuity condition.",
+      "rubric": {
+        "full_marks": "Correctly evaluates limit and compares with function value, concludes discontinuity",
+        "partial_marks": "Evaluates limit correctly but makes minor calculation errors or incomplete conclusion"
+      }
+    },
+    {
+      "question_number": "CQ22",
+      "question_type": "Application-Based",
+      "competency": "Applying",
+      "skill_tested": "Chain rule application",
+      "topic": "Chain Rule",
+      "marks": 3,
+      "question": "Differentiate the function f(x) = tan(5x^2 + 3x - 7) with respect to x using the chain rule.",
+      "answer": "f'(x) = (10x + 3) * sec^2(5x^2 + 3x - 7)",
+      "explanation": "Using the chain rule, f'(x) = sec^2(5x^2 + 3x - 7) * d/dx(5x^2 + 3x - 7). The derivative of the inner function is 10x + 3.",
+      "reasoning": "The chain rule states that if f(x) = g(h(x)), then f'(x) = g'(h(x)) * h'(x). Here g(u) = tan(u) and h(x) = 5x^2 + 3x - 7.",
+      "rubric": {
+        "full_marks": "Correctly applies chain rule and differentiates both inner and outer functions",
+        "partial_marks": "Applies chain rule but makes minor errors in differentiation"
+      }
+    },
+    {
+      "question_number": "CQ23",
+      "question_type": "Reasoning-Based",
+      "competency": "Proof",
+      "skill_tested": "Chain rule proof",
+      "topic": "Chain Rule",
+      "marks": 4,
+      "question": "Let f(x) = g(h(x)). If g is differentiable at h(a) and h is differentiable at a, prove that f is differentiable at a and obtain f'(a).",
+      "answer": "f is differentiable at a and f'(a) = g'(h(a)) h'(a)",
+      "explanation": "Since g is differentiable at h(a), we can write g(h(x)) - g(h(a)) = g'(h(a))(h(x)-h(a)) + α(h(x)), where α(h(x))/(h(x)-h(a)) → 0 as h(x) → h(a). Hence,\n\n[f(x)-f(a)]/(x-a) = [g(h(x)) - g(h(a))]/[h(x)-h(a)] × [h(x)-h(a)]/[x-a].\n\nAs x → a, h(x) → h(a) (since h is continuous at a, as it is differentiable at a), the first factor tends to g'(h(a)) and the second tends to h'(a). Therefore f is differentiable at a and f'(a) = g'(h(a))h'(a).",
+      "reasoning": "The proof uses the definition of differentiability and the limit form of the derivative for a composite function.",
+      "rubric": {
+        "full_marks": "Correct proof with proper limit-based justification and final result.",
+        "partial_marks": "Correct result with incomplete or slightly unclear proof steps."
+      }
+    },
+    {
+      "question_number": "CQ24",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluating",
+      "skill_tested": "Understanding of inverse trigonometric derivatives",
+      "topic": "Derivatives of Inverse Trigonometric Functions",
+      "marks": 3,
+      "question": "Assertion: The derivative of y = arccos(x) is dy/dx = -1/sqrt(1 - x^2).\nReason: The derivative of arccos(x) can be derived using the chain rule and the identity sin²θ + cos²θ = 1.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "(A) Both assertion and reason are true and reason is the correct explanation of assertion.",
+      "explanation": "The derivative of arccos(x) is indeed -1/sqrt(1 - x^2). The reason correctly explains the derivation using the chain rule and trigonometric identity.",
+      "reasoning": "The assertion is correct, and the reason correctly explains why the derivative is negative.",
+      "rubric": {
+        "full_marks": "Correctly identifies both assertion and reason as true with proper explanation",
+        "partial_marks": "Identifies both as true but explanation is incomplete or incorrect"
+      }
+    },
+    {
+      "question_number": "CQ25",
+      "question_type": "HOTS",
+      "competency": "Creating",
+      "skill_tested": "Constructing examples",
+      "topic": "Derivative of Implicit Functions",
+      "marks": 4,
+      "question": "Construct a function f(x,y) = 0 that represents a circle of radius 5 centered at the origin. Using implicit differentiation, find dy/dx. Then, determine the slope of the tangent line at the point (3,4).",
+      "answer": "dy/dx = -x/y, slope at (3,4) = -3/4",
+      "explanation": "The circle equation is x^2 + y^2 = 25. Differentiating implicitly: 2x + 2y(dy/dx) = 0 → dy/dx = -x/y. At (3,4), dy/dx = -3/4.",
+      "reasoning": "Implicit differentiation treats y as a function of x and applies the chain rule to differentiate terms involving y.",
+      "rubric": {
+        "full_marks": "Correctly constructs equation, differentiates implicitly, and finds slope",
+        "partial_marks": "Correct construction and differentiation but minor errors in slope calculation"
+      }
+    },
+    {
+      "question_number": "CQ26",
+      "question_type": "Scenario-Based",
+      "competency": "Analyzing",
+      "skill_tested": "Application of exponential function derivatives",
+      "topic": "Exponential and Logarithmic Functions",
+      "marks": 3,
+      "question": "The population of a bacteria culture grows according to the model P(t) = P0 * e^(0.2t), where P0 is the initial population and t is time in hours. Find the rate of change of the population at t = 5 hours.",
+      "answer": "Rate of change = 0.2 * P0 * e^(1)",
+      "explanation": "The rate of change is the derivative of P(t) with respect to t: P'(t) = 0.2 * P0 * e^(0.2t). At t = 5, P'(5) = 0.2 * P0 * e^(1).",
+      "reasoning": "The derivative of e^(kt) is k*e^(kt), so the rate of change is proportional to the current population.",
+      "rubric": {
+        "full_marks": "Correctly differentiates and evaluates at t=5",
+        "partial_marks": "Correct differentiation but minor errors in evaluation"
+      }
+    },
+    {
+      "question_number": "CQ27",
+      "question_type": "Interpretation",
+      "competency": "Interpreting",
+      "skill_tested": "Geometric interpretation of derivatives",
+      "topic": "Derivatives of Logarithmic and Exponential Functions",
+      "marks": 3,
+      "question": "The derivative of y = ln(x) is dy/dx = 1/x. Interpret this result geometrically in terms of the slope of the tangent line to the curve y = ln(x) at any point x.",
+      "answer": "The slope of the tangent line to y = ln(x) at any point x is 1/x.",
+      "explanation": "The derivative dy/dx represents the slope of the tangent line to the curve at any point. For y = ln(x), this slope is always positive (since x > 0) and decreases as x increases.",
+      "reasoning": "The geometric interpretation of the derivative is the slope of the tangent line, which changes with x.",
+      "rubric": {
+        "full_marks": "Correctly interprets derivative as slope of tangent line",
+        "partial_marks": "Partial interpretation with minor inaccuracies"
+      }
+    },
+    {
+      "question_number": "CQ28",
+      "question_type": "Case-Based",
+      "competency": "Applying",
+      "skill_tested": "Logarithmic differentiation",
+      "topic": "Logarithmic Differentiation",
+      "marks": 4,
+      "question": "A student claims that the derivative of y = (x^2 + 1)^(sin(x)) can be found using logarithmic differentiation. Apply this method to find dy/dx.",
+      "answer": "dy/dx = (x^2 + 1)^(sin(x)) * [2x*sin(x)/(x^2 + 1) + cos(x)*ln(x^2 + 1)]",
+      "explanation": "Take natural log of both sides: ln(y) = sin(x)*ln(x^2 + 1). Differentiate implicitly: (1/y)*dy/dx = cos(x)*ln(x^2 + 1) + sin(x)*(2x)/(x^2 + 1). Multiply both sides by y to get dy/dx.",
+      "reasoning": "Logarithmic differentiation simplifies the differentiation of functions where both the base and exponent are functions of x.",
+      "rubric": {
+        "full_marks": "Correctly applies logarithmic differentiation and simplifies",
+        "partial_marks": "Correct method but minor errors in simplification"
+      }
+    },
+    {
+      "question_number": "CQ29",
+      "question_type": "Reasoning-Based",
+      "competency": "Reasoning",
+      "skill_tested": "Understanding parametric derivatives",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 3,
+      "question": "Given the parametric equations x = t^2 + 2t and y = t^3 - t, find dy/dx in terms of t. Then, explain why dy/dx is not defined when t = -1.",
+      "answer": "dy/dx = (3t^2 - 1)/(2t + 2), undefined at t = -1 because denominator is zero",
+      "explanation": "dy/dx = (dy/dt)/(dx/dt) = (3t^2 - 1)/(2t + 2). At t = -1, dx/dt = 0, making dy/dx undefined.",
+      "reasoning": "The derivative dy/dx is the ratio of dy/dt to dx/dt. When dx/dt = 0, the derivative is undefined.",
+      "rubric": {
+        "full_marks": "Correctly finds dy/dx and explains undefined point",
+        "partial_marks": "Correct calculation but incomplete explanation"
+      }
+    },
+    {
+      "question_number": "CQ30",
+      "question_type": "HOTS",
+      "competency": "Creating",
+      "skill_tested": "Constructing second derivative problems",
+      "topic": "Second Order Derivatives",
+      "marks": 4,
+      "question": "Construct a function f(x) such that f''(x) = 6x - 4 and f(0) = 2, f'(0) = -1. Find the explicit form of f(x).",
+      "answer": "f(x) = x^3 - 2x^2 - x + 2",
+      "explanation": "Integrate f''(x) to get f'(x) = 3x^2 - 4x + C1. Use f'(0) = -1 to find C1 = -1. Integrate again to get f(x) = x^3 - 2x^2 - x + C2. Use f(0) = 2 to find C2 = 2.",
+      "reasoning": "The second derivative is integrated twice to find the original function, with constants determined by initial conditions.",
+      "rubric": {
+        "full_marks": "Correctly constructs function and finds all constants",
+        "partial_marks": "Correct integration but minor errors in constants"
+      }
+    },
+    {
+      "question_number": "CQ31",
+      "question_type": "Assertion-Reason",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Analyzing continuity and differentiability conditions",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "Assertion: The function f(x) = { (x^2 - 9)/(x - 3), if x ≠ 3; 6, if x = 3 } is continuous at x = 3.\nReason: A function is continuous at a point if the limit exists at that point and equals the function value.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "A",
+      "explanation": "The function f(x) simplifies to f(x) = x + 3 for x ≠ 3. The limit as x approaches 3 is 6, which equals f(3) = 6, so the function is continuous at x = 3. The reason correctly explains why the assertion is true.",
+      "reasoning": "To check continuity at x = 3, we verify: 1) f(3) exists (given as 6), 2) lim(x→3) f(x) exists (lim(x→3) (x+3) = 6), and 3) lim(x→3) f(x) = f(3). All conditions are satisfied. The reason statement is the formal definition of continuity.",
+      "rubric": {
+        "full_marks": "3 marks for correct choice with valid reasoning",
+        "partial_marks": "2 marks for correct choice without proper explanation, 1 mark for partial explanation"
+      }
+    },
+    {
+      "question_number": "CQ32",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Chain rule for composite trigonometric function",
+      "topic": "Chain Rule",
+      "marks": 4,
+      "question": "A particle's position is given by s(t) = sin(√(t^2 + 1)). Find its velocity at t = 2.\n\n(A) 2cos(√5)/√5\n(B) cos(√5)/√5\n(C) cos(√5)/(2√5)\n(D) √5 cos(√5)/2",
+      "answer": "A",
+      "explanation": "Using the chain rule,\n\ns'(t) = cos(√(t^2+1)) × d/dt[√(t^2+1)]\n     = cos(√(t^2+1)) × [t/√(t^2+1)].\n\nAt t = 2,\n\ns'(2) = cos(√5) × 2/√5 = 2cos(√5)/√5.\n\nSo the correct option is (A).",
+      "reasoning": "The derivative is obtained by differentiating the outer sine function and then the inner square-root function.",
+      "rubric": {
+        "full_marks": "Correct option with complete differentiation steps.",
+        "partial_marks": "Correct method with minor algebraic mistake."
+      }
+    },
+    {
+      "question_number": "CQ33",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Evaluating differentiability conditions",
+      "topic": "Continuity and Differentiability",
+      "marks": 4,
+      "question": "Consider the function f(x) = { x^2 sin(1/x), if x ≠ 0; 0, if x = 0 }. Is f(x) differentiable at x = 0? Justify your answer.",
+      "answer": "Yes, differentiable at x = 0 with f'(0) = 0",
+      "explanation": "To check differentiability at x = 0, we evaluate lim(h→0) [f(h) - f(0)]/h = lim(h→0) h^2 sin(1/h)/h = lim(h→0) h sin(1/h). Since |sin(1/h)| ≤ 1 and h→0, this limit equals 0. Therefore, f'(0) exists and equals 0.",
+      "reasoning": "The function is continuous at 0 (lim(x→0) x^2 sin(1/x) = 0 = f(0)). For differentiability, we examine the difference quotient. The term h sin(1/h) is bounded by |h|, which approaches 0, ensuring the limit exists.",
+      "rubric": {
+        "full_marks": "4 marks for correct conclusion with complete proof",
+        "partial_marks": "3 marks for correct conclusion with partial proof, 2 marks for recognizing continuity but not differentiability"
+      }
+    },
+    {
+      "question_number": "CQ34",
+      "question_type": "Reasoning-Based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Chain rule application",
+      "topic": "Derivative of Composite Functions",
+      "marks": 3,
+      "question": "If f(x) = g(h(x)), where g is differentiable at h(a) and h is differentiable at a, show that f is differentiable at a and find f'(a).",
+      "answer": "f'(a) = g'(h(a)) h'(a)",
+      "explanation": "By writing the difference quotient for f(x) = g(h(x)) and factoring it into two parts, we get\n\n[f(x)-f(a)]/(x-a) = [g(h(x)) - g(h(a))]/[h(x)-h(a)] × [h(x)-h(a)]/[x-a].\n\nSince h is differentiable at a, h(x) → h(a) and [h(x)-h(a)]/[x-a] → h'(a). Since g is differentiable at h(a), the first factor tends to g'(h(a)). Hence f is differentiable at a and f'(a) = g'(h(a))h'(a).",
+      "reasoning": "The result follows from the definition of differentiability applied to the inner and outer functions separately.",
+      "rubric": {
+        "full_marks": "3 marks for a correct proof and final derivative.",
+        "partial_marks": "2 marks for the correct idea with minor missing steps, 1 mark for stating the chain rule only."
+      }
+    },
+    {
+      "question_number": "CQ35",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Parametric differentiation",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 4,
+      "question": "Given the parametric equations x = t² + 2t and y = t³ - t, find dy/dx in terms of t. Also, determine the value of dy/dx at t = 1.",
+      "answer": "dy/dx = (3t² - 1)/(2t + 2); dy/dx at t = 1 is 1/2",
+      "explanation": "Using the chain rule for parametric forms, dy/dx = (dy/dt)/(dx/dt). Here, dy/dt = 3t² - 1 and dx/dt = 2t + 2. Therefore, dy/dx = (3t² - 1)/(2t + 2). At t = 1, dy/dx = (3(1)² - 1)/(2(1) + 2) = 2/4 = 1/2.",
+      "reasoning": "The derivative of y with respect to x is found by dividing the derivative of y with respect to t by the derivative of x with respect to t.",
+      "rubric": {
+        "full_marks": "Correct differentiation and evaluation at t = 1.",
+        "partial_marks": "Correct setup but incomplete simplification or evaluation."
+      }
+    },
+    {
+      "question_number": "CQ36",
+      "question_type": "Interpretation",
+      "competency": "Understanding",
+      "skill_tested": "Geometric interpretation of derivatives",
+      "topic": "Derivatives of Logarithmic and Exponential Functions",
+      "marks": 3,
+      "question": "The derivative of y = e^x is dy/dx = e^x. What does this tell us about the graph of y = e^x?",
+      "answer": "The slope of the tangent line at any point (x, e^x) equals the y-coordinate of that point.",
+      "explanation": "The derivative e^x represents the instantaneous rate of change of the function at any point x. Geometrically, this means the slope of the tangent line to the curve y = e^x at any point (x, e^x) is equal to e^x, which is the y-coordinate of that point.",
+      "reasoning": "This is a fundamental property of the exponential function. The fact that the function equals its own derivative leads to its characteristic growth pattern where the rate of change at any point equals the function value at that point.",
+      "rubric": {
+        "full_marks": "3 marks for correct interpretation with clear explanation",
+        "partial_marks": "2 marks for partial explanation, 1 mark for recognizing the function equals its derivative"
+      }
+    },
+    {
+      "question_number": "CQ37",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Using logarithmic differentiation",
+      "topic": "Logarithmic Differentiation",
+      "marks": 4,
+      "question": "Differentiate y = (x² + 1)^(x³) with respect to x.",
+      "answer": "y' = (x² + 1)^(x³) * [3x² ln(x² + 1) + 2x⁴/(x² + 1)]",
+      "explanation": "Taking natural log: ln y = x³ ln(x² + 1). Differentiating both sides: (1/y)y' = 3x² ln(x² + 1) + x³ * 2x/(x² + 1). Therefore, y' = y * [3x² ln(x² + 1) + 2x⁴/(x² + 1)] = (x² + 1)^(x³) * [3x² ln(x² + 1) + 2x⁴/(x² + 1)].",
+      "reasoning": "Logarithmic differentiation is useful for functions of the form f(x)^g(x) where both base and exponent are functions of x. The method involves taking logs, differentiating implicitly, and then solving for y'.",
+      "rubric": {
+        "full_marks": "4 marks for correct answer with complete working",
+        "partial_marks": "3 marks for correct method but calculation errors, 2 marks for correct setup but incomplete solution"
+      }
+    },
+    {
+      "question_number": "CQ38",
+      "question_type": "Reasoning-Based",
+      "competency": "Analysis",
+      "skill_tested": "Proving properties of parametric derivatives",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 3,
+      "question": "Given parametric equations x = f(t) and y = g(t), prove that dy/dx = (dy/dt)/(dx/dt) when dx/dt ≠ 0.",
+      "answer": "Proof provided in explanation",
+      "explanation": "By chain rule, dy/dx = (dy/dt)/(dx/dt). This follows from dy/dx = (dy/dt) * (dt/dx) = (dy/dt)/(dx/dt), since dt/dx = 1/(dx/dt) when dx/dt ≠ 0.",
+      "reasoning": "This is the standard formula for derivatives of parametric equations. The proof relies on the chain rule and the inverse relationship between dx/dt and dt/dx.",
+      "rubric": {
+        "full_marks": "3 marks for complete and correct proof",
+        "partial_marks": "2 marks for partial proof with correct approach, 1 mark for stating the formula"
+      }
+    },
+    {
+      "question_number": "CQ39",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Analyzing second derivatives",
+      "topic": "Second Order Derivatives",
+      "marks": 4,
+      "question": "If f(x) = e^x sin(x), find f''(x) and determine where f''(x) = 0.",
+      "answer": "f''(x) = 2e^x cos(x); zeros at x = π/2 + nπ for integer n",
+      "explanation": "First derivative: f'(x) = e^x sin(x) + e^x cos(x) = e^x(sin(x) + cos(x)). Second derivative: f''(x) = e^x(sin(x) + cos(x)) + e^x(cos(x) - sin(x)) = 2e^x cos(x). Setting f''(x) = 0: 2e^x cos(x) = 0 ⇒ cos(x) = 0 (since e^x ≠ 0) ⇒ x = π/2 + nπ.",
+      "reasoning": "The second derivative involves differentiating the first derivative, which itself is a sum of exponential and trigonometric functions. The zeros occur where the cosine term vanishes.",
+      "rubric": {
+        "full_marks": "4 marks for correct answer with complete working",
+        "partial_marks": "3 marks for correct f''(x) but incomplete solution for zeros, 2 marks for correct method but calculation errors"
+      }
+    },
+    {
+      "question_number": "CQ40",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Related rates in a cone",
+      "topic": "Derivative of Implicit Functions",
+      "marks": 4,
+      "question": "A water tank has the shape of an inverted cone with height 10 m and radius 4 m. Water is pumped in at 2 m^3/min. How fast is the water level rising when the water is 5 m deep? (Volume of cone = (1/3)πr^2h)",
+      "answer": "1/(2π) m/min",
+      "explanation": "Using similar triangles, r/h = 4/10 = 2/5, so r = 2h/5.\nSubstitute into V = (1/3)πr^2h:\n\nV = (1/3)π(4h^2/25)h = 4πh^3/75.\n\nDifferentiate with respect to t:\n\ndV/dt = (4π/25)h^2 dh/dt.\n\nGiven dV/dt = 2 and h = 5,\n\n2 = (4π/25)(25) dh/dt = 4π dh/dt.\n\nSo dh/dt = 1/(2π) m/min.",
+      "reasoning": "This is a related rates problem requiring the use of similar triangles and implicit differentiation.",
+      "rubric": {
+        "full_marks": "Correct relationship, differentiation, and final rate.",
+        "partial_marks": "Correct method with minor computational error."
+      }
+    },
+    {
+      "question_number": "CQ41",
+      "question_type": "Case-Based",
+      "competency": "Understanding",
+      "skill_tested": "Application of continuity definition",
+      "topic": "Continuity and Differentiability",
+      "marks": 3,
+      "question": "A company's revenue function is given by R(x) = (x³ - 8)/(x - 2) for x ≠ 2 and R(2) = 12. The finance manager claims the revenue function is continuous at x = 2. Verify this claim by evaluating the limit as x approaches 2 and comparing it with R(2).",
+      "answer": "The function is continuous at x = 2.",
+      "explanation": "To check continuity at x = 2, we evaluate lim(x→2) (x³ - 8)/(x - 2). Using factoring, we get lim(x→2) (x² + 2x + 4) = 4 + 4 + 4 = 12. Since R(2) = 12, the function is continuous at x = 2.",
+      "reasoning": "The limit exists and equals the function value at x = 2, satisfying the definition of continuity.",
+      "rubric": {
+        "full_marks": "Correctly evaluates limit as 12 and compares with R(2) = 12, concluding continuity.",
+        "partial_marks": "Evaluates limit correctly but makes minor errors in comparison or conclusion."
+      }
+    },
+    {
+      "question_number": "CQ42",
+      "question_type": "Application-Based",
+      "competency": "Applying",
+      "skill_tested": "Chain rule application",
+      "topic": "Chain Rule",
+      "marks": 3,
+      "question": "Differentiate the function f(x) = sin(√(x^2 + 4x + 5)) with respect to x.",
+      "answer": "f'(x) = cos(√(x^2 + 4x + 5)) * (2x + 4)/(2√(x^2 + 4x + 5))",
+      "explanation": "Using the chain rule, we differentiate the outer sine function first, then multiply by the derivative of the inner square root function. The derivative of √u is (1/2)u^(-1/2) * u', where u = x^2 + 4x + 5.",
+      "reasoning": "The chain rule is applied by treating the inner function as a single variable and differentiating step by step.",
+      "rubric": {
+        "full_marks": "Correctly applies chain rule and simplifies the expression.",
+        "partial_marks": "Applies chain rule correctly but makes minor simplification errors."
+      }
+    },
+    {
+      "question_number": "CQ43",
+      "question_type": "Reasoning-Based",
+      "competency": "Analyzing",
+      "skill_tested": "Chain rule verification",
+      "topic": "Chain Rule",
+      "marks": 4,
+      "question": "Let f(x) = g(h(x)). If g is differentiable at h(a) and h is differentiable at a, prove that f is differentiable at a and determine f'(a).",
+      "answer": "f is differentiable at a and f'(a) = g'(h(a)) h'(a)",
+      "explanation": "Let Δh = h(x) - h(a). Then\n\nf(x)-f(a) = g(h(x)) - g(h(a)).\n\nBecause g is differentiable at h(a),\n\ng(h(x)) - g(h(a)) = g'(h(a))Δh + α(Δh)Δh,\n\nwhere α(Δh) → 0 as Δh → 0. Dividing by x-a gives\n\n[f(x)-f(a)]/(x-a) = g'(h(a))[h(x)-h(a)]/(x-a) + α(Δh)[h(x)-h(a)]/(x-a).\n\nSince h is differentiable at a, the first term tends to g'(h(a))h'(a), and the second term tends to 0 (since α(Δh) → 0 and [h(x)-h(a)]/(x-a) is bounded near a). Therefore f is differentiable at a and f'(a) = g'(h(a))h'(a).",
+      "reasoning": "The proof applies the differentiability definition to the composite function and uses the limiting behavior of the inner function.",
+      "rubric": {
+        "full_marks": "Complete proof with clear limit justification and final derivative.",
+        "partial_marks": "Mostly correct proof with minor algebraic or logical gaps."
+      }
+    },
+    {
+      "question_number": "CQ44",
+      "question_type": "HOTS",
+      "competency": "Evaluating",
+      "skill_tested": "Critical analysis of continuity",
+      "topic": "Continuity and Differentiability",
+      "marks": 4,
+      "question": "Consider the function f(x) = { (x^3 - 1)/(x - 1), if x ≠ 1; k, if x = 1 }. For what value of k is f(x) continuous at x = 1? Justify your answer.",
+      "answer": "k = 3.",
+      "explanation": "To ensure continuity at x = 1, the limit as x approaches 1 must equal f(1). Using polynomial division or factoring, lim(x→1) (x^3 - 1)/(x - 1) = lim(x→1) (x^2 + x + 1) = 3. Thus, k must be 3.",
+      "reasoning": "The function is continuous if the limit exists and equals the function value at the point.",
+      "rubric": {
+        "full_marks": "Correctly evaluates limit as 3 and sets k = 3 with justification.",
+        "partial_marks": "Evaluates limit correctly but makes minor errors in setting k."
+      }
+    },
+    {
+      "question_number": "CQ45",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluating",
+      "skill_tested": "Understanding of inverse trigonometric derivatives",
+      "topic": "Derivatives of Inverse Trigonometric Functions",
+      "marks": 3,
+      "question": "Assertion: The derivative of y = arccot(x) is dy/dx = -1/(1 + x²).\nReason: The derivative of arccot(x) can be derived using the chain rule and the identity 1 + cot²θ = cosec²θ.\n\n(A) Both assertion and reason are true and reason is the correct explanation of assertion.\n(B) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(C) Assertion is true but reason is false.\n(D) Assertion is false but reason is true.",
+      "answer": "(A) Both assertion and reason are true and reason is the correct explanation of assertion.",
+      "explanation": "The derivative of arccot(x) is indeed -1/(1 + x²). The reason correctly explains the derivation using the chain rule and trigonometric identity.",
+      "reasoning": "The assertion is true, and the reason correctly explains why the derivative is negative.",
+      "rubric": {
+        "full_marks": "Correctly identifies option A with justification.",
+        "partial_marks": "Identifies correct option but lacks sufficient justification."
+      }
+    },
+    {
+      "question_number": "CQ46",
+      "question_type": "Scenario-Based",
+      "competency": "Applying",
+      "skill_tested": "Implicit differentiation",
+      "topic": "Derivative of Implicit Functions",
+      "marks": 4,
+      "question": "A circle is defined by the equation x^2 + y^2 = 25. Find dy/dx using implicit differentiation. Then, determine the slope of the tangent line at the point (3,4).",
+      "answer": "dy/dx = -x/y; slope at (3,4) is -3/4.",
+      "explanation": "Differentiating both sides with respect to x gives 2x + 2y(dy/dx) = 0. Solving for dy/dx yields dy/dx = -x/y. At (3,4), the slope is -3/4.",
+      "reasoning": "Implicit differentiation is used to find the derivative of y with respect to x without explicitly solving for y.",
+      "rubric": {
+        "full_marks": "Correctly applies implicit differentiation and evaluates slope at the given point.",
+        "partial_marks": "Applies implicit differentiation correctly but makes minor errors in evaluation."
+      }
+    },
+    {
+      "question_number": "CQ47",
+      "question_type": "Interpretation",
+      "competency": "Understanding",
+      "skill_tested": "Geometric interpretation of derivatives",
+      "topic": "Derivatives of Logarithmic and Exponential Functions",
+      "marks": 3,
+      "question": "The derivative of y = e^x is dy/dx = e^x. What does this tell us about the graph of y = e^x?",
+      "answer": "The slope of the tangent line to the curve y = e^x at any point (x, e^x) is equal to the y-coordinate of the point.",
+      "explanation": "The derivative dy/dx = e^x means that the slope of the tangent line to the curve y = e^x at any point (x, e^x) is equal to e^x, which is the y-coordinate of the point. This shows that the function grows at a rate proportional to its value.",
+      "reasoning": "This property makes e^x unique among exponential functions, as its rate of change is proportional to its value.",
+      "rubric": {
+        "full_marks": "Correctly interprets the geometric meaning of the derivative.",
+        "partial_marks": "Provides partial interpretation but lacks clarity."
+      }
+    },
+    {
+      "question_number": "CQ48",
+      "question_type": "Case-Based",
+      "competency": "Applying",
+      "skill_tested": "Logarithmic differentiation",
+      "topic": "Logarithmic Differentiation",
+      "marks": 4,
+      "question": "Differentiate y = (x^2 + 3)^(x + 1) with respect to x using logarithmic differentiation.",
+      "answer": "dy/dx = (x^2 + 3)^(x + 1) * [(2x(x + 1))/(x^2 + 3) + ln(x^2 + 3)]",
+      "explanation": "Taking the natural logarithm of both sides gives ln(y) = (x + 1)ln(x^2 + 3). Differentiating both sides with respect to x and solving for dy/dx yields the result.",
+      "reasoning": "Logarithmic differentiation simplifies the differentiation of functions where both the base and exponent are variables.",
+      "rubric": {
+        "full_marks": "Correctly applies logarithmic differentiation and simplifies the expression.",
+        "partial_marks": "Applies logarithmic differentiation correctly but makes minor simplification errors."
+      }
+    },
+    {
+      "question_number": "CQ49",
+      "question_type": "Reasoning-Based",
+      "competency": "Analyzing",
+      "skill_tested": "Derivative of parametric form",
+      "topic": "Derivative of Parametric Forms",
+      "marks": 4,
+      "question": "If x = f(t) and y = g(t) are differentiable functions of t and dx/dt ≠ 0, prove that dy/dx = (dy/dt)/(dx/dt).",
+      "answer": "dy/dx = (dy/dt)/(dx/dt)",
+      "explanation": "Since x and y are functions of the parameter t, we write y as a function of x through t. By the chain rule,\n\ndy/dx = (dy/dt) × (dt/dx).\n\nAlso, because dx/dt ≠ 0, the derivative dt/dx exists and dt/dx = 1/(dx/dt). Therefore,\n\ndy/dx = (dy/dt) × 1/(dx/dt) = (dy/dt)/(dx/dt).",
+      "reasoning": "The proof uses the chain rule and the reciprocal relationship between dx/dt and dt/dx when dx/dt is nonzero.",
+      "rubric": {
+        "full_marks": "Clear proof using chain rule and reciprocal derivative relation.",
+        "partial_marks": "Correct idea with minor explanation gaps."
+      }
+    },
+    {
+      "question_number": "CQ50",
+      "question_type": "HOTS",
+      "competency": "Creating",
+      "skill_tested": "Constructing functions with given second derivative",
+      "topic": "Second Order Derivatives",
+      "marks": 4,
+      "question": "Construct a function f(x) such that f''(x) = 12x^2 - 6x + 2 and f(0) = 1, f'(0) = 0. Find the explicit form of f(x).",
+      "answer": "f(x) = x^4 - x^3 + x^2 + 1.",
+      "explanation": "Integrating f''(x) gives f'(x) = 4x^3 - 3x^2 + 2x + C. Using f'(0) = 0, we find C = 0. Integrating again gives f(x) = x^4 - x^3 + x^2 + D. Using f(0) = 1, we find D = 1.",
+      "reasoning": "The process involves integrating the second derivative twice and using initial conditions to determine constants.",
+      "rubric": {
+        "full_marks": "Correctly constructs the function and applies initial conditions.",
+        "partial_marks": "Correctly integrates but makes minor errors in applying initial conditions."
+      }
+    }
+  ]
+}

@@ -15,7 +15,6 @@ const fetchUserRole = require("./middleware/fetchUserRole");
 const protectAiGenerate = require("./middleware/protectAiGenerate");
 const { requireFeature, requirePaidConversion } = require("./middleware/roleGate");
 const conversionGate = require("./middleware/conversionGate");
-const pricingMasterRoutes = require("./routes/pricingmasterroute");
 const { connectToDatabase } = require("./db");
 const Visit = require("./models/Visit");
 
@@ -45,21 +44,25 @@ const aiRoutes = require("./routes/aiRoutes");
 const teacherRegistrationRoutes = require("./routes/teacherRegistrationRoutes");
 const employeeRegistrationRoutes = require("./routes/employeeRegistrationRoutes");
 const germanyRoutes = require("./routes/germanyRoutes");
-const creditsRoutes = require("./routes/Credits");
-const reportsRoutes = require('./routes/reports');
 const { saveUserFCMToken } = require("./services/supabaseNotificationService");
 const generateRoutes  =  require('./routes/generate');
 const affiliateRegistrationRoute = require("./routes/affiliateRegistrationRoute");
 const educationalInstituteRoutes = require("./routes/educationalInstituteRoutes");
 const companyAIRoutes = require("./routes/companyAIRoutes");
 const hrAgencyRoutes = require("./routes/hrAgencyRoutes");
-const billingRoutes = require("./routes/billingRoutes");
 const registrationSuccessNotificationRoute = require("./routes/registrationSuccessNotificationRoute");
 const questionBankRoutes = require("./routes/questionBank");
-const pricingRoutes = require("./routes/pricingRoutes");
+const travelAgencyRoutes = require("./routes/travelAgencyRoutes");
+const hotelsLodgingRoutes = require("./routes/hotelsLodgingRoutes");
+const touristRoutes = require("./routes/touristRoutes");
+const travelGuideRoutes = require("./routes/travelGuideRoutes");
+const chatbotRoutes = require("./routes/chatbotRoutes");
+const checkoutRoutes = require("./routes/checkoutRoutes");
+
 
 
 // ================= APP INIT =================
+
 const app = express();
 const API_BASE_URL = process.env.API_BASE_URL || "http://localhost";
 const API_PORT = process.env.API_PORT || "4000";
@@ -200,22 +203,25 @@ app.use("/api/professional", professionalRoutes);
 app.use("/api/teacher", teacherRegistrationRoutes);
 app.use("/api/employee", employeeRegistrationRoutes);
 app.use("/api/germany", authenticateToken, fetchUserRole, requireFeature('STUDY_ABROAD'), germanyRoutes);
-app.use("/api/credits", creditsRoutes);
-app.use("/api/pricing-master", pricingMasterRoutes);
 app.use("/api/ai", protectAiGenerate, aiRoutes);console.log("🚀 ✅ aiRoutes MOUNTED - /api/ai/providers & /api/ai/generate NOW ACTIVE");
-app.use('/api/reports', reportsRoutes);
 app.use('/api/generate', generateRoutes );
 app.use("/api/educational-institute",educationalInstituteRoutes);
 app.use("/api/company-ai",companyAIRoutes);
 app.use("/api/hr-agency",hrAgencyRoutes);
-app.use("/api/billing", billingRoutes);
-app.use("/api/pricing", pricingRoutes);
+app.use("/api/travel-agency", travelAgencyRoutes);
+app.use("/api/hotels-lodging", hotelsLodgingRoutes);
 app.use("/api/notifications", registrationSuccessNotificationRoute);
 app.use("/public", express.static(path.join(__dirname, "../public")) );
 app.use("/api", questionBankRoutes);
+app.use("/api/chatbot", chatbotRoutes);
+app.use("/api", checkoutRoutes);
+app.use("/api/tourist", touristRoutes);
+app.use("/api/travel-guide", travelGuideRoutes);
 
 
 // ================= FCM TOKEN SAVE =================
+
+
 app.post("/save-token", async (req, res) => {
   const rawUserId = req.body?.userId;
   const normalizedUserId = normalizeUserId(rawUserId);

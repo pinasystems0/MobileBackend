@@ -1,0 +1,616 @@
+{
+  "metadata": {
+    "document_type": "Theoretical Question Answers",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 2,
+    "unit_name": "Algebra",
+    "chapter_number": 1,
+    "chapter_name": "Matrices",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "TQ1",
+      "topic": "Matrix concept, notation, order and equality",
+      "question": "Define a matrix. What do you understand by the order of a matrix? Give an example of a 2x3 matrix.",
+      "marks": 1,
+      "answer": "A matrix is a rectangular arrangement of numbers (or elements) in rows and columns. The order of a matrix is given by the number of rows and columns it has, written as m x n where m is the number of rows and n is the number of columns. Example: A 2x3 matrix has 2 rows and 3 columns.",
+      "explanation": "A matrix is defined by its elements arranged in rows and columns. The order specifies the dimensions of the matrix. For example, a 2x3 matrix has 2 rows and 3 columns.",
+      "rubric": {
+        "full_marks": "Correct definition of matrix and order with a valid example of a 2x3 matrix.",
+        "partial_marks": "Correct definition but no example or incorrect example."
+      }
+    },
+    {
+      "question_number": "TQ2",
+      "topic": "Types of matrices",
+      "question": "What is a row matrix? Give an example. How does it differ from a column matrix?",
+      "marks": 1,
+      "answer": "A row matrix is a matrix with only one row. Example: [1 2 3]. A column matrix has only one column. Example: [1; 2; 3]. The difference lies in their dimensions: a row matrix is 1 x n, while a column matrix is m x 1.",
+      "explanation": "A row matrix has a single row, while a column matrix has a single column. Their dimensions reflect this difference.",
+      "rubric": {
+        "full_marks": "Correct definition of row matrix with example and clear distinction from column matrix.",
+        "partial_marks": "Correct definition and example but no comparison or incorrect comparison."
+      }
+    },
+    {
+      "question_number": "TQ3",
+      "topic": "Zero and identity matrix",
+      "question": "Define a zero matrix. What is the order of a zero matrix of size 3x4? Also, define an identity matrix.",
+      "marks": 1,
+      "answer": "A zero matrix is a matrix in which all elements are zero. The order of a 3x4 zero matrix is 3x4. An identity matrix is a square matrix with ones on the main diagonal and zeros elsewhere.",
+      "explanation": "A zero matrix has all elements as zero. An identity matrix is a square matrix with diagonal elements as 1 and others as 0.",
+      "rubric": {
+        "full_marks": "Correct definition of zero matrix and identity matrix with correct order for the zero matrix.",
+        "partial_marks": "Correct definition but incorrect order or missing definition of identity matrix."
+      }
+    },
+    {
+      "question_number": "TQ4",
+      "topic": "Transpose of a matrix",
+      "question": "What is the transpose of a matrix? If A is a matrix of order 2x3, what is the order of its transpose?",
+      "marks": 1,
+      "answer": "The transpose of a matrix is obtained by interchanging its rows and columns. If A is a 2x3 matrix, its transpose A' will be a 3x2 matrix.",
+      "explanation": "The transpose operation swaps rows and columns. The order of the transpose matrix is the reverse of the original matrix's order.",
+      "rubric": {
+        "full_marks": "Correct definition of transpose and correct order of the transpose matrix.",
+        "partial_marks": "Correct definition but incorrect order or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ5",
+      "topic": "Symmetric and skew symmetric matrices",
+      "question": "Define a symmetric matrix. Give an example. How does a skew-symmetric matrix differ from a symmetric matrix?",
+      "marks": 1,
+      "answer": "A symmetric matrix is a square matrix that is equal to its transpose, i.e., A = A'. Example: [1 2; 2 3]. A skew-symmetric matrix satisfies A = -A', meaning all diagonal elements are zero and A' = -A. Example: [0 2; -2 0].",
+      "explanation": "A symmetric matrix equals its transpose. A skew-symmetric matrix equals the negative of its transpose, with zero diagonal elements.",
+      "rubric": {
+        "full_marks": "Correct definition of symmetric matrix with example and clear distinction from skew-symmetric matrix.",
+        "partial_marks": "Correct definition and example but no comparison or incorrect comparison."
+      }
+    },
+    {
+      "question_number": "TQ6",
+      "topic": "Matrix addition and subtraction",
+      "question": "State the condition for the addition of two matrices. If A and B are matrices of the same order, what is the result of A + B?",
+      "marks": 1,
+      "answer": "Two matrices can be added if they have the same order. The sum A + B is a matrix where each element is the sum of the corresponding elements of A and B.",
+      "explanation": "Matrix addition is defined only for matrices of the same dimensions. The result is obtained by adding corresponding elements.",
+      "rubric": {
+        "full_marks": "Correct condition for addition and correct result of A + B.",
+        "partial_marks": "Correct condition but incorrect result or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ7",
+      "topic": "Scalar multiplication",
+      "question": "What is scalar multiplication of a matrix? If A is a matrix and k is a scalar, what is the result of kA?",
+      "marks": 1,
+      "answer": "Scalar multiplication involves multiplying each element of a matrix by a scalar (a real number). The result kA is a matrix where each element is k times the corresponding element in A.",
+      "explanation": "Each element of the matrix is multiplied by the scalar, preserving the order of the matrix.",
+      "rubric": {
+        "full_marks": "Correct definition of scalar multiplication and correct result of kA.",
+        "partial_marks": "Correct definition but incorrect result or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ8",
+      "topic": "Matrix multiplication",
+      "question": "State the condition for the multiplication of two matrices A and B. If A is of order 2x3 and B is of order 3x2, what is the order of the product AB?",
+      "marks": 1,
+      "answer": "Two matrices A and B can be multiplied if the number of columns in A is equal to the number of rows in B. The product AB will have the order of the number of rows of A by the number of columns of B. For A (2x3) and B (3x2), AB is 2x2.",
+      "explanation": "Matrix multiplication requires the inner dimensions to match. The resulting matrix has the outer dimensions.",
+      "rubric": {
+        "full_marks": "Correct condition for multiplication and correct order of the product AB.",
+        "partial_marks": "Correct condition but incorrect order or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ9",
+      "topic": "Non-commutativity of matrix multiplication",
+      "question": "Is matrix multiplication commutative? Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "No, matrix multiplication is not commutative. That is, AB is not necessarily equal to BA. Example: Let A = [1 2; 3 4] and B = [0 1; 1 0]. Then AB = [2 1; 4 3] and BA = [3 4; 1 2], which are not equal.",
+      "explanation": "Matrix multiplication depends on the order of multiplication, and AB does not always equal BA.",
+      "rubric": {
+        "full_marks": "Correct statement that matrix multiplication is not commutative with a valid example.",
+        "partial_marks": "Correct statement but no example or incorrect example."
+      }
+    },
+    {
+      "question_number": "TQ10",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "question": "Define an invertible matrix. If A and B are invertible matrices of the same order, prove that the inverse of AB is B inverse times A inverse.",
+      "marks": 1,
+      "answer": "An invertible matrix is a square matrix A for which there exists a matrix B such that AB = BA = I, where I is the identity matrix. The inverse of AB is B inverse times A inverse because (AB)(B inverse A inverse) = A(BB inverse)A inverse = AIA inverse = AA inverse = I.",
+      "explanation": "The inverse of a product of matrices is the product of their inverses in reverse order. This is proven by showing that multiplying AB by B inverse A inverse yields the identity matrix.",
+      "rubric": {
+        "full_marks": "Correct definition of invertible matrix and correct proof that the inverse of AB is B inverse times A inverse.",
+        "partial_marks": "Correct definition but incorrect proof or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ11",
+      "topic": "Types of matrices",
+      "question": "What is a square matrix? Give an example of a 3x3 square matrix. How does it differ from a rectangular matrix?",
+      "marks": 1,
+      "answer": "A square matrix is a matrix where the number of rows is equal to the number of columns. Example: A 3x3 matrix [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. It differs from a rectangular matrix where the number of rows and columns are not equal.",
+      "explanation": "A square matrix has equal rows and columns, denoted as n x n. Rectangular matrices have unequal rows and columns, like m x n where m ≠ n.",
+      "rubric": {
+        "full_marks": "Correct definition, example, and difference.",
+        "partial_marks": "Correct definition and example but missing difference or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ12",
+      "topic": "Zero and identity matrix",
+      "question": "What is the zero matrix? State its order if it is a 4x4 zero matrix. Also, define the identity matrix of order 2.",
+      "marks": 1,
+      "answer": "A zero matrix is a matrix where all elements are zero. The order of a 4x4 zero matrix is 4x4. The identity matrix of order 2 is [[1, 0], [0, 1]] where all diagonal elements are 1 and others are 0.",
+      "explanation": "Zero matrix acts as the additive identity in matrix operations. Identity matrix acts as the multiplicative identity.",
+      "rubric": {
+        "full_marks": "Correct definition, order, and example of identity matrix.",
+        "partial_marks": "Correct definition and order but missing identity matrix example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ13",
+      "topic": "Transpose of a matrix",
+      "question": "Define the transpose of a matrix. If A is a matrix of order 3x2, what is the order of its transpose A'?",
+      "marks": 1,
+      "answer": "The transpose of a matrix A is obtained by interchanging its rows and columns, denoted as A'. If A is of order 3x2, then A' is of order 2x3.",
+      "explanation": "Transpose operation swaps rows and columns, changing the order from m x n to n x m.",
+      "rubric": {
+        "full_marks": "Correct definition and order of transpose.",
+        "partial_marks": "Correct definition but incorrect order of transpose."
+      }
+    },
+    {
+      "question_number": "TQ14",
+      "topic": "Symmetric and skew symmetric matrices",
+      "question": "Define a skew-symmetric matrix. Give an example of a 2x2 skew-symmetric matrix.",
+      "marks": 1,
+      "answer": "A skew-symmetric matrix is a square matrix A such that A' = -A. Example: [[0, 2], [-2, 0]] is a 2x2 skew-symmetric matrix.",
+      "explanation": "For a skew-symmetric matrix, the diagonal elements must be zero, and A' = -A must hold.",
+      "rubric": {
+        "full_marks": "Correct definition and valid example.",
+        "partial_marks": "Correct definition but incorrect example."
+      }
+    },
+    {
+      "question_number": "TQ15",
+      "topic": "Matrix addition and subtraction",
+      "question": "State the condition required for the subtraction of two matrices. If A and B are matrices of the same order, what is the result of A - B?",
+      "marks": 1,
+      "answer": "The condition for subtraction of two matrices is that they must be of the same order. The result of A - B is a matrix where each element is the difference of corresponding elements of A and B.",
+      "explanation": "Matrix subtraction is defined element-wise and requires matrices of identical dimensions.",
+      "rubric": {
+        "full_marks": "Correct condition and result of subtraction.",
+        "partial_marks": "Correct condition but incorrect result or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ16",
+      "topic": "Scalar multiplication",
+      "question": "What is the result of multiplying a matrix A by a scalar k? If A is a 2x2 matrix, what is the order of kA?",
+      "marks": 1,
+      "answer": "Multiplying a matrix A by a scalar k results in a matrix where each element of A is multiplied by k. If A is a 2x2 matrix, then kA is also a 2x2 matrix.",
+      "explanation": "Scalar multiplication scales each element of the matrix by the scalar value, preserving the original order.",
+      "rubric": {
+        "full_marks": "Correct result and order of kA.",
+        "partial_marks": "Correct result but incorrect order or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ17",
+      "topic": "Matrix multiplication",
+      "question": "State the condition required for the multiplication of two matrices A and B. If A is of order 2x3 and B is of order 3x4, what is the order of the product AB?",
+      "marks": 1,
+      "answer": "The condition for multiplication of two matrices A and B is that the number of columns in A must equal the number of rows in B. If A is 2x3 and B is 3x4, the product AB is of order 2x4.",
+      "explanation": "Matrix multiplication is defined when the inner dimensions match, and the resulting matrix has dimensions equal to the outer dimensions.",
+      "rubric": {
+        "full_marks": "Correct condition and order of AB.",
+        "partial_marks": "Correct condition but incorrect order or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ18",
+      "topic": "Properties of matrix operations",
+      "question": "State the associative property of matrix multiplication. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "The associative property of matrix multiplication states that for any three matrices A, B, and C of compatible orders, (AB)C = A(BC). Example: Let A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]], C = [[9, 10], [11, 12]]. Then (AB)C = A(BC).",
+      "explanation": "Associative property allows grouping of matrices in multiplication without changing the result.",
+      "rubric": {
+        "full_marks": "Correct property statement and valid example.",
+        "partial_marks": "Correct property but incorrect example."
+      }
+    },
+    {
+      "question_number": "TQ19",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "question": "Define an invertible matrix. If A is an invertible matrix, prove that its inverse is unique.",
+      "marks": 2,
+      "answer": "An invertible matrix is a square matrix A for which there exists a matrix B such that AB = BA = I, where I is the identity matrix. Proof: Suppose B and C are both inverses of A. Then AB = I and AC = I. Multiplying both sides of AB = I by C on the right, we get (AB)C = IC => A(BC) = C. Since AC = I, we have A(BC) = A(B) => BC = B. Similarly, multiplying AB = I by C on the left, we get C(AB) = CI => (CA)B = C => IB = C => B = C. Hence, the inverse is unique.",
+      "explanation": "Uniqueness of inverse is proven by assuming two inverses and showing they must be equal.",
+      "rubric": {
+        "full_marks": "Correct definition and complete proof of uniqueness.",
+        "partial_marks": "Correct definition but incomplete or incorrect proof."
+      }
+    },
+    {
+      "question_number": "TQ20",
+      "topic": "Properties of matrix operations",
+      "question": "State the distributive property of matrix multiplication over addition. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "The distributive property of matrix multiplication over addition states that for any matrices A, B, and C of compatible orders, A(B + C) = AB + AC and (A + B)C = AC + BC. Example: Let A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]], C = [[9, 10], [11, 12]]. Then A(B + C) = AB + AC.",
+      "explanation": "Distributive property allows multiplication to be distributed over addition in matrices.",
+      "rubric": {
+        "full_marks": "Correct property statement and valid example.",
+        "partial_marks": "Correct property but incorrect example."
+      }
+    },
+    {
+      "question_number": "TQ21",
+      "topic": "Types of matrices",
+      "question": "What is a diagonal matrix? Give an example of a 3x3 diagonal matrix. How does it differ from a scalar matrix?",
+      "marks": 1,
+      "answer": "A diagonal matrix is a square matrix where all the elements not on the main diagonal are zero. For example, [1 0 0; 0 2 0; 0 0 3] is a 3x3 diagonal matrix. A scalar matrix is a diagonal matrix where all the diagonal elements are equal.",
+      "explanation": "A diagonal matrix has non-zero elements only on its main diagonal, while a scalar matrix is a special case of a diagonal matrix where all diagonal elements are the same scalar value.",
+      "rubric": {
+        "full_marks": "Correct definition with example and difference clearly stated.",
+        "partial_marks": "Correct definition with example but missing difference or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ22",
+      "topic": "Zero and identity matrix",
+      "question": "What is the result of adding a zero matrix to any matrix A of the same order? Justify your answer with a reason.",
+      "marks": 1,
+      "answer": "The result is the matrix A itself. This is because the zero matrix acts as the additive identity in matrix addition, meaning A + 0 = A.",
+      "explanation": "The zero matrix has all elements equal to zero. When added to any matrix of the same order, each element of A is added to 0, resulting in the same element of A.",
+      "rubric": {
+        "full_marks": "Correct result with justification.",
+        "partial_marks": "Correct result without proper justification."
+      }
+    },
+    {
+      "question_number": "TQ23",
+      "topic": "Transpose of a matrix",
+      "question": "If A is a symmetric matrix, what can you say about the relationship between A and its transpose A'? Justify your answer.",
+      "marks": 1,
+      "answer": "A is equal to its transpose A'. That is, A = A'.",
+      "explanation": "A symmetric matrix is defined as a matrix that is equal to its transpose. This means that the element at the ith row and jth column is equal to the element at the jth row and ith column for all i and j.",
+      "rubric": {
+        "full_marks": "Correct relationship with justification.",
+        "partial_marks": "Correct relationship without justification."
+      }
+    },
+    {
+      "question_number": "TQ24",
+      "topic": "Symmetric and skew symmetric matrices",
+      "question": "Can a matrix be both symmetric and skew-symmetric? Justify your answer with a reason.",
+      "marks": 1,
+      "answer": "No, a matrix cannot be both symmetric and skew-symmetric unless it is a zero matrix. For a matrix to be symmetric, A = A', and for it to be skew-symmetric, A = -A'. Combining these, A = -A implies A = 0.",
+      "explanation": "A symmetric matrix satisfies A = A', while a skew-symmetric matrix satisfies A = -A'. The only matrix that satisfies both conditions is the zero matrix where all elements are zero.",
+      "rubric": {
+        "full_marks": "Correct answer with clear justification.",
+        "partial_marks": "Correct answer without proper justification."
+      }
+    },
+    {
+      "question_number": "TQ25",
+      "topic": "Matrix addition and subtraction",
+      "question": "State the condition required for the addition of two matrices. If A and B are matrices of order 2x2, what is the result of A + (-1)B?",
+      "marks": 1,
+      "answer": "The condition for addition is that the two matrices must be of the same order. The result of A + (-1)B is A - B.",
+      "explanation": "Matrix addition requires matrices of the same order. Multiplying B by -1 and then adding it to A is equivalent to subtracting B from A.",
+      "rubric": {
+        "full_marks": "Correct condition and result stated.",
+        "partial_marks": "Correct condition or result but not both."
+      }
+    },
+    {
+      "question_number": "TQ26",
+      "topic": "Scalar multiplication",
+      "question": "What is the result of multiplying a matrix A by a scalar 0? What is the order of the resulting matrix if A is of order 3x3?",
+      "marks": 1,
+      "answer": "The result is a zero matrix of the same order as A. The order of the resulting matrix is 3x3.",
+      "explanation": "Multiplying any matrix by the scalar 0 results in a zero matrix where all elements are zero. The order remains the same as the original matrix.",
+      "rubric": {
+        "full_marks": "Correct result and order stated.",
+        "partial_marks": "Correct result or order but not both."
+      }
+    },
+    {
+      "question_number": "TQ27",
+      "topic": "Matrix multiplication",
+      "question": "If A is a matrix of order 1x3 and B is a matrix of order 3x1, what is the order of the product AB? Is AB equal to BA? Justify your answer.",
+      "marks": 1,
+      "answer": "The order of AB is 1x1. AB is not equal to BA unless A and B are square matrices of the same order and satisfy specific conditions.",
+      "explanation": "The product AB is possible because the number of columns in A (3) matches the number of rows in B (3). The resulting matrix has order 1x1. Matrix multiplication is generally not commutative, so AB is not necessarily equal to BA.",
+      "rubric": {
+        "full_marks": "Correct order and explanation of non-commutativity.",
+        "partial_marks": "Correct order or explanation but not both."
+      }
+    },
+    {
+      "question_number": "TQ28",
+      "topic": "Properties of matrix operations",
+      "question": "State the associative property of matrix addition. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "The associative property of matrix addition states that for any three matrices A, B, and C of the same order, (A + B) + C = A + (B + C). For example, if A = [1 2; 3 4], B = [5 6; 7 8], and C = [9 10; 11 12], then (A + B) + C = A + (B + C).",
+      "explanation": "Matrix addition is associative, meaning the grouping of matrices does not affect the result. This property holds because addition of real numbers is associative.",
+      "rubric": {
+        "full_marks": "Correct property with a valid example.",
+        "partial_marks": "Correct property without example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ29",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "question": "Define an invertible matrix. If A is an invertible matrix, what is the result of multiplying A by its inverse A^-1?",
+      "marks": 1,
+      "answer": "An invertible matrix is a square matrix A for which there exists another matrix B of the same order such that AB = BA = I, where I is the identity matrix. The result of multiplying A by its inverse A^-1 is the identity matrix I.",
+      "explanation": "By definition, the inverse of a matrix A is a matrix A^-1 such that their product in either order is the identity matrix. This is the defining property of an invertible matrix.",
+      "rubric": {
+        "full_marks": "Correct definition and result stated.",
+        "partial_marks": "Correct definition or result but not both."
+      }
+    },
+    {
+      "question_number": "TQ30",
+      "topic": "Properties of matrix operations",
+      "question": "State the distributive property of matrix multiplication over scalar multiplication. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "The distributive property states that for any scalar k and matrices A and B of the same order, k(A + B) = kA + kB. For example, if k = 2, A = [1 2; 3 4], and B = [5 6; 7 8], then 2(A + B) = 2A + 2B.",
+      "explanation": "Scalar multiplication distributes over matrix addition, meaning multiplying a sum of matrices by a scalar is the same as multiplying each matrix by the scalar and then adding the results.",
+      "rubric": {
+        "full_marks": "Correct property with a valid example.",
+        "partial_marks": "Correct property without example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ31",
+      "topic": "Types of matrices",
+      "question": "What is an upper triangular matrix? Give an example of a 3x3 upper triangular matrix. How does it differ from a lower triangular matrix?",
+      "marks": 1,
+      "answer": "An upper triangular matrix is a square matrix where all elements below the main diagonal are zero. Example: [[1, 2, 3], [0, 4, 5], [0, 0, 6]]. A lower triangular matrix has all elements above the main diagonal as zero.",
+      "explanation": "An upper triangular matrix has zeros below the main diagonal, while a lower triangular matrix has zeros above the main diagonal. Both are square matrices.",
+      "rubric": {
+        "full_marks": "Correct definition with example and difference clearly stated.",
+        "partial_marks": "Correct definition with example but difference not clearly stated or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ32",
+      "topic": "Zero and identity matrix",
+      "question": "What is the result of multiplying any square matrix A of order n by the identity matrix I of the same order? Justify your answer.",
+      "marks": 1,
+      "answer": "AI = IA = A. The identity matrix acts as the multiplicative identity in matrix multiplication, similar to the number 1 in scalar multiplication.",
+      "explanation": "For any square matrix A of order n, multiplying by the identity matrix I of the same order leaves A unchanged. This is because each element of the product matrix is the sum of products where one term is always 1 (from I) and the other is the corresponding element from A.",
+      "rubric": {
+        "full_marks": "Correct result with justification.",
+        "partial_marks": "Correct result without proper justification."
+      }
+    },
+    {
+      "question_number": "TQ33",
+      "topic": "Transpose of a matrix",
+      "question": "If A is a matrix of order m x n, what is the order of the matrix (A + A') where A' is the transpose of A? Justify your answer.",
+      "marks": 1,
+      "answer": "The order of (A + A') is m x n. Both A and A' have the same order m x n, so their addition is defined and results in a matrix of the same order.",
+      "explanation": "The transpose of a matrix does not change its order. Since A is m x n, A' is also m x n. Addition of two matrices of the same order is defined and results in a matrix of the same order.",
+      "rubric": {
+        "full_marks": "Correct order with justification.",
+        "partial_marks": "Correct order without proper justification."
+      }
+    },
+    {
+      "question_number": "TQ34",
+      "topic": "Symmetric and skew symmetric matrices",
+      "question": "If A is a skew-symmetric matrix, what is the value of A + A' where A' is the transpose of A? Justify your answer.",
+      "marks": 1,
+      "answer": "A + A' = 0 (zero matrix). For a skew-symmetric matrix, A' = -A, so A + A' = A - A = 0.",
+      "explanation": "By definition, a skew-symmetric matrix satisfies A' = -A. Adding A and A' gives A + (-A) = 0, the zero matrix.",
+      "rubric": {
+        "full_marks": "Correct result with justification.",
+        "partial_marks": "Correct result without proper justification."
+      }
+    },
+    {
+      "question_number": "TQ35",
+      "topic": "Operations on matrices",
+      "question": "State the condition required for the multiplication of a scalar k with a matrix A. If A is a matrix of order 2x3, what is the order of the resulting matrix kA?",
+      "marks": 1,
+      "answer": "The scalar k can multiply any matrix A of any order. The order of kA remains the same as A, which is 2x3.",
+      "explanation": "Scalar multiplication involves multiplying every element of the matrix by the scalar. The order of the matrix does not change during scalar multiplication.",
+      "rubric": {
+        "full_marks": "Correct condition and order stated.",
+        "partial_marks": "Correct order but condition not clearly stated or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ36",
+      "topic": "Properties of matrix operations",
+      "question": "State the commutative property of matrix addition. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "Matrix addition is commutative: A + B = B + A. Example: If A = [[1, 2], [3, 4]] and B = [[5, 6], [7, 8]], then A + B = [[6, 8], [10, 12]] = B + A.",
+      "explanation": "Matrix addition is commutative because addition of real numbers is commutative. Each element of A + B is the sum of corresponding elements from A and B, which is the same as the sum from B and A.",
+      "rubric": {
+        "full_marks": "Correct property with example.",
+        "partial_marks": "Correct property without example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ37",
+      "topic": "Non-commutativity of multiplication",
+      "question": "Is matrix multiplication commutative? Give an example of two matrices A and B where AB ≠ BA.",
+      "marks": 1,
+      "answer": "No, matrix multiplication is not commutative. Example: Let A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]]. Then AB = [[2, 1], [4, 3]] and BA = [[3, 4], [1, 2]], so AB ≠ BA.",
+      "explanation": "Matrix multiplication is not commutative in general. The product AB depends on the order of multiplication, as shown in the example where AB and BA yield different results.",
+      "rubric": {
+        "full_marks": "Correct answer with valid example.",
+        "partial_marks": "Correct answer without example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ38",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "question": "Define an invertible matrix. If A is an invertible matrix, what is the result of multiplying A by its inverse A^-1? Justify your answer.",
+      "marks": 1,
+      "answer": "An invertible matrix is a square matrix A for which there exists a matrix B such that AB = BA = I, where I is the identity matrix. The result of multiplying A by its inverse A^-1 is the identity matrix I.",
+      "explanation": "By definition, the inverse of a matrix A is a matrix A^-1 such that their product in either order is the identity matrix. This is the defining property of an inverse.",
+      "rubric": {
+        "full_marks": "Correct definition and result with justification.",
+        "partial_marks": "Correct definition or result with partial justification."
+      }
+    },
+    {
+      "question_number": "TQ39",
+      "topic": "Types of matrices",
+      "question": "What is a scalar matrix? Give an example of a 2x2 scalar matrix. How does it differ from a diagonal matrix?",
+      "marks": 1,
+      "answer": "A scalar matrix is a diagonal matrix where all the diagonal elements are equal. Example: [[2, 0], [0, 2]]. A diagonal matrix has non-zero elements only on the main diagonal, but they need not be equal.",
+      "explanation": "A scalar matrix is a special case of a diagonal matrix where all diagonal elements are the same scalar value. A general diagonal matrix can have different values on the diagonal.",
+      "rubric": {
+        "full_marks": "Correct definition with example and difference clearly stated.",
+        "partial_marks": "Correct definition with example but difference not clearly stated or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ40",
+      "topic": "Properties of matrix operations",
+      "question": "State the property that relates the transpose of a product of two matrices to the product of their transposes. Give an example to justify your answer.",
+      "marks": 1,
+      "answer": "(AB)' = B'A'. Example: Let A = [[1, 2], [3, 4]] and B = [[0, 1], [1, 0]]. Then AB = [[2, 1], [4, 3]] and (AB)' = [[2, 4], [1, 3]]. Also, B' = [[0, 1], [1, 0]] and A' = [[1, 3], [2, 4]], so B'A' = [[2, 4], [1, 3]] = (AB)'.",
+      "explanation": "The transpose of a product of two matrices is equal to the product of their transposes in reverse order. This property is useful in matrix algebra and proofs.",
+      "rubric": {
+        "full_marks": "Correct property with example.",
+        "partial_marks": "Correct property without example or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ41",
+      "topic": "Types of matrices",
+      "question": "What is a lower triangular matrix? Give an example of a 3x3 lower triangular matrix. How does it differ from an upper triangular matrix?",
+      "marks": 2,
+      "answer": "A lower triangular matrix is a square matrix where all elements above the main diagonal are zero. Example: [[1, 0, 0], [2, 3, 0], [4, 5, 6]]. It differs from an upper triangular matrix where all elements below the main diagonal are zero.",
+      "explanation": "A lower triangular matrix has zeros above the main diagonal, while an upper triangular matrix has zeros below the main diagonal. Both are square matrices.",
+      "rubric": {
+        "full_marks": "Definition correct, example correct, difference explained correctly.",
+        "partial_marks": "Definition correct but example or difference partially correct."
+      }
+    },
+    {
+      "question_number": "TQ42",
+      "topic": "Zero and identity matrix",
+      "question": "What is the result of multiplying a zero matrix of order 2x2 by any square matrix A of the same order? Justify your answer with a reason.",
+      "marks": 2,
+      "answer": "The result is a zero matrix of the same order. This is because each element of the product matrix is the sum of products of corresponding elements from the zero matrix (all zeros) and matrix A, resulting in zeros.",
+      "explanation": "For any matrix A and zero matrix O of the same order, AO = OA = O. This follows from the definition of matrix multiplication where each element is a sum of products involving zeros.",
+      "rubric": {
+        "full_marks": "Result and justification both correct.",
+        "partial_marks": "Result correct but justification partially correct."
+      }
+    },
+    {
+      "question_number": "TQ43",
+      "topic": "Transpose of a matrix",
+      "question": "If A is a matrix of order 3x4, what is the order of the matrix (A + A') where A' is the transpose of A? Justify your answer.",
+      "marks": 2,
+      "answer": "The order is 3x4. Both A and A' have the same order 3x4, so their sum also has order 3x4.",
+      "explanation": "The transpose of a matrix does not change its order. Addition of two matrices of the same order results in a matrix of the same order.",
+      "rubric": {
+        "full_marks": "Answer and justification both correct.",
+        "partial_marks": "Answer correct but justification partially correct."
+      }
+    },
+    {
+      "question_number": "TQ44",
+      "topic": "Symmetric and skew symmetric matrices",
+      "question": "If A is a symmetric matrix, what is the value of A - A' where A' is the transpose of A? Justify your answer.",
+      "marks": 2,
+      "answer": "The value is a zero matrix. Since A is symmetric, A = A', so A - A' = O (zero matrix).",
+      "explanation": "By definition, a symmetric matrix satisfies A = A'. Therefore, their difference is the zero matrix.",
+      "rubric": {
+        "full_marks": "Answer and justification both correct.",
+        "partial_marks": "Answer correct but justification partially correct."
+      }
+    },
+    {
+      "question_number": "TQ45",
+      "topic": "Operations on matrices",
+      "question": "State the condition required for the subtraction of a scalar k from a matrix A. What is the result of A - k where k is a scalar?",
+      "marks": 1,
+      "answer": "Subtraction of a scalar from a matrix is not defined in matrix algebra. The operation A - k is invalid.",
+      "explanation": "Matrix operations are defined only between matrices of the same order or with scalars in multiplication, not in subtraction.",
+      "rubric": {
+        "full_marks": "Answer correctly states that the operation is not defined.",
+        "partial_marks": "No partial marks."
+      }
+    },
+    {
+      "question_number": "TQ46",
+      "topic": "Properties of matrix operations",
+      "question": "State the associative property of matrix addition. Give an example to justify your answer.",
+      "marks": 2,
+      "answer": "The associative property states that for any matrices A, B, and C of the same order, (A + B) + C = A + (B + C). Example: Let A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]], C = [[9, 10], [11, 12]]. Then (A + B) + C = [[15, 18], [21, 24]] and A + (B + C) = [[15, 18], [21, 24]], which are equal.",
+      "explanation": "The associative property allows the grouping of matrix additions in any order, provided the matrices are of the same order.",
+      "rubric": {
+        "full_marks": "Property stated correctly, example correct.",
+        "partial_marks": "Property stated correctly but example partially correct."
+      }
+    },
+    {
+      "question_number": "TQ47",
+      "topic": "Non-commutativity of multiplication",
+      "question": "Give an example of two matrices A and B where AB = BA. Also, give an example where AB ≠ BA.",
+      "marks": 2,
+      "answer": "Example where AB = BA: Let A = [[1, 0], [0, 1]] (identity matrix) and B = [[2, 3], [4, 5]]. Then AB = BA = [[2, 3], [4, 5]]. Example where AB ≠ BA: Let A = [[1, 2], [3, 4]] and B = [[5, 6], [7, 8]]. Then AB = [[19, 22], [43, 50]] and BA = [[23, 34], [31, 46]], which are not equal.",
+      "explanation": "Matrix multiplication is not commutative in general, but it can be commutative in specific cases, such as when one of the matrices is the identity matrix.",
+      "rubric": {
+        "full_marks": "Both examples correct with valid matrices.",
+        "partial_marks": "One example correct and the other partially correct."
+      }
+    },
+    {
+      "question_number": "TQ48",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "question": "Define an invertible matrix. If A is an invertible matrix, prove that A^(-1) * A = I.",
+      "marks": 2,
+      "answer": "An invertible matrix is a square matrix A for which there exists a matrix B such that AB = BA = I (identity matrix). To prove A^(-1) * A = I, let B = A^(-1). Then by definition, AB = I. Hence, A^(-1) * A = I.",
+      "explanation": "The inverse of a matrix A, denoted A^(-1), is defined such that when multiplied with A, it yields the identity matrix I.",
+      "rubric": {
+        "full_marks": "Definition and proof both correct.",
+        "partial_marks": "Definition correct but proof partially correct."
+      }
+    },
+    {
+      "question_number": "TQ49",
+      "topic": "Types of matrices",
+      "question": "What is a null matrix? How does it differ from a zero matrix? Give an example of a 2x2 null matrix.",
+      "marks": 2,
+      "answer": "A null matrix is another term for a zero matrix, which is a matrix where all elements are zero. Example: [[0, 0], [0, 0]]. There is no difference between a null matrix and a zero matrix.",
+      "explanation": "The terms null matrix and zero matrix are synonymous in matrix algebra, both referring to a matrix with all elements equal to zero.",
+      "rubric": {
+        "full_marks": "Definition and example correct, difference explained correctly.",
+        "partial_marks": "Definition correct but example or difference partially correct."
+      }
+    },
+    {
+      "question_number": "TQ50",
+      "topic": "Properties of matrix operations",
+      "question": "State the property that relates the transpose of a sum of two matrices to the sum of their transposes. Give an example to justify your answer.",
+      "marks": 2,
+      "answer": "The transpose of the sum of two matrices is equal to the sum of their transposes. That is, (A + B)' = A' + B'. Example: Let A = [[1, 2], [3, 4]], B = [[5, 6], [7, 8]]. Then (A + B)' = [[6, 10], [8, 12]] and A' + B' = [[6, 10], [8, 12]].",
+      "explanation": "This property follows from the definition of matrix addition and transpose, where each element of the sum is the sum of corresponding elements, and the transpose swaps rows and columns.",
+      "rubric": {
+        "full_marks": "Property stated correctly, example correct.",
+        "partial_marks": "Property stated correctly but example partially correct."
+      }
+    }
+  ]
+}

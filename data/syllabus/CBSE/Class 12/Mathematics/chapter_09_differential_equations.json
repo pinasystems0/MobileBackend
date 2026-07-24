@@ -1,0 +1,520 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 9,
+    "chapter_name": "Differential Equations",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "definition-of-differential-equations",
+      "title": "Definition of Differential Equations"
+    },
+    {
+      "id": "order-and-degree-of-differential-equations",
+      "title": "Order and Degree of Differential Equations"
+    },
+    {
+      "id": "general-and-particular-solutions",
+      "title": "General and Particular Solutions"
+    },
+    {
+      "id": "formation-of-differential-equations",
+      "title": "Formation of Differential Equations"
+    },
+    {
+      "id": "solution-by-separation-of-variables",
+      "title": "Solution by Separation of Variables"
+    },
+    {
+      "id": "homogeneous-differential-equations",
+      "title": "Homogeneous Differential Equations"
+    },
+    {
+      "id": "linear-differential-equations",
+      "title": "Linear Differential Equations"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Definition, order and degree of differential equations",
+      "General and particular solutions of differential equations",
+      "Formation of differential equations",
+      "Solution by separation of variables",
+      "Homogeneous differential equations",
+      "Linear differential equations of the form dy/dx + py = q",
+      "Linear differential equations of the form dx/dy + px = q"
+    ],
+    "learning_objectives": [
+      "Understand the concept of differential equations and their classifications",
+      "Learn to determine the order and degree of differential equations",
+      "Differentiate between general and particular solutions",
+      "Master the method of separation of variables for solving differential equations",
+      "Solve homogeneous differential equations",
+      "Solve linear differential equations of the form dy/dx + py = q",
+      "Solve linear differential equations of the form dx/dy + px = q",
+      "Apply appropriate methods to solve differential equations based on their type"
+    ],
+    "key_concepts": [
+      {
+        "title": "Definition of Differential Equations",
+        "explanation": "A differential equation is an equation that involves derivatives of a dependent variable with respect to an independent variable. It represents a relationship between a function and its derivatives."
+      },
+      {
+        "title": "Order and Degree of Differential Equations",
+        "explanation": "The order of a differential equation is the highest order of derivative present in the equation. The degree is the power of the highest order derivative after the equation has been rationalized and cleared of fractions."
+      },
+      {
+        "title": "General and Particular Solutions",
+        "explanation": "A general solution of a differential equation contains arbitrary constants and represents a family of curves. A particular solution is obtained by assigning specific values to these constants, satisfying given initial conditions."
+      },
+      {
+        "title": "Formation of Differential Equations",
+        "explanation": "Differential equations can be formed from given relations by differentiating the equation and eliminating arbitrary constants."
+      },
+      {
+        "title": "Solution by Separation of Variables",
+        "explanation": "This method involves rewriting the differential equation so that all terms containing the dependent variable and its differential are on one side, and all terms containing the independent variable and its differential are on the other side."
+      },
+      {
+        "title": "Homogeneous Differential Equations",
+        "explanation": "A differential equation is homogeneous if it can be written in the form dy/dx = f(y/x). These equations can be solved by substituting y = vx, which reduces them to separable equations."
+      },
+      {
+        "title": "Linear Differential Equations",
+        "explanation": "A linear differential equation is one in which the dependent variable and its derivatives appear to the first power and are not multiplied together. Two standard forms are dy/dx + py = q and dx/dy + px = q."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Definition, Order and Degree",
+        "content": "A differential equation is an equation that relates a function with its derivatives. For example, dy/dx = 3x^2 is a differential equation where y is the dependent variable, x is the independent variable, and dy/dx is the first derivative of y with respect to x. The order of a differential equation is determined by the highest derivative present in the equation. The degree is the power of the highest order derivative after the equation has been made rational and free from radicals and fractions. For instance, in the equation (d^2y/dx^2)^3 + 5(dy/dx)^2 + y = 0, the order is 2 and the degree is 3.",
+        "important_points": [
+          "The order of a differential equation is the highest derivative present",
+          "The degree is the power of the highest order derivative after rationalization",
+          "A differential equation may or may not have a solution",
+          "The solution of a differential equation is a function that satisfies the equation"
+        ]
+      },
+      {
+        "section_title": "General and Particular Solutions",
+        "content": "The general solution of a differential equation contains arbitrary constants and represents a family of curves. For example, the general solution of dy/dx = 3x^2 is y = x^3 + C, where C is an arbitrary constant. A particular solution is obtained by assigning a specific value to the arbitrary constant, often using an initial condition. For instance, if y(0) = 2, then substituting x = 0 and y = 2 into the general solution gives 2 = 0 + C, so C = 2. The particular solution is then y = x^3 + 2.",
+        "important_points": [
+          "General solution contains arbitrary constants",
+          "Particular solution is obtained by applying initial conditions",
+          "The number of arbitrary constants equals the order of the differential equation",
+          "Initial conditions are used to determine the values of arbitrary constants"
+        ]
+      },
+      {
+        "section_title": "Formation of Differential Equations",
+        "content": "Differential equations can be formed from given relations by differentiating the equation and eliminating arbitrary constants. For example, consider the family of curves y = e^(mx). Differentiating both sides with respect to x gives dy/dx = me^(mx). Since y = e^(mx), we can write dy/dx = my. This is a differential equation representing the family of curves y = e^(mx).",
+        "important_points": [
+          "Differentiate the given relation to form a differential equation",
+          "Eliminate arbitrary constants to obtain a differential equation without constants",
+          "The number of differentiations equals the number of arbitrary constants to be eliminated"
+        ]
+      },
+      {
+        "section_title": "Solution by Separation of Variables",
+        "content": "The method of separation of variables involves rewriting the differential equation so that all terms containing the dependent variable and its differential are on one side of the equation, and all terms containing the independent variable and its differential are on the other side. For example, consider the differential equation dy/dx = xy. Separating variables gives dy/y = x dx. Integrating both sides yields ln|y| = x^2/2 + C, which can be rewritten as y = Ce^(x^2/2).",
+        "important_points": [
+          "Separate variables by dividing both sides by the dependent variable and multiplying by dx",
+          "Integrate both sides to obtain the solution",
+          "Add the constant of integration after integration",
+          "Check the solution by differentiating and substituting back into the original equation"
+        ]
+      },
+      {
+        "section_title": "Homogeneous Differential Equations",
+        "content": "A differential equation is homogeneous if it can be written in the form dy/dx = f(y/x). These equations can be solved by substituting y = vx, which reduces them to separable equations. For example, consider the differential equation dy/dx = (x^2 + y^2)/xy. Substituting y = vx gives dy/dx = v + x(dv/dx). The equation becomes v + x(dv/dx) = (x^2 + v^2x^2)/(x * vx) = (1 + v^2)/v. Separating variables and integrating gives the solution.",
+        "important_points": [
+          "Check if the equation is homogeneous by verifying if f(y/x) = f(y/x)",
+          "Substitute y = vx to reduce the equation to a separable form",
+          "Solve the resulting separable equation and substitute back to find y in terms of x"
+        ]
+      },
+      {
+        "section_title": "Linear Differential Equations of the form dy/dx + py = q",
+        "content": "A linear differential equation of the form dy/dx + py = q can be solved using an integrating factor. The integrating factor is given by e^(∫p dx). Multiplying both sides of the equation by the integrating factor transforms it into an exact differential equation, which can be integrated directly. For example, consider the equation dy/dx + 2y = e^(-x). The integrating factor is e^(∫2 dx) = e^(2x). Multiplying both sides by e^(2x) gives e^(2x) dy/dx + 2e^(2x) y = e^x. The left side is the derivative of e^(2x) y, so integrating both sides gives e^(2x) y = e^x + C. Solving for y gives the solution.",
+        "important_points": [
+          "Identify the standard form dy/dx + py = q",
+          "Find the integrating factor e^(∫p dx)",
+          "Multiply both sides of the equation by the integrating factor",
+          "Integrate both sides to obtain the solution",
+          "Solve for the dependent variable"
+        ]
+      },
+      {
+        "section_title": "Linear Differential Equations of the form dx/dy + px = q",
+        "content": "This form is similar to the previous one but with x as the dependent variable and y as the independent variable. The integrating factor is e^(∫p dy), and the solution is obtained by multiplying both sides by the integrating factor and integrating. For example, consider the equation dx/dy + 3x = y^2. The integrating factor is e^(∫3 dy) = e^(3y). Multiplying both sides by e^(3y) gives e^(3y) dx/dy + 3e^(3y) x = y^2 e^(3y). The left side is the derivative of e^(3y) x, so integrating both sides gives e^(3y) x = ∫y^2 e^(3y) dy + C. Solving for x gives the solution.",
+        "important_points": [
+          "Identify the standard form dx/dy + px = q",
+          "Find the integrating factor e^(∫p dy)",
+          "Multiply both sides of the equation by the integrating factor",
+          "Integrate both sides to obtain the solution",
+          "Solve for the independent variable"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Order and Degree",
+        "formula": "Order: Highest derivative present; Degree: Power of highest order derivative after rationalization",
+        "meaning": "Order determines the highest derivative in the equation, while degree indicates the power of that derivative after simplification.",
+        "usage": "Used to classify differential equations and determine solution methods."
+      },
+      {
+        "formula_name": "General Solution",
+        "formula": "Contains arbitrary constants equal to the order of the differential equation",
+        "meaning": "Represents a family of curves that satisfy the differential equation.",
+        "usage": "Used to find particular solutions by applying initial conditions."
+      },
+      {
+        "formula_name": "Separation of Variables",
+        "formula": "∫f(y) dy = ∫g(x) dx",
+        "meaning": "Separates the dependent and independent variables to allow integration.",
+        "usage": "Used to solve differential equations where variables can be separated."
+      },
+      {
+        "formula_name": "Homogeneous Substitution",
+        "formula": "y = vx, dy/dx = v + x(dv/dx)",
+        "meaning": "Transforms a homogeneous differential equation into a separable equation.",
+        "usage": "Used to solve homogeneous differential equations."
+      },
+      {
+        "formula_name": "Integrating Factor for dy/dx + py = q",
+        "formula": "e^(∫p dx)",
+        "meaning": "Multiplies the differential equation to make it exact and integrable.",
+        "usage": "Used to solve linear differential equations of the given form."
+      },
+      {
+        "formula_name": "Integrating Factor for dx/dy + px = q",
+        "formula": "e^(∫p dy)",
+        "meaning": "Multiplies the differential equation to make it exact and integrable.",
+        "usage": "Used to solve linear differential equations where x is the dependent variable."
+      },
+      {
+        "formula_name": "Solution of Linear Differential Equation dy/dx + py = q",
+        "formula": "y = (1/e^(∫p dx)) * [∫q e^(∫p dx) dx + C]",
+        "meaning": "Provides the general solution of the linear differential equation.",
+        "usage": "Used to find the solution of linear differential equations of the given form."
+      },
+      {
+        "formula_name": "Solution of Linear Differential Equation dx/dy + px = q",
+        "formula": "x = (1/e^(∫p dy)) * [∫q e^(∫p dy) dy + C]",
+        "meaning": "Provides the general solution of the linear differential equation.",
+        "usage": "Used to find the solution of linear differential equations where x is the dependent variable."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Differential Equation",
+        "definition": "An equation involving derivatives of a dependent variable with respect to an independent variable."
+      },
+      {
+        "term": "Order of Differential Equation",
+        "definition": "The highest order of derivative present in the differential equation."
+      },
+      {
+        "term": "Degree of Differential Equation",
+        "definition": "The power of the highest order derivative after the equation has been rationalized and cleared of fractions."
+      },
+      {
+        "term": "General Solution",
+        "definition": "A solution of a differential equation containing arbitrary constants, representing a family of curves."
+      },
+      {
+        "term": "Particular Solution",
+        "definition": "A solution obtained by assigning specific values to the arbitrary constants in the general solution, satisfying given initial conditions."
+      },
+      {
+        "term": "Separation of Variables",
+        "definition": "A method of solving differential equations by separating the dependent and independent variables on opposite sides of the equation."
+      },
+      {
+        "term": "Homogeneous Differential Equation",
+        "definition": "A differential equation that can be written in the form dy/dx = f(y/x)."
+      },
+      {
+        "term": "Linear Differential Equation",
+        "definition": "A differential equation in which the dependent variable and its derivatives appear to the first power and are not multiplied together."
+      },
+      {
+        "term": "Integrating Factor",
+        "definition": "A function that, when multiplied by a differential equation, transforms it into an exact differential equation that can be integrated directly."
+      },
+      {
+        "term": "Formation of Differential Equations",
+        "definition": "The process of deriving a differential equation from a given relation by differentiating and eliminating arbitrary constants."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Existence of Solution",
+        "statement": "Not all differential equations have solutions. A differential equation may or may not have a solution depending on its form and given conditions.",
+        "meaning": "The existence of a solution depends on the nature of the differential equation and the conditions provided."
+      },
+      {
+        "property_name": "Uniqueness of Solution",
+        "statement": "If a differential equation satisfies certain conditions (like Lipschitz condition), then through any given point, there exists a unique solution.",
+        "meaning": "Under specific conditions, the solution of a differential equation is unique for given initial conditions."
+      },
+      {
+        "property_name": "Linearity Property",
+        "statement": "Linear differential equations satisfy the properties of superposition and homogeneity. If y1 and y2 are solutions, then any linear combination ay1 + by2 is also a solution.",
+        "meaning": "The solutions of linear differential equations can be combined linearly to form new solutions."
+      },
+      {
+        "property_name": "Homogeneity Property",
+        "statement": "A homogeneous differential equation of the form dy/dx = f(y/x) can be solved by substituting y = vx, reducing it to a separable equation.",
+        "meaning": "This property allows the transformation of homogeneous equations into simpler forms for solution."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Determining Order and Degree",
+        "steps": [
+          "Identify the highest order derivative in the differential equation",
+          "The order is the highest derivative present",
+          "Rationalize the equation to remove fractions and radicals",
+          "The degree is the power of the highest order derivative after rationalization"
+        ]
+      },
+      {
+        "method_name": "Finding General Solution",
+        "steps": [
+          "Solve the differential equation to obtain a solution containing arbitrary constants",
+          "The number of arbitrary constants equals the order of the differential equation"
+        ]
+      },
+      {
+        "method_name": "Finding Particular Solution",
+        "steps": [
+          "Use given initial conditions to determine the values of arbitrary constants in the general solution",
+          "Substitute the initial conditions into the general solution and solve for the constants"
+        ]
+      },
+      {
+        "method_name": "Solution by Separation of Variables",
+        "steps": [
+          "Rewrite the differential equation to separate the dependent and independent variables",
+          "Integrate both sides of the equation",
+          "Add the constant of integration after integration",
+          "Solve for the dependent variable if necessary"
+        ]
+      },
+      {
+        "method_name": "Solving Homogeneous Differential Equations",
+        "steps": [
+          "Verify that the equation is homogeneous by checking if it can be written as dy/dx = f(y/x)",
+          "Substitute y = vx and dy/dx = v + x(dv/dx)",
+          "Separate variables and integrate both sides",
+          "Substitute back to express the solution in terms of x and y"
+        ]
+      },
+      {
+        "method_name": "Solving Linear Differential Equations of the form dy/dx + py = q",
+        "steps": [
+          "Identify the standard form dy/dx + py = q",
+          "Find the integrating factor e^(∫p dx)",
+          "Multiply both sides of the equation by the integrating factor",
+          "Integrate both sides to obtain the solution",
+          "Solve for the dependent variable"
+        ]
+      },
+      {
+        "method_name": "Solving Linear Differential Equations of the form dx/dy + px = q",
+        "steps": [
+          "Identify the standard form dx/dy + px = q",
+          "Find the integrating factor e^(∫p dy)",
+          "Multiply both sides of the equation by the integrating factor",
+          "Integrate both sides to obtain the solution",
+          "Solve for the independent variable"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Example 1: Order and Degree",
+        "explanation": "Determine the order and degree of the differential equation (d^2y/dx^2)^3 + 5(dy/dx)^2 + y = 0.",
+        "steps": [
+          "Identify the highest order derivative: d^2y/dx^2",
+          "The order is 2",
+          "Rationalize the equation: The equation is already rational",
+          "The degree is the power of the highest order derivative: 3"
+        ]
+      },
+      {
+        "title": "Example 2: General and Particular Solutions",
+        "explanation": "Find the general solution of dy/dx = 3x^2 and the particular solution satisfying y(0) = 2.",
+        "steps": [
+          "Rewrite the equation as dy = 3x^2 dx",
+          "Integrate both sides: ∫dy = ∫3x^2 dx",
+          "Obtain the general solution: y = x^3 + C",
+          "Apply the initial condition y(0) = 2: 2 = 0 + C, so C = 2",
+          "Write the particular solution: y = x^3 + 2"
+        ]
+      },
+      {
+        "title": "Example 3: Separation of Variables",
+        "explanation": "Solve the differential equation dy/dx = xy.",
+        "steps": [
+          "Rewrite the equation as dy/y = x dx",
+          "Integrate both sides: ∫(1/y) dy = ∫x dx",
+          "Obtain the solution: ln|y| = x^2/2 + C",
+          "Rewrite in exponential form: y = Ce^(x^2/2)"
+        ]
+      },
+      {
+        "title": "Example 4: Homogeneous Differential Equation",
+        "explanation": "Solve the differential equation dy/dx = (x^2 + y^2)/xy.",
+        "steps": [
+          "Verify homogeneity: dy/dx = (x^2 + y^2)/xy = (1 + (y/x)^2)/(y/x) = f(y/x)",
+          "Substitute y = vx and dy/dx = v + x(dv/dx)",
+          "Rewrite the equation: v + x(dv/dx) = (1 + v^2)/v",
+          "Separate variables: v/(1 + v^2) dv = dx/x",
+          "Integrate both sides: (1/2)ln|1 + v^2| = ln|x| + C",
+          "Substitute back v = y/x: (1/2)ln|1 + (y/x)^2| = ln|x| + C",
+          "Simplify to obtain the solution"
+        ]
+      },
+      {
+        "title": "Example 5: Linear Differential Equation dy/dx + py = q",
+        "explanation": "Solve the differential equation dy/dx + 2y = e^(-x).",
+        "steps": [
+          "Identify the standard form: dy/dx + 2y = e^(-x)",
+          "Find the integrating factor: e^(∫2 dx) = e^(2x)",
+          "Multiply both sides by the integrating factor: e^(2x) dy/dx + 2e^(2x) y = e^x",
+          "Recognize the left side as the derivative of e^(2x) y",
+          "Integrate both sides: e^(2x) y = e^x + C",
+          "Solve for y: y = e^(-2x)(e^x + C) = e^(-x) + Ce^(-2x)"
+        ]
+      },
+      {
+        "title": "Example 6: Linear Differential Equation dx/dy + px = q",
+        "explanation": "Solve the differential equation dx/dy + 3x = y^2.",
+        "steps": [
+          "Identify the standard form: dx/dy + 3x = y^2",
+          "Find the integrating factor: e^(∫3 dy) = e^(3y)",
+          "Multiply both sides by the integrating factor: e^(3y) dx/dy + 3e^(3y) x = y^2 e^(3y)",
+          "Recognize the left side as the derivative of e^(3y) x",
+          "Integrate both sides: e^(3y) x = ∫y^2 e^(3y) dy + C",
+          "Solve the integral using integration by parts",
+          "Express the solution in terms of x and y"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Confusing order and degree",
+        "correction": "Order is the highest derivative present, while degree is the power of the highest order derivative after rationalization. Do not confuse them."
+      },
+      {
+        "mistake": "Incorrectly separating variables",
+        "correction": "Ensure that all terms containing the dependent variable and its differential are on one side, and all terms containing the independent variable and its differential are on the other side before integrating."
+      },
+      {
+        "mistake": "Forgetting the integrating factor in linear equations",
+        "correction": "Always find and multiply by the integrating factor when solving linear differential equations of the forms dy/dx + py = q or dx/dy + px = q."
+      },
+      {
+        "mistake": "Incorrect substitution in homogeneous equations",
+        "correction": "When substituting y = vx in homogeneous equations, remember to also substitute dy/dx = v + x(dv/dx)."
+      },
+      {
+        "mistake": "Ignoring initial conditions for particular solutions",
+        "correction": "Use given initial conditions to determine the values of arbitrary constants in the general solution to obtain the particular solution."
+      },
+      {
+        "mistake": "Rationalizing incorrectly",
+        "correction": "Ensure the equation is rationalized and cleared of fractions before determining the degree of the differential equation."
+      }
+    ],
+    "exam_notes": [
+      "Always check if the differential equation is homogeneous before attempting to solve it using the substitution method",
+      "Remember that the integrating factor for linear differential equations is e^(∫p dx) or e^(∫p dy) depending on the form",
+      "The number of arbitrary constants in the general solution equals the order of the differential equation",
+      "Initial conditions are crucial for finding particular solutions",
+      "Practice solving different types of differential equations to recognize patterns and choose appropriate methods",
+      "Pay attention to the signs when integrating and differentiating",
+      "Verify the solution by substituting it back into the original differential equation",
+      "Understand the difference between general and particular solutions",
+      "Master the method of separation of variables as it is fundamental for solving many differential equations",
+      "Be careful with the substitution y = vx in homogeneous equations to avoid errors in differentiation"
+    ],
+    "quick_revision_points": [
+      "Order is the highest derivative; Degree is the power of highest derivative after rationalization",
+      "General solution has arbitrary constants; Particular solution uses initial conditions",
+      "Separation of variables: ∫f(y) dy = ∫g(x) dx",
+      "Homogeneous substitution: y = vx, dy/dx = v + x(dv/dx)",
+      "Integrating factor for dy/dx + py = q is e^(∫p dx)",
+      "Integrating factor for dx/dy + px = q is e^(∫p dy)",
+      "Linear equations are solved using integrating factors",
+      "Verify solutions by substitution",
+      "Practice different types of differential equations",
+      "Understand formation of differential equations from given relations"
+    ],
+    "glossary": [
+      {
+        "term": "Differential Equation",
+        "meaning": "An equation involving derivatives of a dependent variable with respect to an independent variable."
+      },
+      {
+        "term": "Order",
+        "meaning": "The highest order of derivative present in a differential equation."
+      },
+      {
+        "term": "Degree",
+        "meaning": "The power of the highest order derivative after the equation has been rationalized and cleared of fractions."
+      },
+      {
+        "term": "General Solution",
+        "meaning": "A solution of a differential equation containing arbitrary constants, representing a family of curves."
+      },
+      {
+        "term": "Particular Solution",
+        "meaning": "A solution obtained by assigning specific values to the arbitrary constants in the general solution, satisfying given initial conditions."
+      },
+      {
+        "term": "Separation of Variables",
+        "meaning": "A method of solving differential equations by separating the dependent and independent variables on opposite sides of the equation."
+      },
+      {
+        "term": "Homogeneous Differential Equation",
+        "meaning": "A differential equation that can be written in the form dy/dx = f(y/x)."
+      },
+      {
+        "term": "Linear Differential Equation",
+        "meaning": "A differential equation in which the dependent variable and its derivatives appear to the first power and are not multiplied together."
+      },
+      {
+        "term": "Integrating Factor",
+        "meaning": "A function that, when multiplied by a differential equation, transforms it into an exact differential equation that can be integrated directly."
+      },
+      {
+        "term": "Formation of Differential Equations",
+        "meaning": "The process of deriving a differential equation from a given relation by differentiating and eliminating arbitrary constants."
+      },
+      {
+        "term": "Initial Condition",
+        "meaning": "A condition that specifies the value of the dependent variable or its derivatives at a particular point, used to find a particular solution."
+      },
+      {
+        "term": "Arbitrary Constant",
+        "meaning": "A constant that appears in the general solution of a differential equation, representing a family of curves."
+      },
+      {
+        "term": "Exact Differential Equation",
+        "meaning": "A differential equation that can be written in the form M(x,y) dx + N(x,y) dy = 0, where ∂M/∂y = ∂N/∂x."
+      }
+    ],
+    "final_summary": "Differential equations are mathematical equations that relate a function with its derivatives, representing various phenomena in science and engineering. This chapter covers the definition, order, and degree of differential equations, distinguishing between general and particular solutions. The method of separation of variables is introduced for solving differential equations where variables can be separated. Homogeneous differential equations are solved using the substitution y = vx, reducing them to separable equations. Linear differential equations of the forms dy/dx + py = q and dx/dy + px = q are solved using integrating factors, transforming them into exact differential equations. Understanding the formation of differential equations from given relations is also emphasized. Mastery of these methods enables solving a wide range of differential equations encountered in mathematical modeling and applied mathematics."
+  }
+}

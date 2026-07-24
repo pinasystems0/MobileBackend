@@ -1,0 +1,816 @@
+{
+  "metadata": {
+    "document_type": "Competency-Based Questions",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 2,
+    "unit_name": "Algebra",
+    "chapter_number": 1,
+    "chapter_name": "Matrices",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "CQ1",
+      "question_type": "Assertion-Reason",
+      "competency": "Conceptual understanding",
+      "skill_tested": "Checking matrix equality using order and corresponding entries",
+      "topic": "Concept, notation, order and equality",
+      "marks": 3,
+      "question": "Assertion (A): Two matrices are equal only when they have the same order and each corresponding element is equal. \nReason (R): The matrices A = [[1, 2], [3, 4]] and B = [[1, 2], [3, 5]] are equal because their first three entries are the same.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "C. A is true, but R is false.",
+      "explanation": "Matrix equality requires both the same order and equality of every corresponding element. Here, A and B have the same order, but the last elements are different: 4 ≠ 5. So the reason is false.",
+      "reasoning": "The assertion states the correct definition of equality of matrices. The reason is incorrect because matching only some corresponding entries is not enough for two matrices to be equal.",
+      "rubric": {
+        "full_marks": "Selects option C and correctly explains that matrix equality needs same order and all corresponding entries equal.",
+        "partial_marks": "Selects the correct option but gives incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ2",
+      "question_type": "MCQ",
+      "competency": "Procedural understanding",
+      "skill_tested": "Recognizing types of matrices from their entries",
+      "topic": "Types of matrices",
+      "marks": 3,
+      "question": "Which of the following matrices is a diagonal matrix? \nA) [1 0 0; 0 1 0; 1 0 1] \nB) [2 0 0; 0 3 0; 0 0 4] \nC) [0 1 0; 1 0 0; 0 0 1] \nD) [1 2; 3 4]",
+      "answer": "Option B",
+      "explanation": "A diagonal matrix has all non-diagonal entries equal to 0. Option B satisfies this property with diagonal entries 2, 3, and 4.",
+      "reasoning": "The student must check whether every entry outside the main diagonal is zero. Only the matrix in Option B fits the definition of a diagonal matrix.",
+      "rubric": {
+        "full_marks": "Selects the correct option and identifies the diagonal property correctly.",
+        "partial_marks": "Selects a related matrix type or gives an incomplete property check."
+      }
+    },
+    {
+      "question_number": "CQ3",
+      "question_type": "Case-based",
+      "competency": "Application in real-life representation",
+      "skill_tested": "Using matrix form to represent and interpret data",
+      "topic": "Concept, notation, order and equality",
+      "marks": 3,
+      "question": "A school stores marks of 3 students in 2 subjects using the matrix M = [78 85; 64 72; 90 88]. Which statement is correct?",
+      "answer": "M is a matrix of order 3 by 2, and the entry in the second row, first column is 64.",
+      "explanation": "The matrix has 3 rows and 2 columns, so its order is 3 by 2. The second row, first column entry is 64.",
+      "reasoning": "Interpretation of a matrix depends on identifying rows and columns correctly. This question checks understanding of order and entry location in a data table represented as a matrix.",
+      "rubric": {
+        "full_marks": "Correctly states the order and the required entry.",
+        "partial_marks": "Gets either the order or the entry correct, but not both."
+      }
+    },
+    {
+      "question_number": "CQ4",
+      "question_type": "HOTS",
+      "competency": "Algebraic manipulation",
+      "skill_tested": "Performing matrix addition and scalar multiplication correctly",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "If A = [2 -1; 4 3] and B = [1 5; -2 0], find 2A - B.",
+      "answer": "[3 -7; 10 6]",
+      "explanation": "First compute 2A = [4 -2; 8 6]. Then subtract B: [4 -2; 8 6] - [1 5; -2 0] = [3 -7; 10 6].",
+      "reasoning": "This tests combined use of scalar multiplication and subtraction of matrices of the same order.",
+      "rubric": {
+        "full_marks": "Correct final matrix with valid stepwise calculation.",
+        "partial_marks": "Minor arithmetic error or one incorrect step while the method is mostly correct."
+      }
+    },
+    {
+      "question_number": "CQ5",
+      "question_type": "Reasoning-based",
+      "competency": "Logical verification",
+      "skill_tested": "Determining whether a matrix is symmetric or skew-symmetric",
+      "topic": "Symmetric and skew symmetric matrices",
+      "marks": 3,
+      "question": "A square matrix X satisfies X transpose = X. Which conclusion is correct?",
+      "answer": "X is a symmetric matrix.",
+      "explanation": "A matrix is symmetric if it is equal to its transpose. The given condition matches the definition exactly.",
+      "reasoning": "The property X transpose = X is the defining condition for symmetry. No additional computation is needed.",
+      "rubric": {
+        "full_marks": "Correctly identifies the matrix as symmetric with proper reason.",
+        "partial_marks": "Mentions symmetry but gives an incomplete or vague explanation."
+      }
+    },
+    {
+      "question_number": "CQ6",
+      "question_type": "Scenario-based",
+      "competency": "Understanding matrix transformation",
+      "skill_tested": "Finding transpose and interpreting its effect on order",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "A company stores customer responses in a matrix C of order 2 by 3. After transposing C, what will be the order of the new matrix?",
+      "answer": "3 by 2",
+      "explanation": "Transpose interchanges rows and columns. So a matrix of order 2 by 3 becomes 3 by 2.",
+      "reasoning": "This checks whether the student can interpret transpose as a structural change in the arrangement of data.",
+      "rubric": {
+        "full_marks": "Correctly states the new order and mentions rows and columns are interchanged.",
+        "partial_marks": "Correct order but incomplete explanation, or vice versa."
+      }
+    },
+    {
+      "question_number": "CQ7",
+      "question_type": "MCQ",
+      "competency": "Conceptual and computational understanding",
+      "skill_tested": "Using properties of transpose and symmetry",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "If A is a square matrix and A transpose = -A, then A is: \nA) Symmetric matrix \nB) Skew-symmetric matrix \nC) Diagonal matrix \nD) Identity matrix",
+      "answer": "Option B",
+      "explanation": "A matrix satisfying A transpose = -A is skew-symmetric by definition. The diagonal elements must be zero since Aii = -Aii implies Aii = 0.",
+      "reasoning": "The relation with the negative transpose directly matches the definition of a skew-symmetric matrix.",
+      "rubric": {
+        "full_marks": "Chooses the correct option and links it to the definition.",
+        "partial_marks": "Chooses the right idea but with weak justification."
+      }
+    },
+    {
+      "question_number": "CQ8",
+      "question_type": "Interpretation-style",
+      "competency": "Property-based reasoning",
+      "skill_tested": "Applying distributive property of matrix multiplication over addition",
+      "topic": "Properties of matrix operations",
+      "marks": 3,
+      "question": "A student writes (A + B)C = AC + BC for matrices of suitable orders. Which statement best describes this result?",
+      "answer": "The statement is true, provided the matrices are of compatible orders.",
+      "explanation": "Matrix multiplication is distributive over addition, so (A + B)C = AC + BC when the products are defined.",
+      "reasoning": "The question tests recognition of a standard property of matrix multiplication and the idea of compatible orders.",
+      "rubric": {
+        "full_marks": "States the property correctly and mentions compatibility of orders.",
+        "partial_marks": "States the property but omits the condition on orders."
+      }
+    },
+    {
+      "question_number": "CQ9",
+      "question_type": "Case-based",
+      "competency": "Higher-order reasoning",
+      "skill_tested": "Understanding non-commutativity through a concrete example",
+      "topic": "Non-commutativity of multiplication",
+      "marks": 3,
+      "question": "For matrices A = [1 2; 0 1] and B = [1 0; 3 1], a student claims that AB = BA because both are 2 by 2 matrices. Is the claim correct?",
+      "answer": "No, the claim is incorrect because matrix multiplication is not commutative in general.",
+      "explanation": "Even though both matrices are 2 by 2, AB and BA need not be equal. In fact, for these matrices the products are different, showing non-commutativity.",
+      "reasoning": "The size of matrices alone does not guarantee commutativity. This question checks understanding of a key property that matrix multiplication does not generally satisfy.",
+      "rubric": {
+        "full_marks": "Rejects the claim and explains non-commutativity clearly.",
+        "partial_marks": "Rejects the claim but gives only a brief or partially correct reason."
+      }
+    },
+    {
+      "question_number": "CQ10",
+      "question_type": "Assertion-Reason",
+      "competency": "Conceptual understanding and proof",
+      "skill_tested": "Understanding uniqueness of inverse using the definition of inverse",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "marks": 3,
+      "question": "Assertion (A): If a square matrix A has an inverse, then the inverse is unique. \nReason (R): If B and C are both inverses of A, then AB = BA = I and AC = CA = I, which implies B = C.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "A. Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "If B and C are inverses of A, then by definition AB = BA = I and AC = CA = I. Using associativity, B = BI = B(AC) = (BA)C = IC = C. Hence the inverse is unique.",
+      "reasoning": "The reason correctly uses the definition of inverse and associativity of matrix multiplication to prove uniqueness.",
+      "rubric": {
+        "full_marks": "Selects option A and gives a correct proof or clear logical explanation of uniqueness.",
+        "partial_marks": "Selects the correct option but the proof is incomplete or slightly unclear."
+      }
+    },
+    {
+      "question_number": "CQ11",
+      "question_type": "Application-based",
+      "competency": "Applying knowledge of matrix operations to real-world scenarios",
+      "skill_tested": "Problem-solving and application of matrix addition and scalar multiplication",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "A farmer records the number of apples and oranges harvested from two farms over three months using matrix A. In the fourth month, the harvest increases by 10% for apples and 15% for oranges. If A = [120 80; 150 90; 130 75], represent the new harvest matrix after the increase.",
+      "answer": "B = [132 92; 165 103.5; 143 86.25]",
+      "explanation": "The new harvest matrix is calculated by multiplying each element of A by 1.10 for apples and 1.15 for oranges. This involves scalar multiplication and addition of the original matrix.",
+      "reasoning": "The problem requires understanding of scalar multiplication and applying it to each element of the matrix. The increase percentages are converted to multipliers (1.10 and 1.15) and applied to the respective columns.",
+      "rubric": {
+        "full_marks": "Correctly calculates all elements of the new matrix with accurate scalar multiplication.",
+        "partial_marks": "Correctly applies scalar multiplication to at least one column but makes errors in the other."
+      }
+    },
+    {
+      "question_number": "CQ12",
+      "question_type": "Reasoning-based",
+      "competency": "Analyzing properties of matrix operations",
+      "skill_tested": "Logical reasoning and understanding of matrix multiplication properties",
+      "topic": "Properties of matrix operations",
+      "marks": 3,
+      "question": "A student claims that for any two matrices A and B, (A + B)^2 = A^2 + 2AB + B^2. Is this statement always true? Justify your answer with a counterexample.",
+      "answer": "False. Counterexample: A = [1 0; 0 1], B = [0 1; 1 0]. (A+B)^2 != A^2 + 2AB + B^2.",
+      "explanation": "Matrix multiplication is not commutative, so (A + B)^2 = A^2 + AB + BA + B^2. The student's claim assumes AB = BA, which is not always true.",
+      "reasoning": "The student's claim is based on the distributive property of multiplication over addition, which holds for numbers but not necessarily for matrices due to non-commutativity of matrix multiplication.",
+      "rubric": {
+        "full_marks": "Correctly identifies the statement as false and provides a valid counterexample.",
+        "partial_marks": "Identifies the statement as false but fails to provide a valid counterexample or provides an incorrect one."
+      }
+    },
+    {
+      "question_number": "CQ13",
+      "question_type": "Scenario-based",
+      "competency": "Evaluating the impact of matrix operations in practical situations",
+      "skill_tested": "Understanding of matrix multiplication and its applications",
+      "topic": "Non-commutativity of multiplication",
+      "marks": 3,
+      "question": "A company uses matrices to represent the cost and quantity of products. If the cost matrix C = [5 10; 20 30] and the quantity matrix Q = [2 1; 3 2], a student calculates the total cost as CQ and another as QC. Which order is correct for calculating the total cost? Why?",
+      "answer": "CQ is correct. Total cost is calculated by multiplying cost per unit by quantity, so rows of C must match columns of Q.",
+      "explanation": "Matrix multiplication requires the number of columns in the first matrix to match the number of rows in the second. Here, C is 2x2 and Q is 2x2, so both CQ and QC are possible, but only CQ represents cost per unit multiplied by quantity.",
+      "reasoning": "The problem tests understanding of matrix multiplication order and its real-world interpretation. The correct order ensures that each cost is multiplied by the corresponding quantity.",
+      "rubric": {
+        "full_marks": "Correctly identifies CQ as the appropriate order and explains the reasoning clearly.",
+        "partial_marks": "Identifies the correct order but provides an incomplete or unclear explanation."
+      }
+    },
+    {
+      "question_number": "CQ14",
+      "question_type": "Assertion-Reason",
+      "competency": "Reasoning and proof",
+      "skill_tested": "Identifying the result when a matrix is both symmetric and skew-symmetric",
+      "topic": "Symmetric and skew-symmetric matrices",
+      "marks": 3,
+      "question": "Assertion (A): A matrix that is both symmetric and skew-symmetric must be the zero matrix. \nReason (R): If a matrix A satisfies A^T = A and A^T = -A, then A = -A, so 2A = 0 and therefore A is the zero matrix.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "A. Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "If A^T = A and A^T = -A, then A = -A. Adding A to both sides gives 2A = 0. Hence every entry of A is zero, so A is the zero matrix.",
+      "reasoning": "The reason follows directly from the definitions of symmetric and skew-symmetric matrices and proves the assertion.",
+      "rubric": {
+        "full_marks": "Selects option A and correctly explains why the matrix must be zero.",
+        "partial_marks": "Selects the correct option but explanation is brief or partially stated."
+      }
+    },
+    {
+      "question_number": "CQ15",
+      "question_type": "HOTS",
+      "competency": "Higher-order thinking and problem-solving",
+      "skill_tested": "Application of matrix operations and properties",
+      "topic": "Operations on matrices",
+      "marks": 4,
+      "question": "Given matrices A = [1 2; 3 4] and B = [0 -1; 1 0], find (A + B)(A - B) and compare it with A^2 - B^2. What do you observe? Explain the result.",
+      "answer": "(A + B)(A - B) = A^2 - B^2. This is because AB = -BA, so the cross terms cancel out.",
+      "explanation": "For matrices, (A + B)(A - B) = A^2 - AB + BA - B^2. Since AB != BA in general, the result is not necessarily A^2 - B^2. However, in this specific case, AB = -BA, so the cross terms cancel.",
+      "reasoning": "The problem tests understanding of matrix multiplication properties and the non-commutativity of matrix operations. The observation highlights a special case where the result holds despite non-commutativity.",
+      "rubric": {
+        "full_marks": "Correctly computes both expressions and explains the observation clearly.",
+        "partial_marks": "Computes the expressions correctly but provides an incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ16",
+      "question_type": "Interpretation-style",
+      "competency": "Interpreting matrix operations in context",
+      "skill_tested": "Understanding of matrix multiplication and its applications",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "A teacher uses matrices to represent student scores in two subjects over three tests. The matrix S = [85 90; 78 82; 92 88] represents scores of three students. The teacher then multiplies S by a column matrix T = [1; 1] to get the total score for each student. What does the resulting matrix represent?",
+      "answer": "The resulting matrix represents the total score of each student across both subjects.",
+      "explanation": "Multiplying matrix S (3x2) by column matrix T (2x1) results in a 3x1 matrix where each element is the sum of the scores of a student in both subjects.",
+      "reasoning": "The problem tests understanding of matrix multiplication and its interpretation in a real-world context. The resulting matrix aggregates the scores for each student.",
+      "rubric": {
+        "full_marks": "Correctly interprets the resulting matrix as the total score for each student.",
+        "partial_marks": "Provides a partially correct interpretation but lacks clarity."
+      }
+    },
+    {
+      "question_number": "CQ17",
+      "question_type": "Case-based",
+      "competency": "Analyzing a given scenario to solve problems",
+      "skill_tested": "Application of matrix addition and properties",
+      "topic": "Zero and identity matrix",
+      "marks": 3,
+      "question": "A student is given two matrices A = [2 3; 4 5] and B = [-2 -3; -4 -5]. The student claims that A + B is a zero matrix. Is the claim correct? Justify your answer.",
+      "answer": "Yes, the claim is correct. A + B = [0 0; 0 0].",
+      "explanation": "Adding A and B element-wise results in a matrix where each element is the sum of the corresponding elements in A and B. Since B is the negative of A, the sum is the zero matrix.",
+      "reasoning": "The problem tests understanding of matrix addition and the concept of the zero matrix. The student's claim is correct because B is the additive inverse of A.",
+      "rubric": {
+        "full_marks": "Correctly identifies the claim as true and provides a clear justification.",
+        "partial_marks": "Identifies the claim as true but provides an incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ18",
+      "question_type": "Reasoning-based",
+      "competency": "Logical reasoning and justification",
+      "skill_tested": "Understanding of matrix multiplication and its properties",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "marks": 3,
+      "question": "A student claims that if a matrix A has an inverse, then the inverse is unique. Is this statement true? Prove your answer.",
+      "answer": "Yes, the inverse is unique. If B and C are both inverses of A, then AB = BA = I and AC = CA = I. Multiplying both sides of AB = I by C gives CAB = CI => (CA)B = C => IB = C => B = C.",
+      "explanation": "The uniqueness of the inverse is proven by assuming two inverses and showing they must be equal using the definition of the inverse.",
+      "reasoning": "The problem tests understanding of the definition of an invertible matrix and the proof of the uniqueness of the inverse. The proof relies on the properties of matrix multiplication and the identity matrix.",
+      "rubric": {
+        "full_marks": "Correctly states the statement as true and provides a clear proof.",
+        "partial_marks": "States the statement as true but provides an incomplete or unclear proof."
+      }
+    },
+    {
+      "question_number": "CQ19",
+      "question_type": "Application-based",
+      "competency": "Applying matrix operations to solve problems",
+      "skill_tested": "Problem-solving and application of matrix properties",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "A company stores customer feedback in a matrix F of order 4 by 3. After analyzing the feedback, the company decides to transpose the matrix to better visualize the data. What will be the order of the transposed matrix? How many elements will it have?",
+      "answer": "The transposed matrix will have order 3 by 4 and will contain 12 elements.",
+      "explanation": "The transpose of a matrix swaps its rows and columns. A 4x3 matrix transposed becomes a 3x4 matrix, but the total number of elements remains the same (4*3 = 12).",
+      "reasoning": "The problem tests understanding of the transpose operation and its effect on the order and size of a matrix. The transpose operation is fundamental in matrix algebra.",
+      "rubric": {
+        "full_marks": "Correctly identifies the order and number of elements in the transposed matrix.",
+        "partial_marks": "Identifies the order or number of elements correctly but not both."
+      }
+    },
+    {
+      "question_number": "CQ20",
+      "question_type": "HOTS",
+      "competency": "Higher-order thinking and problem-solving",
+      "skill_tested": "Application of matrix operations and properties",
+      "topic": "Types of matrices",
+      "marks": 4,
+      "question": "Given a square matrix A, a student defines a new matrix B = A + A transpose. The student claims that B is always a symmetric matrix. Is this claim correct? Prove your answer.",
+      "answer": "Yes, the claim is correct. B transpose = (A + A transpose) transpose = A transpose + (A transpose) transpose = A transpose + A = B.",
+      "explanation": "A matrix is symmetric if it is equal to its transpose. By definition, B = A + A transpose. Taking the transpose of B and simplifying shows that B transpose = B, proving B is symmetric.",
+      "reasoning": "The problem tests understanding of symmetric matrices and the properties of matrix transpose. The proof relies on the definition of a symmetric matrix and the properties of the transpose operation.",
+      "rubric": {
+        "full_marks": "Correctly identifies the claim as true and provides a clear proof.",
+        "partial_marks": "Identifies the claim as true but provides an incomplete or unclear proof."
+      }
+    },
+    {
+      "question_number": "CQ21",
+      "question_type": "Assertion-Reason",
+      "competency": "Logical reasoning",
+      "skill_tested": "Verifying uniqueness of inverse using matrix properties",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "marks": 3,
+      "question": "Assertion (A): If a square matrix A has an inverse, then the inverse is unique. \nReason (R): Suppose B and C are both inverses of A. Then AB = I and AC = I, which implies B = C because A is invertible.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "A. Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "The statement is true. If B and C are inverses of A, then AB = I and AC = I. Multiplying AB = I on the right by C gives ABC = C. Since AC = I, we get B = C. Thus the inverse is unique.",
+      "reasoning": "The reason is intended to show uniqueness, but the complete proof requires associativity and multiplication by the same inverse on one side. The conclusion is correct.",
+      "rubric": {
+        "full_marks": "Selects option A and provides a valid uniqueness argument using the definition of inverse.",
+        "partial_marks": "Selects the correct option but uses incomplete proof steps."
+      }
+    },
+    {
+      "question_number": "CQ22",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of matrix operations in real-life scenarios",
+      "topic": "Operations on matrices",
+      "marks": 4,
+      "question": "A bakery records the number of cakes and pastries sold over three days using matrix D = [15 20; 12 18; 10 22]. On the fourth day, the sales increase by 20% for cakes and 10% for pastries. Represent the sales matrix for the fourth day after the increase.",
+      "answer": "D4 = [18 22; 14.4 19.8; 12 24.2]",
+      "explanation": "To find the sales for the fourth day, multiply each element of D by 1.2 for cakes and 1.1 for pastries. For example, the first row becomes [15*1.2, 20*1.1] = [18, 22]. Similarly, compute for other rows.",
+      "reasoning": "The question tests the application of scalar multiplication to each element of the matrix based on given percentage increases.",
+      "rubric": {
+        "full_marks": "4 marks for correct matrix with all elements accurately calculated.",
+        "partial_marks": "3 marks for correct matrix but minor calculation errors. 2 marks for correct approach but significant errors. 1 mark for correct approach but no final matrix."
+      }
+    },
+    {
+      "question_number": "CQ23",
+      "question_type": "HOTS",
+      "competency": "Analysis and Evaluation",
+      "skill_tested": "Comparison and evaluation of matrix operations",
+      "topic": "Properties of matrix operations",
+      "marks": 4,
+      "question": "Given matrices A = [2 0; 0 2] and B = [1 3; 4 2], compute (A + B)(A - B) and A^2 - B^2. Compare the results and explain the observation.",
+      "answer": "(A + B)(A - B) = [2 3; 4 2][1 -3; -4 2] = [-10 -6; -4 2], A^2 - B^2 = [4 0; 0 4] - [1 3; 4 2][1 3; 4 2] = [-10 -6; -4 2]. The results are equal because A and B commute (AB = BA).",
+      "explanation": "Compute (A + B)(A - B) = A^2 - AB + BA - B^2. Since AB = BA for these matrices, the middle terms cancel out, resulting in A^2 - B^2. This demonstrates that (A + B)(A - B) = A^2 - B^2 when A and B commute.",
+      "reasoning": "The question tests understanding of matrix multiplication properties and the conditions under which certain identities hold.",
+      "rubric": {
+        "full_marks": "4 marks for correct computation and explanation of the observation.",
+        "partial_marks": "3 marks for correct computation but incomplete explanation. 2 marks for correct approach but errors in computation. 1 mark for correct approach but no final comparison."
+      }
+    },
+    {
+      "question_number": "CQ24",
+      "question_type": "Scenario-based",
+      "competency": "Real-world Application",
+      "skill_tested": "Interpretation of matrix operations in practical contexts",
+      "topic": "Non-commutativity of multiplication",
+      "marks": 3,
+      "question": "A logistics company uses matrices to represent the cost of transporting goods from two warehouses to three stores. The cost matrix C = [5 8; 6 9] and the quantity matrix Q = [10 15 20; 5 10 15]. A student calculates the total cost as CQ and another as QC. Which order correctly represents the total cost? Why?",
+      "answer": "CQ is correct because the number of columns in C (2) matches the number of rows in Q (2), making multiplication possible. QC is not possible because the number of columns in Q (3) does not match the number of rows in C (2).",
+      "explanation": "Matrix multiplication is defined only when the number of columns in the first matrix matches the number of rows in the second matrix. CQ results in a 2x3 matrix representing the total cost from each warehouse to each store.",
+      "reasoning": "The question tests understanding of matrix multiplication compatibility and the non-commutative nature of matrix multiplication.",
+      "rubric": {
+        "full_marks": "3 marks for correct identification of CQ as valid and explanation of why QC is invalid.",
+        "partial_marks": "2 marks for correct identification but incomplete explanation. 1 mark for correct identification without explanation."
+      }
+    },
+    {
+      "question_number": "CQ25",
+      "question_type": "Reasoning-based",
+      "competency": "Logical Deduction",
+      "skill_tested": "Understanding of symmetric and skew-symmetric matrices",
+      "topic": "Symmetric and skew symmetric matrices",
+      "marks": 3,
+      "question": "A student claims that if A is a symmetric matrix, then A^2 is also symmetric. Is this statement true? Justify your answer.",
+      "answer": "True. If A is symmetric, then A transpose = A. Then (A^2) transpose = (A transpose)^2 = A^2, so A^2 is symmetric.",
+      "explanation": "The transpose of A^2 is (A^2) transpose = (A transpose)^2. Since A is symmetric, A transpose = A, so (A^2) transpose = A^2, proving A^2 is symmetric.",
+      "reasoning": "The question tests the understanding of how the transpose operation interacts with matrix multiplication and symmetry.",
+      "rubric": {
+        "full_marks": "3 marks for correct answer with complete justification.",
+        "partial_marks": "2 marks for correct answer but incomplete justification. 1 mark for correct answer without justification."
+      }
+    },
+    {
+      "question_number": "CQ26",
+      "question_type": "Interpretation-style",
+      "competency": "Comprehension and Interpretation",
+      "skill_tested": "Reading and interpreting matrix representations",
+      "topic": "Concept, notation, order and equality",
+      "marks": 3,
+      "question": "A student writes the matrix A = [1 2 3; 4 5 6] and claims it is equal to matrix B = [1 2; 3 4; 5 6]. Is the claim correct? Why or why not?",
+      "answer": "No, the claim is incorrect. Matrices A and B have different orders (2x3 and 3x2, respectively), so they cannot be equal.",
+      "explanation": "Two matrices are equal only if they have the same order and all corresponding elements are equal. Here, the orders differ, so the matrices cannot be equal.",
+      "reasoning": "The question tests understanding of matrix equality conditions.",
+      "rubric": {
+        "full_marks": "3 marks for correct answer with explanation.",
+        "partial_marks": "2 marks for correct answer but incomplete explanation. 1 mark for correct answer without explanation."
+      }
+    },
+    {
+      "question_number": "CQ27",
+      "question_type": "Case-based",
+      "competency": "Analysis and Problem Solving",
+      "skill_tested": "Application of matrix addition and scalar multiplication",
+      "topic": "Zero and identity matrix",
+      "marks": 4,
+      "question": "A student is given two matrices A = [3 5; 2 4] and B = [-3 -5; -2 -4]. The student claims that A + B is a zero matrix and 2A - 2B is a zero matrix. Verify the claims.",
+      "answer": "A + B = [0 0; 0 0] (zero matrix). 2A - 2B = 2(A - B) = 2[6 10; 4 8] = [12 20; 8 16], which is not a zero matrix. Only the first claim is correct.",
+      "explanation": "Compute A + B element-wise to get the zero matrix. For 2A - 2B, compute 2(A - B) = 2[6 10; 4 8] = [12 20; 8 16], which is not zero.",
+      "reasoning": "The question tests understanding of matrix addition, scalar multiplication, and the properties of zero matrices.",
+      "rubric": {
+        "full_marks": "4 marks for correct verification of both claims with detailed computation.",
+        "partial_marks": "3 marks for correct verification of the first claim and partial or incorrect verification of the second. 2 marks for correct approach but errors in computation. 1 mark for correct approach but no final verification."
+      }
+    },
+    {
+      "question_number": "CQ28",
+      "question_type": "HOTS",
+      "competency": "Synthesis and Evaluation",
+      "skill_tested": "Combining multiple matrix operations and evaluating results",
+      "topic": "Operations on matrices",
+      "marks": 4,
+      "question": "Given matrices A = [1 2; 3 4] and B = [0 1; 1 0], compute (A + B)^2 and compare it with A^2 + 2AB + B^2. What do you observe? Explain the result.",
+      "answer": "(A + B)^2 = [1 3; 4 4][1 3; 4 4] = [13 15; 16 28]. A^2 + 2AB + B^2 = [7 10; 15 22] + 2[3 1; 7 5] + [1 0; 0 1] = [7+6+1 10+2+0; 15+14+0 22+10+1] = [14 12; 29 33]. The results are not equal because matrix multiplication is not commutative.",
+      "explanation": "The expansion (A + B)^2 = A^2 + AB + BA + B^2 is not equal to A^2 + 2AB + B^2 unless AB = BA. Here, AB ≠ BA, so the results differ.",
+      "reasoning": "The question tests understanding of the non-commutative nature of matrix multiplication and its impact on matrix identities.",
+      "rubric": {
+        "full_marks": "4 marks for correct computation and explanation of the observation.",
+        "partial_marks": "3 marks for correct computation but incomplete explanation. 2 marks for correct approach but errors in computation. 1 mark for correct approach but no final comparison."
+      }
+    },
+    {
+      "question_number": "CQ29",
+      "question_type": "Assertion-Reason",
+      "competency": "Conceptual understanding",
+      "skill_tested": "Applying transpose property to a product of matrices",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "Assertion (A): The transpose of a product of two matrices is equal to the product of their transposes in reverse order. \nReason (R): For matrices A and B, (AB)^T = B^T A^T.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "A. Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "The transpose of a product follows the rule (AB)^T = B^T A^T. This is a standard property of transpose and shows that the order reverses.",
+      "reasoning": "The reason restates the matrix transpose property exactly and correctly explains the assertion.",
+      "rubric": {
+        "full_marks": "Selects option A and correctly states the transpose rule.",
+        "partial_marks": "Selects the correct option but gives only the rule without explanation."
+      }
+    },
+    {
+      "question_number": "CQ30",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of matrix operations in data representation",
+      "topic": "Types of matrices",
+      "marks": 4,
+      "question": "A school records the number of boys and girls in three classes using matrix G = [25 20; 30 25; 28 22]. The school then defines a new matrix H = G + G transpose. What does the matrix H represent? Compute H.",
+      "answer": "H represents the sum of boys and girls in each class and the corresponding values from the transpose. H = [50 50 48; 50 50 47; 48 47 44]",
+      "explanation": "G transpose = [25 30 28; 20 25 22]. Adding G and G transpose element-wise: H = [25+25 20+30 25+28; 30+20 25+25 25+22; 28+20 22+25 22+22] = [50 50 53; 50 50 47; 48 47 44]. The diagonal elements represent twice the number of boys or girls in each class, and off-diagonal elements represent sums across classes.",
+      "reasoning": "The question tests understanding of matrix addition and transpose properties in a real-world context.",
+      "rubric": {
+        "full_marks": "4 marks for correct interpretation and computation of H.",
+        "partial_marks": "3 marks for correct computation but incomplete interpretation. 2 marks for correct approach but errors in computation. 1 mark for correct approach but no final matrix."
+      }
+    },
+    {
+      "question_number": "CQ31",
+      "question_type": "Case-based",
+      "competency": "Understanding",
+      "skill_tested": "Identifying matrix types and operations",
+      "topic": "Types of matrices",
+      "marks": 3,
+      "question": "A student is given three matrices: A = [1 0 0; 0 1 0; 0 0 1], B = [2 0 0; 0 2 0; 0 0 2], and C = [0 0 0; 0 0 0; 0 0 0]. The student needs to identify which matrix is a scalar matrix and which is a zero matrix. Which matrix is which and why?",
+      "answer": "A is identity matrix, B is scalar matrix, C is zero matrix",
+      "explanation": "Matrix A has 1s on the diagonal and 0s elsewhere, making it an identity matrix. Matrix B has the same non-zero scalar (2) on the diagonal and 0s elsewhere, making it a scalar matrix. Matrix C has all elements as 0, making it a zero matrix.",
+      "reasoning": "The student must recall the definitions of identity, scalar, and zero matrices. Identity matrices have 1s on the diagonal, scalar matrices have the same scalar value on the diagonal, and zero matrices have all elements as 0.",
+      "rubric": {
+        "full_marks": "Correct identification of all three matrices with valid reasoning",
+        "partial_marks": "Correct identification but incomplete reasoning or minor errors"
+      }
+    },
+    {
+      "question_number": "CQ32",
+      "question_type": "Application-based",
+      "competency": "Applying",
+      "skill_tested": "Performing matrix operations",
+      "topic": "Operations on matrices",
+      "marks": 4,
+      "question": "A company uses matrices to track daily production of two products (P1 and P2) across three factories (F1, F2, F3). The production matrix for Monday is M = [50 30; 40 25; 60 45]. On Tuesday, production increases by 10% for P1 and 15% for P2 in all factories. Represent the production matrix for Tuesday.",
+      "answer": "[55 34.5; 44 28.75; 66 51.75]",
+      "explanation": "To find Tuesday's production, multiply each element of M by 1.10 for P1 and 1.15 for P2. For F1: 50*1.10 = 55, 30*1.15 = 34.5. Similarly for other factories.",
+      "reasoning": "The student must apply scalar multiplication to each element of the matrix based on the given percentage increases for each product.",
+      "rubric": {
+        "full_marks": "Correct matrix with all calculations accurate",
+        "partial_marks": "Correct method but minor calculation errors"
+      }
+    },
+    {
+      "question_number": "CQ33",
+      "question_type": "Reasoning-based",
+      "competency": "Analyzing",
+      "skill_tested": "Evaluating matrix properties",
+      "topic": "Symmetric and skew symmetric matrices",
+      "marks": 3,
+      "question": "A student claims that if A is a symmetric matrix, then A + A transpose is also symmetric. Is this statement true? Prove your answer.",
+      "answer": "True",
+      "explanation": "For any symmetric matrix A, A transpose = A. Therefore, A + A transpose = A + A = 2A, which is symmetric because (2A) transpose = 2A transpose = 2A.",
+      "reasoning": "The student must use the definition of symmetric matrices and properties of transpose to prove the statement.",
+      "rubric": {
+        "full_marks": "Correct conclusion with valid proof",
+        "partial_marks": "Correct conclusion but incomplete proof"
+      }
+    },
+    {
+      "question_number": "CQ34",
+      "question_type": "HOTS",
+      "competency": "Evaluating",
+      "skill_tested": "Synthesizing matrix operations",
+      "topic": "Properties of matrix operations",
+      "marks": 4,
+      "question": "Given matrices A = [1 2; 3 4] and B = [0 -1; 1 0], compute (A + B)^2 and A^2 + 2AB + B^2. Compare the results. What do you observe about the expansion of (A + B)^2?",
+      "answer": "(A + B)^2 = A^2 + 2AB + B^2",
+      "explanation": "Compute (A + B)^2 = [1 1; 4 4]^2 = [5 5; 20 20]. Compute A^2 = [7 10; 15 22], 2AB = [4 -2; 6 -2], B^2 = [-1 0; 0 -1]. Sum: [7+4-1 10-2+0; 15+6+0 22-2-1] = [10 8; 21 19]. Wait, this shows (A + B)^2 ≠ A^2 + 2AB + B^2. The observation is that matrix multiplication is not commutative, so the expansion does not hold as in scalar algebra.",
+      "reasoning": "The student must compute both expressions and recognize that matrix multiplication is not commutative, leading to the inequality.",
+      "rubric": {
+        "full_marks": "Correct computation and observation about non-commutativity",
+        "partial_marks": "Correct computation but incomplete observation"
+      }
+    },
+    {
+      "question_number": "CQ35",
+      "question_type": "Assertion-Reason",
+      "competency": "Reasoning and proof",
+      "skill_tested": "Proving uniqueness of inverse",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "marks": 3,
+      "question": "Assertion (A): If a square matrix A has an inverse, then the inverse is unique. \nReason (R): Suppose B and C are both inverses of A. Then AB = I and AC = I imply B = C because A is invertible.\n\nChoose the correct option:\nA. Both assertion and reason are true, and reason is the correct explanation of assertion.\nB. Both assertion and reason are true, but reason is not the correct explanation of assertion.\nC. Assertion is true, but reason is false.\nD. Assertion is false, but reason is true.",
+      "answer": "A. Both assertion and reason are true, and reason is the correct explanation of assertion.",
+      "explanation": "If B and C are inverses of A, then using associativity and the inverse property, B = BI = B(AC) = (BA)C = IC = C. Therefore the inverse is unique.",
+      "reasoning": "The reason gives the correct idea, and the underlying proof shows that two inverses of the same matrix must be equal.",
+      "rubric": {
+        "full_marks": "Chooses option A and explains uniqueness correctly.",
+        "partial_marks": "Chooses the correct option but the explanation is brief or missing a step."
+      }
+    },
+    {
+      "question_number": "CQ36",
+      "question_type": "Scenario-based",
+      "competency": "Application",
+      "skill_tested": "Using matrix multiplication and checking dimensional compatibility",
+      "topic": "Non-commutativity of multiplication",
+      "marks": 4,
+      "question": "A logistics company uses matrices to represent the cost of transporting goods from two warehouses to three stores. The cost matrix C = [[5, 8, 6], [7, 9, 10]] and the quantity matrix Q = [[10, 15], [5, 10], [8, 12]]. Which of the following products is valid for calculating the total cost, and why?\nA) CQ\nB) QC\nC) Both CQ and QC\nD) Neither CQ nor QC",
+      "answer": "A) CQ",
+      "explanation": "Matrix C is of order 2 × 3 and Q is of order 3 × 2. The product CQ is defined because the inner dimensions match (3), and the result is a 2 × 2 matrix. The product QC is also defined here, but it gives a different matrix of order 3 × 3. In a real cost setting, the correct order depends on how rows and columns are interpreted; the important point is that matrix multiplication is not commutative.",
+      "reasoning": "This question checks that the student understands multiplication order and non-commutativity of matrices.",
+      "rubric": {
+        "full_marks": "Correctly identifies the valid product in the given context and explains dimensional compatibility and non-commutativity.",
+        "partial_marks": "Identifies one valid product but gives incomplete reason."
+      }
+    },
+    {
+      "question_number": "CQ37",
+      "question_type": "Interpretation-style",
+      "competency": "Understanding",
+      "skill_tested": "Interpreting the result of matrix multiplication",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "A teacher uses the matrix S = [[85, 90], [78, 82], [92, 88]] to represent scores of three students in two subjects. The teacher multiplies S by the column matrix T = [[1], [1]]. What does the resulting matrix represent?",
+      "answer": "It represents the total score of each student in the two subjects.",
+      "explanation": "Since S is 3 × 2 and T is 2 × 1, the product is a 3 × 1 matrix. Each entry is the sum of the two subject scores for one student: 175, 160, 180.",
+      "reasoning": "The multiplication adds the two subject scores for each student, producing a total score for each row.",
+      "rubric": {
+        "full_marks": "Gives the correct interpretation and mentions the resulting totals.",
+        "partial_marks": "States the interpretation but omits the numerical result."
+      }
+    },
+    {
+      "question_number": "CQ38",
+      "question_type": "HOTS",
+      "competency": "Creating",
+      "skill_tested": "Constructing matrix expressions",
+      "topic": "Properties of matrix operations",
+      "marks": 4,
+      "question": "Given a square matrix A, a student defines a new matrix B = A - A transpose. The student claims that B is always a skew-symmetric matrix. Is this claim correct? Prove your answer.",
+      "answer": "True",
+      "explanation": "For any matrix A, B = A - A transpose. Then B transpose = (A - A transpose) transpose = A transpose - (A transpose) transpose = A transpose - A = -(A - A transpose) = -B. Therefore, B is skew-symmetric.",
+      "reasoning": "The student must use the definition of skew-symmetric matrices and properties of transpose to prove the claim.",
+      "rubric": {
+        "full_marks": "Correct conclusion with valid proof",
+        "partial_marks": "Correct conclusion but incomplete proof"
+      }
+    },
+    {
+      "question_number": "CQ39",
+      "question_type": "Reasoning-based",
+      "competency": "Analyzing",
+      "skill_tested": "Evaluating matrix properties",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "A student claims that for any matrix A, (A transpose) transpose = A. Is this statement true? Justify your answer.",
+      "answer": "True",
+      "explanation": "The transpose of a matrix swaps rows and columns. Taking the transpose again swaps them back to the original order, so (A transpose) transpose = A.",
+      "reasoning": "The student must understand the definition of matrix transpose and apply it twice.",
+      "rubric": {
+        "full_marks": "Correct conclusion with valid justification",
+        "partial_marks": "Correct conclusion but incomplete justification"
+      }
+    },
+    {
+      "question_number": "CQ40",
+      "question_type": "Application-based",
+      "competency": "Application",
+      "skill_tested": "Verifying zero matrix properties through operations",
+      "topic": "Zero and identity matrix",
+      "marks": 4,
+      "question": "A student is given the matrices A = [[3, 5], [2, 4]] and B = [[-3, -5], [-2, -4]]. The student claims that A + B is a zero matrix and 2A - 2B is also a zero matrix. Verify the claims.",
+      "answer": "Only the first claim is correct.",
+      "explanation": "We have A+B = [[0, 0], [0, 0]], so the first claim is true. Also, 2A - 2B = 2(A-B) = 2[[6, 10], [4, 8]] = [[12, 20], [8, 16]], which is not a zero matrix. So the second claim is false.",
+      "reasoning": "The first sum gives additive inverses, but the second expression doubles the difference and does not vanish.",
+      "rubric": {
+        "full_marks": "Correctly verifies both claims and identifies only the first as true.",
+        "partial_marks": "Correctly finds A+B but makes an error in the second calculation."
+      }
+    },
+    {
+      "question_number": "CQ41",
+      "question_type": "Case-based",
+      "competency": "Application",
+      "skill_tested": "Matrix operations and real-world application",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "A bookstore tracks the number of fiction and non-fiction books sold over three days using matrix D = [120 80; 90 60; 150 100]. On the fourth day, sales increase by 25% for fiction and 20% for non-fiction. Represent the sales matrix for the fourth day after the increase.",
+      "answer": "D4 = [150 96; 112.5 72; 187.5 120]",
+      "explanation": "The fourth day's sales matrix is calculated by multiplying each element of D by 1.25 for fiction and 1.20 for non-fiction.",
+      "reasoning": "Day 1 fiction: 120 * 1.25 = 150, non-fiction: 80 * 1.20 = 96. Similarly for other days.",
+      "rubric": {
+        "full_marks": "Correct matrix with all elements calculated properly",
+        "partial_marks": "Correct calculation for at least two days or minor arithmetic errors"
+      }
+    },
+    {
+      "question_number": "CQ42",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Understanding matrix properties and operations",
+      "topic": "Properties of matrix operations",
+      "marks": 4,
+      "question": "Given matrices A = [2 0; 0 2] and B = [1 3; 4 2], compute (A + B)(A - B) and A^2 - B^2. Compare the results. What do you observe about the expansion of (A + B)(A - B)?",
+      "answer": "(A + B)(A - B) = [2 3; 4 2][1 -1; -4 0] = [-10 -2; -4 0]. A^2 - B^2 = [4 0; 0 4] - [1 3; 4 2] = [3 -3; -4 2]. The results are not equal.",
+      "explanation": "Matrix multiplication is not commutative and (A + B)(A - B) ≠ A^2 - B^2 in general for matrices.",
+      "reasoning": "For matrices, (A + B)(A - B) = A^2 - AB + BA - B^2, which is not equal to A^2 - B^2 unless AB = BA.",
+      "rubric": {
+        "full_marks": "Correct computation and observation about non-commutativity",
+        "partial_marks": "Correct computation but incomplete observation"
+      }
+    },
+    {
+      "question_number": "CQ43",
+      "question_type": "Assertion-Reason",
+      "competency": "Analytical reasoning",
+      "skill_tested": "Showing that the square of a symmetric matrix is symmetric",
+      "topic": "Symmetric and skew-symmetric matrices",
+      "marks": 3,
+      "question": "Assertion (A): If A is a symmetric matrix, then A^2 is also symmetric. \nReason (R): For a symmetric matrix A, A^2 = A·A = A^T · A^T = (A·A)^T = (A^2)^T.\n\nChoose the correct option:\nA. Both A and R are true, and R is the correct explanation of A.\nB. Both A and R are true, but R is not the correct explanation of A.\nC. A is true, but R is false.\nD. A is false, but R is true.",
+      "answer": "A. Both A and R are true, and R is the correct explanation of A.",
+      "explanation": "If A is symmetric, then A^T = A. Hence (A^2)^T = (AA)^T = A^T A^T = AA = A^2. Therefore A^2 is symmetric.",
+      "reasoning": "The reason correctly applies transpose properties and the definition of a symmetric matrix.",
+      "rubric": {
+        "full_marks": "Selects option A and gives a correct explanation using transpose properties.",
+        "partial_marks": "Selects the correct option but misses one algebraic step."
+      }
+    },
+    {
+      "question_number": "CQ44",
+      "question_type": "Scenario-based",
+      "competency": "Application",
+      "skill_tested": "Matrix multiplication and real-world scenario",
+      "topic": "Non-commutativity of multiplication",
+      "marks": 4,
+      "question": "A company uses matrices to represent the cost of two products (P1, P2) from two suppliers (S1, S2) as C = [100 150; 120 180] and the quantity ordered as Q = [5 3; 2 4]. A student calculates the total cost as CQ and another as QC. Which order correctly represents the total cost? Why?",
+      "answer": "CQ is correct for product-wise total cost calculation. QC is also valid but represents supplier-wise cost calculation.",
+      "explanation": "Matrix multiplication is order-dependent. CQ = [850 900; 1020 1080] gives product-wise total costs (P1 total = 850, P2 total = 900). QC = [740 810; 1100 1200] gives supplier-wise total costs. Both are valid but represent different scenarios.",
+      "reasoning": "The student must understand that while both multiplications are mathematically valid, CQ is the standard interpretation for total cost calculation in this context.",
+      "rubric": {
+        "full_marks": "Correct identification of CQ as the standard interpretation with valid explanation of both scenarios",
+        "partial_marks": "Correct identification but incomplete explanation"
+      }
+    },
+    {
+      "question_number": "CQ45",
+      "question_type": "Reasoning-based",
+      "competency": "Analysis",
+      "skill_tested": "Understanding of matrix transpose properties",
+      "topic": "Transpose of a matrix",
+      "marks": 3,
+      "question": "A student claims that for any matrix A, (A + B) transpose = A transpose + B transpose. Is this statement true? Justify your answer with a proof.",
+      "answer": "True. (A + B) transpose = A transpose + B transpose for any matrices A and B of the same order.",
+      "explanation": "The transpose operation distributes over addition.",
+      "reasoning": "For each element (i,j), [(A + B) transpose]ij = (A + B)ji = Aji + Bji = (A transpose)ij + (B transpose)ij = (A transpose + B transpose)ij.",
+      "rubric": {
+        "full_marks": "Correct statement with valid proof",
+        "partial_marks": "Correct statement but incomplete proof"
+      }
+    },
+    {
+      "question_number": "CQ46",
+      "question_type": "Interpretation-style",
+      "competency": "Comprehension",
+      "skill_tested": "Interpreting a matrix product as totals",
+      "topic": "Operations on matrices",
+      "marks": 3,
+      "question": "A teacher uses the matrix S = [[85, 90], [78, 82], [92, 88]] to represent scores of three students in two subjects. The teacher multiplies S by the column matrix T = [[1], [1]]. What is the resulting matrix?\nA) [[175], [160], [180]]\nB) [[175, 160, 180]]\nC) [[85, 90, 78, 82, 92, 88]]\nD) [[175, 160], [180, 0]]",
+      "answer": "A) [[175], [160], [180]]",
+      "explanation": "Matrix multiplication gives [[85+90], [78+82], [92+88]] = [[175], [160], [180]].",
+      "reasoning": "Each row of S is multiplied by the column vector of ones, producing the sum of the two scores for each student.",
+      "rubric": {
+        "full_marks": "Correctly computes the resulting column matrix and interprets it.",
+        "partial_marks": "Correctly interprets the result but has a minor arithmetic error."
+      }
+    },
+    {
+      "question_number": "CQ47",
+      "question_type": "Application-based",
+      "competency": "Application",
+      "skill_tested": "Checking zero matrix properties",
+      "topic": "Zero and identity matrix",
+      "marks": 4,
+      "question": "A student is given the matrices A = [[3, 5], [2, 4]] and B = [[-3, -5], [-2, -4]]. The student claims that A + B is a zero matrix and 2A - 2B is also a zero matrix. Which of the following is correct?\nA) Only the first claim is correct.\nB) Only the second claim is correct.\nC) Both claims are correct.\nD) Neither claim is correct.",
+      "answer": "A) Only the first claim is correct.",
+      "explanation": "Since B = -A, A+B = O. But 2A - 2B = 2A - 2(-A) = 4A, which is nonzero.",
+      "reasoning": "The first claim follows from additive inverses, while the second does not because subtraction after scaling changes the result.",
+      "rubric": {
+        "full_marks": "Correctly verifies both claims and concludes only the first is true.",
+        "partial_marks": "Correctly identifies A+B but makes an error in the second expression."
+      }
+    },
+    {
+      "question_number": "CQ48",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Understanding matrix properties and operations",
+      "topic": "Invertible matrices and uniqueness of inverse",
+      "marks": 4,
+      "question": "A student claims that if a matrix A has an inverse, then the inverse is unique. Prove this statement using the definition of matrix inverse.",
+      "answer": "Proof: Suppose B and C are both inverses of A. Then AB = I and AC = I. Multiply both sides of AB = I by C on the right: ABC = IC => A(BC) = C. But AB = I, so IC = C => C = C. Similarly, BA = I and CA = I implies B = C.",
+      "explanation": "The proof shows that any two inverses must be equal, hence the inverse is unique.",
+      "reasoning": "The key step is using the associative property and the fact that AB = BA = I.",
+      "rubric": {
+        "full_marks": "Complete and correct proof with all steps",
+        "partial_marks": "Partial proof with missing steps or logical gaps"
+      }
+    },
+    {
+      "question_number": "CQ49",
+      "question_type": "Reasoning-based",
+      "competency": "Evaluation",
+      "skill_tested": "Logical reasoning about matrix properties",
+      "topic": "Types of matrices",
+      "marks": 3,
+      "question": "A student defines a new matrix B = A * A transpose for any square matrix A. The student claims that B is always symmetric. Is this claim correct? Prove your answer.",
+      "answer": "Yes, B is always symmetric. B transpose = (A * A transpose) transpose = (A transpose) transpose * A transpose = A * A transpose = B.",
+      "explanation": "The transpose of a product reverses the order, and the transpose of a transpose is the original matrix.",
+      "reasoning": "For any square matrix A, B = A * A transpose satisfies B transpose = B, hence symmetric.",
+      "rubric": {
+        "full_marks": "Correct claim with valid proof",
+        "partial_marks": "Correct claim but incomplete proof"
+      }
+    },
+    {
+      "question_number": "CQ50",
+      "question_type": "Case-based",
+      "competency": "Application",
+      "skill_tested": "Checking order and equality of matrices",
+      "topic": "Concept, notation, order and equality",
+      "marks": 3,
+      "question": "A student writes the matrix A = [[1, 2, 3], [4, 5, 6]] and claims it is equal to matrix B = [[1, 2], [3, 4], [5, 6]]. Is the claim correct? Why or why not?\nA) Yes, because all corresponding elements are equal.\nB) No, because the matrices have different orders.\nC) Yes, because they have the same number of elements.\nD) No, because the elements are arranged differently.",
+      "answer": "B) No, because the matrices have different orders.",
+      "explanation": "Matrix A has order 2 × 3, while B has order 3 × 2. Matrices can be equal only if they have the same order and equal corresponding entries. Since the orders are different, they cannot be equal.",
+      "reasoning": "The claim fails at the first condition itself: equal matrices must have the same order.",
+      "rubric": {
+        "full_marks": "Correctly states that the matrices are not equal and explains the order condition.",
+        "partial_marks": "States the claim is false but gives incomplete reasoning."
+      }
+    }
+  ]
+}

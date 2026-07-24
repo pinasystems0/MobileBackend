@@ -17,6 +17,13 @@ router.post("/profile", authenticateToken, async (req, res) => {
   try {
     const userId = req.userId;
 
+    console.log("-------------------------");
+    console.log("REQUEST /api/registration/step3/profile");
+    console.log("-------------------------");
+    console.log("Authorization header:", req.headers.authorization);
+    console.log("Authenticated userId:", userId);
+    console.log("Request body:", req.body);
+
     const {
       email,
       board,
@@ -33,11 +40,31 @@ router.post("/profile", authenticateToken, async (req, res) => {
       relationship,
     } = req.body;
 
+    console.log("-------------------------");
+    console.log("VALIDATION");
+    console.log("board", board);
+    console.log("standard", standard);
+    console.log("schoolName", schoolName);
+    console.log("-------------------------");
+
     let profile = await StudentProfile.findOne({ userId });
+    console.log("StudentProfile.findOne result:", profile);
+
+    let createdNewProfile = false;
+    let saveAttempted = false;
+    let saveSuccess = false;
+    let updateCompletedStep3 = false;
 
     // CREATE
     if (!profile) {
+      console.log("No existing StudentProfile found for userId", userId);
       if (!board || !standard || !schoolName) {
+        console.log("Validation failed: Required fields missing");
+        console.log("-------------------------");
+        console.log("RESPONSE");
+        console.log("HTTP status 400");
+        console.log(JSON.stringify({ success: false, message: "Required fields missing" }));
+        console.log("-------------------------");
         return res.status(400).json({
           success: false,
           message: "Required fields missing",
@@ -51,6 +78,8 @@ router.post("/profile", authenticateToken, async (req, res) => {
         standard,
         schoolName,
       });
+      createdNewProfile = true;
+      console.log("Created new StudentProfile instance", profile);
     }
 
     // UPDATE
@@ -71,15 +100,37 @@ router.post("/profile", authenticateToken, async (req, res) => {
     if (parentMobile) profile.parentMobile = parentMobile;
     if (relationship) profile.relationship = relationship;
 
-    await profile.save();
+    saveAttempted = true;
+    try {
+      await profile.save();
+      saveSuccess = true;
+      console.log("profile.save() succeeded");
+    } catch (saveErr) {
+      console.error("profile.save() failed", saveErr.stack || saveErr.message);
+      throw saveErr;
+    }
 
-    await User.findByIdAndUpdate(userId, {
-      "registration.completedStep3": true,
-    });
+    try {
+      await User.findByIdAndUpdate(userId, {
+        "registration.completedStep3": true,
+      });
+      updateCompletedStep3 = true;
+      console.log("User.findByIdAndUpdate completedStep3 succeeded");
+    } catch (updateErr) {
+      console.error("User.findByIdAndUpdate failed", updateErr.stack || updateErr.message);
+      throw updateErr;
+    }
 
-    res.json({ success: true, message: "Profile saved" });
+    const responseBody = { success: true, message: "Profile saved" };
+    console.log("-------------------------");
+    console.log("RESPONSE");
+    console.log("HTTP status 200");
+    console.log(responseBody);
+    console.log("-------------------------");
+
+    res.json(responseBody);
   } catch (err) {
-    console.error(err);
+    console.error("Exception in /api/registration/step3/profile", err.stack || err.message);
     res.status(500).json({ success: false, message: "Server error" });
   }
 });

@@ -1,0 +1,616 @@
+{
+  "metadata": {
+    "document_type": "Theoretical Question Answers",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 2,
+    "unit_name": "Algebra",
+    "chapter_number": 2,
+    "chapter_name": "Determinants",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "TQ1",
+      "topic": "Determinant of a square matrix (up to 3x3)",
+      "question": "Define the determinant of a square matrix of order 2.",
+      "marks": 1,
+      "answer": "For a 2x2 matrix A = [a b; c d], the determinant is given by det(A) = ad - bc.",
+      "explanation": "The determinant of a 2x2 matrix is calculated by subtracting the product of the off-diagonal elements from the product of the diagonal elements.",
+      "rubric": {
+        "full_marks": "Correct definition and formula with proper notation.",
+        "partial_marks": "Partially correct definition or missing proper notation."
+      }
+    },
+    {
+      "question_number": "TQ2",
+      "topic": "Determinant of a square matrix (up to 3x3)",
+      "question": "State the formula for the determinant of a 3x3 matrix.",
+      "marks": 1,
+      "answer": "For a 3x3 matrix A = [a b c; d e f; g h i], det(A) = a(ei - fh) - b(di - fg) + c(dh - eg).",
+      "explanation": "The determinant of a 3x3 matrix is computed using the rule of Sarrus or cofactor expansion along the first row.",
+      "rubric": {
+        "full_marks": "Correct formula with proper expansion.",
+        "partial_marks": "Partially correct formula or missing terms."
+      }
+    },
+    {
+      "question_number": "TQ3",
+      "topic": "Minors and co-factors",
+      "question": "Define the minor of an element in a square matrix.",
+      "marks": 1,
+      "answer": "The minor of an element a_ij in a square matrix is the determinant of the submatrix obtained by deleting the ith row and jth column.",
+      "explanation": "Minor is a determinant of a smaller matrix formed by removing one row and one column from the original matrix.",
+      "rubric": {
+        "full_marks": "Correct definition with proper explanation.",
+        "partial_marks": "Partially correct definition or missing explanation."
+      }
+    },
+    {
+      "question_number": "TQ4",
+      "topic": "Minors and co-factors",
+      "question": "Define the cofactor of an element in a square matrix.",
+      "marks": 1,
+      "answer": "The cofactor of an element a_ij is given by C_ij = (-1)^(i+j) * M_ij, where M_ij is the minor of a_ij.",
+      "explanation": "Cofactor is the signed minor, where the sign depends on the position (i,j) in the matrix.",
+      "rubric": {
+        "full_marks": "Correct definition with proper formula.",
+        "partial_marks": "Partially correct definition or missing sign consideration."
+      }
+    },
+    {
+      "question_number": "TQ5",
+      "topic": "Applications in finding area of triangle",
+      "question": "How can the determinant be used to find the area of a triangle with vertices (x1,y1), (x2,y2), and (x3,y3)?",
+      "marks": 2,
+      "answer": "The area of the triangle is given by (1/2) * |det([x1 y1 1; x2 y2 1; x3 y3 1])|.",
+      "explanation": "The determinant of the matrix formed by the coordinates of the vertices (with an added column of ones) gives twice the area of the triangle.",
+      "rubric": {
+        "full_marks": "Correct formula with proper explanation.",
+        "partial_marks": "Partially correct formula or missing absolute value."
+      }
+    },
+    {
+      "question_number": "TQ6",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "Define the adjoint of a square matrix.",
+      "marks": 1,
+      "answer": "The adjoint of a square matrix A is the transpose of the matrix of cofactors of A, denoted as adj(A).",
+      "explanation": "Adjoint is obtained by replacing each element with its cofactor and then taking the transpose of the resulting matrix.",
+      "rubric": {
+        "full_marks": "Correct definition with proper notation.",
+        "partial_marks": "Partially correct definition or missing transpose mention."
+      }
+    },
+    {
+      "question_number": "TQ7",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "State the condition for a square matrix to have an inverse.",
+      "marks": 1,
+      "answer": "A square matrix A has an inverse if and only if its determinant is non-zero, i.e., det(A) ≠ 0.",
+      "explanation": "A matrix is invertible only if it is non-singular, which is determined by a non-zero determinant.",
+      "rubric": {
+        "full_marks": "Correct condition with proper explanation.",
+        "partial_marks": "Partially correct condition or missing determinant mention."
+      }
+    },
+    {
+      "question_number": "TQ8",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "What is meant by a consistent system of linear equations?",
+      "marks": 1,
+      "answer": "A system of linear equations is consistent if it has at least one solution (unique or infinite).",
+      "explanation": "Consistency refers to the existence of solutions; inconsistent systems have no solutions.",
+      "rubric": {
+        "full_marks": "Correct definition with proper explanation.",
+        "partial_marks": "Partially correct definition or missing solution types."
+      }
+    },
+    {
+      "question_number": "TQ9",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "How can the determinant of the coefficient matrix determine the consistency of a system of linear equations?",
+      "marks": 2,
+      "answer": "If det(A) ≠ 0, the system AX = B has a unique solution (consistent). If det(A) = 0, the system may be inconsistent or have infinitely many solutions.",
+      "explanation": "A non-zero determinant implies the matrix is invertible, ensuring a unique solution. A zero determinant requires further analysis for consistency.",
+      "rubric": {
+        "full_marks": "Correct explanation with both cases covered.",
+        "partial_marks": "Partially correct explanation or missing one case."
+      }
+    },
+    {
+      "question_number": "TQ10",
+      "topic": "Solving system of linear equations using inverse",
+      "question": "Write the formula to solve the system of linear equations AX = B using the inverse of A.",
+      "marks": 1,
+      "answer": "The solution is given by X = A^(-1)B, where A^(-1) is the inverse of A.",
+      "explanation": "If A is invertible, multiplying both sides of AX = B by A^(-1) yields the solution X = A^(-1)B.",
+      "rubric": {
+        "full_marks": "Correct formula with proper notation.",
+        "partial_marks": "Partially correct formula or missing inverse notation."
+      }
+    },
+    {
+      "question_number": "TQ11",
+      "topic": "Properties of determinants",
+      "question": "State any two properties of determinants that remain unchanged when a row is multiplied by a scalar.",
+      "marks": 1,
+      "answer": "Two properties are: (1) If any row of a determinant is multiplied by a scalar k, the value of the determinant gets multiplied by k. (2) If two rows of a determinant are interchanged, the sign of the determinant changes.",
+      "explanation": "These properties are fundamental in manipulating determinants for simplification or solving equations. The first property follows from the linearity of the determinant function in each row, while the second arises from the antisymmetric nature of the determinant.",
+      "rubric": {
+        "full_marks": "1 mark for stating any two correct properties.",
+        "partial_marks": "0.5 marks for stating only one correct property."
+      }
+    },
+    {
+      "question_number": "TQ12",
+      "topic": "Minors and co-factors",
+      "question": "How is the cofactor of an element in a square matrix related to its minor?",
+      "marks": 1,
+      "answer": "The cofactor of an element a_ij is given by (-1)^(i+j) times the minor of a_ij. The minor is the determinant of the submatrix obtained by deleting the ith row and jth column.",
+      "explanation": "The cofactor incorporates the sign based on the position of the element, which is crucial for the expansion of the determinant along a row or column. The sign alternates in a checkerboard pattern starting with positive in the top-left corner.",
+      "rubric": {
+        "full_marks": "1 mark for correctly stating the relationship between cofactor and minor.",
+        "partial_marks": "0 marks for incomplete or incorrect relationship."
+      }
+    },
+    {
+      "question_number": "TQ13",
+      "topic": "Determinant of square matrix (up to 3x3)",
+      "question": "What is the value of the determinant of a diagonal matrix of order 3?",
+      "marks": 1,
+      "answer": "The determinant of a diagonal matrix is the product of the diagonal elements.",
+      "explanation": "For a diagonal matrix D = diag(d1, d2, d3), the determinant is d1 * d2 * d3. This follows from the definition of the determinant as the sum of products of elements with appropriate signs, where only the diagonal terms contribute.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct value.",
+        "partial_marks": "0 marks for incorrect answer."
+      }
+    },
+    {
+      "question_number": "TQ14",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "Define the inverse of a square matrix A.",
+      "marks": 1,
+      "answer": "A square matrix A is said to have an inverse if there exists a matrix B such that AB = BA = I, where I is the identity matrix of the same order. The matrix B is called the inverse of A and is denoted by A^(-1).",
+      "explanation": "The inverse is unique if it exists, and the condition AB = BA = I ensures that both multiplication orders yield the identity matrix. This definition is foundational for solving systems of linear equations using matrix inverses.",
+      "rubric": {
+        "full_marks": "1 mark for correctly defining the inverse with the condition AB = BA = I.",
+        "partial_marks": "0.5 marks for incomplete definition."
+      }
+    },
+    {
+      "question_number": "TQ15",
+      "topic": "Applications in finding area of triangle",
+      "question": "What is the condition for three points to be collinear using determinants?",
+      "marks": 1,
+      "answer": "Three points (x1,y1), (x2,y2), and (x3,y3) are collinear if and only if the determinant of the matrix formed by their coordinates is zero.",
+      "explanation": "The determinant of the matrix [[x1,y1,1],[x2,y2,1],[x3,y3,1]] gives twice the area of the triangle formed by the points. If the points are collinear, the area is zero, hence the determinant is zero.",
+      "rubric": {
+        "full_marks": "1 mark for stating the condition correctly.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ16",
+      "topic": "Properties of determinants",
+      "question": "If A is a square matrix of order 3, what is the value of det(adj(A)) in terms of det(A)?",
+      "marks": 1,
+      "answer": "det(adj(A)) = (det(A))^2",
+      "explanation": "For a square matrix A of order n, the determinant of the adjoint of A is given by det(adj(A)) = (det(A))^(n-1). For a 3x3 matrix (n=3), this becomes det(adj(A)) = (det(A))^2.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct relationship det(adj(A)) = (det(A))^2.",
+        "partial_marks": "0 marks for incorrect answer."
+      }
+    },
+    {
+      "question_number": "TQ17",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "What is the condition for a system of linear equations to have a unique solution using determinants?",
+      "marks": 1,
+      "answer": "A system of linear equations AX = B has a unique solution if and only if the determinant of the coefficient matrix A is non-zero.",
+      "explanation": "If det(A) ≠ 0, the matrix A is invertible, and the unique solution is given by X = A^(-1)B. If det(A) = 0, the system may have infinitely many solutions or no solution.",
+      "rubric": {
+        "full_marks": "1 mark for stating the condition correctly.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ18",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "How is the inverse of a square matrix A related to its adjoint?",
+      "marks": 1,
+      "answer": "The inverse of a square matrix A is given by A^(-1) = (1/det(A)) * adj(A), provided det(A) ≠ 0.",
+      "explanation": "The adjoint of A, adj(A), is the transpose of the cofactor matrix of A. The inverse exists only if det(A) ≠ 0, and the formula follows from the property A * adj(A) = adj(A) * A = det(A) * I.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct relationship.",
+        "partial_marks": "0.5 marks for stating only A^(-1) = adj(A)/det(A) without the condition det(A) ≠ 0."
+      }
+    },
+    {
+      "question_number": "TQ19",
+      "topic": "Properties of determinants",
+      "question": "What happens to the determinant of a matrix if a multiple of one row is added to another row?",
+      "marks": 1,
+      "answer": "The determinant of the matrix remains unchanged.",
+      "explanation": "Adding a multiple of one row to another row is an elementary row operation that does not change the determinant. This property is useful in simplifying determinants for calculation.",
+      "rubric": {
+        "full_marks": "1 mark for stating that the determinant remains unchanged.",
+        "partial_marks": "0 marks for incorrect answer."
+      }
+    },
+    {
+      "question_number": "TQ20",
+      "topic": "Solving system of linear equations using inverse",
+      "question": "Write the steps to solve the system of linear equations AX = B using the inverse of A.",
+      "marks": 1,
+      "answer": "The steps are: (1) Check if det(A) ≠ 0 to ensure A is invertible. (2) Compute the inverse of A, A^(-1). (3) Multiply both sides of the equation AX = B by A^(-1) to get X = A^(-1)B.",
+      "explanation": "The solution X is obtained by pre-multiplying both sides of the equation by the inverse of A. This method is valid only if A is invertible, i.e., det(A) ≠ 0.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct steps.",
+        "partial_marks": "0.5 marks for stating only X = A^(-1)B without mentioning the condition det(A) ≠ 0."
+      }
+    },
+    {
+      "question_number": "TQ21",
+      "topic": "Determinant of square matrix (up to 3x3)",
+      "question": "What is the value of the determinant of a triangular matrix of order 3?",
+      "marks": 1,
+      "answer": "The determinant of a triangular matrix (upper or lower) of order 3 is equal to the product of its diagonal elements.",
+      "explanation": "For a triangular matrix, all elements above or below the main diagonal are zero. The determinant is calculated as the product of the diagonal elements because the expansion along any row or column will only involve the diagonal elements.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct value.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ22",
+      "topic": "Properties of determinants",
+      "question": "If two rows of a determinant are identical, what is the value of the determinant?",
+      "marks": 1,
+      "answer": "The value of the determinant is zero.",
+      "explanation": "If any two rows (or columns) of a determinant are identical, the determinant evaluates to zero. This is because the determinant represents the volume of the parallelepiped formed by the row vectors, and identical rows imply zero volume.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct value.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ23",
+      "topic": "Minors and co-factors",
+      "question": "How is the cofactor of an element in a square matrix defined in terms of its minor?",
+      "marks": 1,
+      "answer": "The cofactor of an element a_ij is given by (-1)^(i+j) times its minor.",
+      "explanation": "The cofactor is calculated by multiplying the minor of the element by (-1) raised to the power of the sum of its row and column indices. This sign factor accounts for the checkerboard pattern of signs in the cofactor matrix.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct formula.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ24",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "State the relationship between a square matrix A, its adjoint, and its determinant.",
+      "marks": 1,
+      "answer": "A * adj(A) = adj(A) * A = det(A) * I, where I is the identity matrix.",
+      "explanation": "The product of a matrix and its adjoint equals the determinant of the matrix multiplied by the identity matrix. This relationship is fundamental in deriving the inverse of a matrix.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct relationship.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ25",
+      "topic": "Applications in finding area of triangle",
+      "question": "What is the formula for the area of a triangle with vertices (x1, y1), (x2, y2), and (x3, y3) using determinants?",
+      "marks": 1,
+      "answer": "Area = (1/2) * |x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|.",
+      "explanation": "The area of a triangle formed by three points can be calculated using the determinant of a matrix formed by the coordinates of the points. The absolute value ensures the area is non-negative.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct formula.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ26",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "What is the condition for a system of linear equations to have infinitely many solutions using determinants?",
+      "marks": 1,
+      "answer": "The determinant of the coefficient matrix must be zero, and the system must be consistent.",
+      "explanation": "If the determinant of the coefficient matrix is zero, the system either has no solution or infinitely many solutions. For infinitely many solutions, the system must be consistent (i.e., the augmented matrix has the same rank as the coefficient matrix).",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct condition.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ27",
+      "topic": "Properties of determinants",
+      "question": "What happens to the determinant of a matrix if all its elements are multiplied by a scalar k?",
+      "marks": 1,
+      "answer": "The determinant is multiplied by k^n, where n is the order of the matrix.",
+      "explanation": "When all elements of a matrix are multiplied by a scalar k, the determinant scales by k raised to the power of the matrix's order. This is because the determinant is a multilinear function of the rows or columns.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct effect.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ28",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "How can the inverse of a square matrix A be expressed in terms of its adjoint and determinant?",
+      "marks": 1,
+      "answer": "The inverse of A is given by (1/det(A)) * adj(A), provided det(A) is not zero.",
+      "explanation": "The inverse of a matrix A exists if and only if det(A) is non-zero. The inverse is calculated by dividing the adjoint of A by its determinant.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct formula.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ29",
+      "topic": "Solving system of linear equations using inverse",
+      "question": "What is the condition for the system of linear equations AX = B to have a unique solution?",
+      "marks": 1,
+      "answer": "The determinant of the coefficient matrix A must be non-zero.",
+      "explanation": "A unique solution exists if and only if the coefficient matrix A is invertible, which requires det(A) to be non-zero. This ensures the inverse of A exists.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct condition.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ30",
+      "topic": "Properties of determinants",
+      "question": "If a square matrix A is such that A^2 = A, what can be said about the determinant of A?",
+      "marks": 1,
+      "answer": "The determinant of A is either 0 or 1.",
+      "explanation": "If A^2 = A, then det(A^2) = det(A). Since det(A^2) = (det(A))^2, we have (det(A))^2 = det(A). This implies det(A) = 0 or det(A) = 1.",
+      "rubric": {
+        "full_marks": "1 mark for stating the correct values.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ31",
+      "topic": "Determinant of square matrix (up to 3x3)",
+      "question": "What is the value of the determinant of a scalar matrix of order 3 where all diagonal elements are equal to k?",
+      "marks": 1,
+      "answer": "k^3",
+      "explanation": "A scalar matrix of order 3 has all diagonal elements equal to k and off-diagonal elements equal to 0. The determinant of such a matrix is the product of its diagonal elements, which is k * k * k = k^3.",
+      "rubric": {
+        "full_marks": "1 mark for correct answer",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ32",
+      "topic": "Properties of determinants",
+      "question": "If A is a square matrix of order 3, what is the relationship between det(A) and det(-A)?",
+      "marks": 1,
+      "answer": "det(-A) = -det(A)",
+      "explanation": "For a square matrix A of order 3, multiplying the matrix by -1 changes the sign of each element. The determinant of -A is equal to -1 raised to the power of the order of the matrix (3) multiplied by the determinant of A, which is -det(A).",
+      "rubric": {
+        "full_marks": "1 mark for correct relationship",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ33",
+      "topic": "Minors and co-factors",
+      "question": "How is the minor of an element in a square matrix of order 3 defined?",
+      "marks": 1,
+      "answer": "The minor of an element a_ij is the determinant of the 2x2 submatrix obtained by deleting the ith row and jth column.",
+      "explanation": "The minor of an element a_ij in a square matrix is the determinant of the submatrix formed by removing the ith row and jth column. This submatrix will be of order one less than the original matrix.",
+      "rubric": {
+        "full_marks": "1 mark for correct definition",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ34",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "State the formula for the inverse of a square matrix A in terms of its adjoint and determinant.",
+      "marks": 1,
+      "answer": "A^(-1) = (1/det(A)) * adj(A)",
+      "explanation": "The inverse of a square matrix A exists if and only if det(A) is not equal to 0. The inverse is given by the formula A^(-1) = (1/det(A)) * adj(A), where adj(A) is the adjoint of A.",
+      "rubric": {
+        "full_marks": "1 mark for correct formula",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ35",
+      "topic": "Applications in finding area of triangle",
+      "question": "What is the condition for the area of a triangle to be zero when calculated using determinants?",
+      "marks": 1,
+      "answer": "The area is zero if the three points are collinear.",
+      "explanation": "The area of a triangle with vertices (x1,y1), (x2,y2), and (x3,y3) is given by half the absolute value of the determinant of a specific 3x3 matrix. If this determinant is zero, the area is zero, indicating that the points are collinear.",
+      "rubric": {
+        "full_marks": "1 mark for correct condition",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ36",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "What is the condition for a system of linear equations to have no solution using determinants?",
+      "marks": 1,
+      "answer": "The system has no solution if det(A) = 0 and at least one of the determinants formed by replacing a column of A with the constant matrix B is non-zero.",
+      "explanation": "For a system of linear equations AX = B, if det(A) = 0, the system may have either no solution or infinitely many solutions. If det(A) = 0 and any of the determinants formed by replacing a column of A with B is non-zero, the system has no solution.",
+      "rubric": {
+        "full_marks": "1 mark for correct condition",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ37",
+      "topic": "Properties of determinants",
+      "question": "What happens to the determinant of a matrix if two of its rows are interchanged?",
+      "marks": 1,
+      "answer": "The determinant changes sign.",
+      "explanation": "Interchanging two rows of a matrix changes the sign of its determinant. This is one of the fundamental properties of determinants.",
+      "rubric": {
+        "full_marks": "1 mark for correct effect",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ38",
+      "topic": "Solving system of linear equations using inverse",
+      "question": "What is the formula for the solution of the system of linear equations AX = B when A is invertible?",
+      "marks": 1,
+      "answer": "X = A^(-1)B",
+      "explanation": "If A is an invertible matrix, the solution to the system of linear equations AX = B is given by X = A^(-1)B, where A^(-1) is the inverse of A.",
+      "rubric": {
+        "full_marks": "1 mark for correct formula",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ39",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "State the condition for a square matrix to have a unique inverse.",
+      "marks": 1,
+      "answer": "A square matrix has a unique inverse if and only if it is invertible, i.e., det(A) is not equal to 0.",
+      "explanation": "A square matrix A has a unique inverse if and only if it is invertible. This is true if and only if the determinant of A is not equal to 0. The inverse is unique because if there were two inverses, their product would have to be both I and a different matrix, which is impossible.",
+      "rubric": {
+        "full_marks": "1 mark for correct condition",
+        "partial_marks": "0 marks for incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ40",
+      "topic": "Properties of determinants",
+      "question": "For a square matrix A of order 3, express det(adj(A)) in terms of det(A).",
+      "marks": 1,
+      "answer": "det(adj(A)) = (det(A))^2",
+      "explanation": "For any square matrix A of order n, the determinant of the adjoint matrix is given by det(adj(A)) = (det(A))^(n-1). When n=3, this simplifies to det(adj(A)) = (det(A))^2.",
+      "rubric": {
+        "full_marks": "1 mark for correctly stating det(adj(A)) = (det(A))^2.",
+        "partial_marks": "0 marks for incorrect or incomplete answer."
+      }
+    },
+    {
+      "question_number": "TQ41",
+      "topic": "Determinant of square matrix (up to 3x3)",
+      "question": "What is the value of the determinant of a 3x3 identity matrix?",
+      "marks": 1,
+      "answer": "1",
+      "explanation": "The determinant of an identity matrix of any order is always 1 because it is a diagonal matrix with all diagonal elements equal to 1.",
+      "rubric": {
+        "full_marks": "Correct answer (1)",
+        "partial_marks": "Incorrect answer"
+      }
+    },
+    {
+      "question_number": "TQ42",
+      "topic": "Properties of determinants",
+      "question": "If all elements of a row of a determinant are zero, what is the value of the determinant?",
+      "marks": 1,
+      "answer": "0",
+      "explanation": "If any row or column of a determinant is entirely zero, the determinant evaluates to zero because the expansion along that row or column will sum to zero.",
+      "rubric": {
+        "full_marks": "Correct answer (0)",
+        "partial_marks": "Incorrect answer"
+      }
+    },
+    {
+      "question_number": "TQ43",
+      "topic": "Minors and co-factors",
+      "question": "Write the formula that relates the cofactor C_ij of an element a_ij in a square matrix to its minor M_ij.",
+      "marks": 2,
+      "answer": "C_ij = (-1)^(i+j) * M_ij",
+      "explanation": "The cofactor of an element a_ij is obtained by multiplying its minor M_ij by (-1) raised to the power of the sum of its row and column indices (i+j). This introduces a sign change in a checkerboard pattern.",
+      "rubric": {
+        "full_marks": "Correct formula with proper explanation",
+        "partial_marks": "Correct formula without explanation or vice versa"
+      }
+    },
+    {
+      "question_number": "TQ44",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "State the formula that relates the adjoint of a square matrix A to its inverse.",
+      "marks": 2,
+      "answer": "If A is an invertible square matrix, then A^(-1) = (1 / det(A)) * adj(A).",
+      "explanation": "The inverse of a matrix A is given by the adjoint of A divided by the determinant of A. This formula holds only when det(A) is non-zero.",
+      "rubric": {
+        "full_marks": "Correct formula and explanation",
+        "partial_marks": "Correct formula without explanation or vice versa"
+      }
+    },
+    {
+      "question_number": "TQ45",
+      "topic": "Consistency and inconsistency of linear equations",
+      "question": "For the system of equations AX = B, when does the determinant of A being zero imply the system has either no solution or infinitely many solutions?",
+      "marks": 2,
+      "answer": "When the determinant of A is zero, the system AX = B is either inconsistent (no solution) or has infinitely many solutions, depending on the consistency of the equations.",
+      "explanation": "A zero determinant indicates the matrix A is singular (non-invertible). In such cases, the system may either have no solution (inconsistent) or infinitely many solutions (consistent but dependent).",
+      "rubric": {
+        "full_marks": "Correct condition and explanation",
+        "partial_marks": "Correct condition without explanation or vice versa"
+      }
+    },
+    {
+      "question_number": "TQ46",
+      "topic": "Applications in finding area of triangle",
+      "question": "What is the condition for three points to be collinear using the determinant of a matrix formed by their coordinates?",
+      "marks": 2,
+      "answer": "Three points (x1, y1), (x2, y2), and (x3, y3) are collinear if and only if the determinant of the matrix formed by their coordinates is zero.",
+      "explanation": "The area of the triangle formed by these points is given by half the absolute value of the determinant. If the determinant is zero, the area is zero, indicating collinearity.",
+      "rubric": {
+        "full_marks": "Correct condition and explanation",
+        "partial_marks": "Correct condition without explanation or vice versa"
+      }
+    },
+    {
+      "question_number": "TQ47",
+      "topic": "Properties of determinants",
+      "question": "What happens to the determinant of a matrix if a row is multiplied by a scalar k?",
+      "marks": 1,
+      "answer": "The determinant of the matrix is multiplied by k.",
+      "explanation": "Multiplying a single row of a matrix by a scalar k multiplies the determinant by k. This is one of the fundamental properties of determinants.",
+      "rubric": {
+        "full_marks": "Correct answer (determinant multiplied by k)",
+        "partial_marks": "Incorrect answer"
+      }
+    },
+    {
+      "question_number": "TQ48",
+      "topic": "Solving system of linear equations using inverse",
+      "question": "Write the matrix equation that represents the solution of the system AX = B when A is invertible.",
+      "marks": 2,
+      "answer": "X = A^(-1)B",
+      "explanation": "When A is invertible (det(A) ≠ 0), the solution to the system AX = B is obtained by multiplying both sides of the equation by A^(-1), resulting in X = A^(-1)B.",
+      "rubric": {
+        "full_marks": "Correct matrix equation and explanation",
+        "partial_marks": "Correct matrix equation without explanation or vice versa"
+      }
+    },
+    {
+      "question_number": "TQ49",
+      "topic": "Adjoint and inverse of square matrix",
+      "question": "What is the necessary and sufficient condition for the existence of the inverse of a square matrix?",
+      "marks": 1,
+      "answer": "The matrix must be non-singular (determinant not equal to zero).",
+      "explanation": "A square matrix has an inverse if and only if its determinant is non-zero. This ensures the matrix is invertible.",
+      "rubric": {
+        "full_marks": "Correct condition stated clearly",
+        "partial_marks": "Incorrect or incomplete answer"
+      }
+    },
+    {
+      "question_number": "TQ50",
+      "topic": "Properties of determinants",
+      "question": "If A is a square matrix of order 3, express det(3A) in terms of det(A).",
+      "marks": 2,
+      "answer": "det(3A) = 3^3 * det(A) = 27 * det(A)",
+      "explanation": "For an n x n matrix A, multiplying A by a scalar k results in the determinant being multiplied by k^n. For a 3x3 matrix, this means det(3A) = 27 * det(A).",
+      "rubric": {
+        "full_marks": "Correct expression and explanation",
+        "partial_marks": "Correct expression without explanation or vice versa"
+      }
+    }
+  ]
+}

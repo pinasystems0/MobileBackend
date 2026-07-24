@@ -10,6 +10,7 @@ const {
   sendProfileUpdatedEmail,
   sendWelcomeEmail,
 } = require("../utils/emailService");
+const { completeRegistration } = require("../services/registrationHelper");
 
 // (registration success push notification is triggered by a dedicated endpoint)
 
@@ -342,25 +343,20 @@ router.post("/step2", async (req, res) => {
 
     let nextStep;
 
-    if (user.category === "Student") {
-      nextStep = 3;
-    } 
-    else if (user.category === "Teacher") {
-      nextStep = 3;
-    } 
-    else if (user.category === "Employee") {
-      nextStep = 3;
-    } 
-    else if (user.category === "Educational Institute") {
-      nextStep = 3;
-    } 
-    else if (user.category === "HR Placement Agency") {
-      nextStep = 3;
-    }
-    else if (user.category === "Professional") {
-      nextStep = 3;
-    }
-    else {
+    if (
+      user.category === "Student" ||
+      user.category === "Teacher" ||
+      user.category === "Employee" ||
+      user.category === "Tourist" ||
+      user.category === "Travel Guide" ||
+      user.category === "Educational Institute"||
+      user.category === "HR Placement Agency"||
+      user.category === "Travel Agency"||
+      user.category === "Hotels & Lodging"
+    )
+      {
+       nextStep = 3;
+    } else {
       nextStep = 4;
     }
 
@@ -491,68 +487,23 @@ router.post("/done", async (req, res) => {
   try {
     const { email } = req.body;
 
-    const user = await User.findOne({ email: email.toLowerCase() });
-    if (!user) {
-      return res.status(404).json({
-        success: false,
-        toastMessage: "User not found"
-      });
+    const result = await completeRegistration(email);
+
+    if (!result.success) {
+      return res.status(404).json(result);
     }
 
-    // ✅ FIX 3: Check if email is verified
-    if (!user.verified) {
-      return res.status(403).json({
-        success: false,
-        toastMessage: "Please verify your email first"
-      });
-    }
-
-    // ✅ FIX 1: Remove user.status = "active" - already active from creation
-
-    if (user.balance === 0) {
-      switch(user.category) {
-        case "Student":
-          user.balance = 99;
-          break;
-        case "Teacher":
-          user.balance = 150;
-          break;
-        case "Employee":
-          user.balance = 120;
-          break;
-        case "Educational Institute":
-          user.balance = 1000;
-          break;
-        case "HR Placement Agency":
-          user.balance = 1000;
-          break;
-        case "Professional":
-          user.balance = 200;
-          break;
-        default:
-          user.balance = 50;
-      }
-    }
-
-    await user.save();
-
-    res.json({
+    return res.json({
       success: true,
-      toastMessage: "Registration completed successfully! Welcome to PINA.",
+      toastMessage: result.toastMessage,
       redirect: "HOME",
-      user: {
-        category: user.category,
-        accountType: user.accountType,
-        balance: user.balance,
-        isEducationalInstitute: user.isEducationalInstitute
-      }
+      user: result.user,
     });
-
   } catch (error) {
     console.error("STEP 4 ERROR:", error);
     res.status(500).json({
       success: false,
-      toastMessage: "Activation failed"
+      toastMessage: "Activation failed",
     });
   }
 });

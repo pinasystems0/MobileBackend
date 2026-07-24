@@ -1,0 +1,411 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 6,
+    "unit_name": "Probability",
+    "chapter_number": 13,
+    "chapter_name": "Probability",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "conditional-probability",
+      "title": "Conditional Probability"
+    },
+    {
+      "id": "multiplication-theorem",
+      "title": "Multiplication Theorem"
+    },
+    {
+      "id": "independent-events",
+      "title": "Independent Events"
+    },
+    {
+      "id": "total-probability-theorem",
+      "title": "Total Probability Theorem"
+    },
+    {
+      "id": "bayes'-theorem",
+      "title": "Bayes' Theorem"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Conditional probability",
+      "Multiplication theorem on probability",
+      "Independent events",
+      "Total probability",
+      "Baye's theorem"
+    ],
+    "learning_objectives": [
+      "Understand the concept of conditional probability and its applications",
+      "Learn the multiplication theorem for dependent and independent events",
+      "Differentiate between independent and mutually exclusive events",
+      "Apply the total probability theorem to solve real-world problems",
+      "Use Bayes' theorem to update probabilities based on new information"
+    ],
+    "key_concepts": [
+      {
+        "title": "Conditional Probability",
+        "explanation": "Probability of an event occurring given that another event has already occurred. Denoted as P(A|B), it is calculated as the ratio of the probability of both events occurring to the probability of the given event."
+      },
+      {
+        "title": "Multiplication Theorem",
+        "explanation": "A theorem that provides a way to calculate the probability of the intersection of two events. For dependent events, it involves conditional probability, while for independent events, it simplifies to the product of individual probabilities."
+      },
+      {
+        "title": "Independent Events",
+        "explanation": "Two events are independent if the occurrence of one does not affect the probability of the other. Mathematically, events A and B are independent if P(A∩B) = P(A) * P(B)."
+      },
+      {
+        "title": "Total Probability Theorem",
+        "explanation": "A fundamental rule relating marginal probabilities to conditional probabilities. It states that the probability of an event can be expressed as the sum of the probabilities of the event occurring under different mutually exclusive conditions."
+      },
+      {
+        "title": "Bayes' Theorem",
+        "explanation": "A theorem that describes how to update the probabilities of hypotheses when given evidence. It relates the conditional and marginal probabilities of random events and is widely used in statistical inference."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Conditional Probability",
+        "content": "Conditional probability is the probability of an event A occurring given that another event B has already occurred. This concept is crucial when dealing with dependent events where the outcome of one event influences the other. The formula for conditional probability is P(A|B) = P(A∩B) / P(B), where P(B) ≠ 0. This formula can be rearranged to find the probability of both events occurring: P(A∩B) = P(A|B) * P(B). Conditional probability is extensively used in various fields such as medicine, finance, and machine learning for making informed decisions based on partial information.",
+        "important_points": [
+          "Conditional probability is only defined when P(B) > 0",
+          "P(A|B) represents the probability of A given B",
+          "Conditional probability can be visualized using Venn diagrams",
+          "It forms the basis for Bayes' theorem and the multiplication rule"
+        ]
+      },
+      {
+        "section_title": "Multiplication Theorem",
+        "content": "The multiplication theorem provides a method to calculate the probability of the intersection of two events. For any two events A and B, the theorem states that P(A∩B) = P(A) * P(B|A) = P(B) * P(A|B). When events A and B are independent, the conditional probability terms simplify, and the theorem reduces to P(A∩B) = P(A) * P(B). This theorem is particularly useful in scenarios involving sequential events or when dealing with complex probability problems.",
+        "important_points": [
+          "The multiplication theorem applies to both dependent and independent events",
+          "For independent events, P(A∩B) = P(A) * P(B)",
+          "The order of multiplication does not matter in the theorem",
+          "This theorem is foundational for understanding joint probability distributions"
+        ]
+      },
+      {
+        "section_title": "Independent Events",
+        "content": "Two events are said to be independent if the occurrence of one event does not affect the probability of the other event occurring. Mathematically, events A and B are independent if and only if P(A∩B) = P(A) * P(B). It's important to note that independent events are not the same as mutually exclusive events. Independent events can occur simultaneously, while mutually exclusive events cannot. Testing for independence involves verifying if the above condition holds true for the given events.",
+        "important_points": [
+          "Independent events can occur together",
+          "Mutually exclusive events cannot be independent unless one of them has zero probability",
+          "Testing for independence requires calculating P(A∩B) and comparing it with P(A)*P(B)",
+          "Real-world examples of independent events include coin tosses and dice rolls"
+        ]
+      },
+      {
+        "section_title": "Total Probability Theorem",
+        "content": "The total probability theorem is a fundamental rule in probability theory that allows us to compute the probability of an event by considering all possible scenarios that could lead to that event. If {B₁, B₂, ..., Bₙ} is a partition of the sample space S (i.e., mutually exclusive and exhaustive events), then for any event A, P(A) = Σ P(A|Bᵢ) * P(Bᵢ) for i = 1 to n. This theorem is particularly useful when dealing with complex systems where an event can occur through multiple pathways.",
+        "important_points": [
+          "The events Bᵢ must form a partition of the sample space",
+          "The theorem provides a way to 'total up' probabilities across different scenarios",
+          "It is widely used in reliability engineering and decision analysis",
+          "The formula can be extended to continuous probability distributions"
+        ]
+      },
+      {
+        "section_title": "Bayes' Theorem",
+        "content": "Bayes' theorem is a powerful tool in probability theory that allows us to update our beliefs about the likelihood of an event based on new evidence. The theorem relates the conditional and marginal probabilities of random events. Mathematically, Bayes' theorem is expressed as P(A|B) = [P(B|A) * P(A)] / P(B). This theorem is widely used in various fields such as medical diagnosis, spam filtering, and machine learning for making probabilistic inferences.",
+        "important_points": [
+          "Bayes' theorem is derived from the definition of conditional probability",
+          "It provides a way to reverse conditional probabilities",
+          "The theorem is particularly useful when P(B) is difficult to compute directly",
+          "It forms the basis for Bayesian statistics and inference"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Conditional Probability",
+        "formula": "P(A|B) = \\frac{P(A \\cap B)}{P(B)}",
+        "meaning": "Probability of event A occurring given that event B has occurred",
+        "usage": "Used when events are dependent and we need to find the probability of one event given another has occurred"
+      },
+      {
+        "formula_name": "Multiplication Rule for Dependent Events",
+        "formula": "P(A \\cap B) = P(A) * P(B|A)",
+        "meaning": "Probability of both events A and B occurring",
+        "usage": "Used to find the joint probability of two dependent events"
+      },
+      {
+        "formula_name": "Multiplication Rule for Independent Events",
+        "formula": "P(A \\cap B) = P(A) * P(B)",
+        "meaning": "Probability of both independent events A and B occurring",
+        "usage": "Used when events are independent to find their joint probability"
+      },
+      {
+        "formula_name": "Total Probability Theorem",
+        "formula": "P(A) = \\sum_{i=1}^{n} P(A|B_i) * P(B_i)",
+        "meaning": "Probability of event A expressed as a sum of conditional probabilities",
+        "usage": "Used to calculate the total probability by considering all possible scenarios"
+      },
+      {
+        "formula_name": "Bayes' Theorem",
+        "formula": "P(A|B) = \\frac{P(B|A) * P(A)}{P(B)}",
+        "meaning": "Updated probability of event A given new evidence B",
+        "usage": "Used to update probabilities based on new information or evidence"
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Sample Space",
+        "definition": "The set of all possible outcomes of a random experiment"
+      },
+      {
+        "term": "Event",
+        "definition": "A subset of the sample space to which a probability is assigned"
+      },
+      {
+        "term": "Mutually Exclusive Events",
+        "definition": "Events that cannot occur simultaneously; if one occurs, the other cannot"
+      },
+      {
+        "term": "Exhaustive Events",
+        "definition": "A set of events that covers all possible outcomes in the sample space"
+      },
+      {
+        "term": "Partition",
+        "definition": "A collection of mutually exclusive and exhaustive events that divide the sample space"
+      },
+      {
+        "term": "Joint Probability",
+        "definition": "The probability of two or more events occurring simultaneously"
+      },
+      {
+        "term": "Marginal Probability",
+        "definition": "The probability of a single event without reference to any other event"
+      },
+      {
+        "term": "Conditional Probability",
+        "definition": "The probability of an event occurring given that another event has already occurred"
+      },
+      {
+        "term": "Independent Events",
+        "definition": "Events where the occurrence of one does not affect the probability of the other"
+      },
+      {
+        "term": "Dependent Events",
+        "definition": "Events where the occurrence of one affects the probability of the other"
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Commutative Property of Probability",
+        "statement": "P(A∩B) = P(B∩A) and P(A∪B) = P(B∪A)",
+        "meaning": "The order of events does not affect their joint or union probabilities"
+      },
+      {
+        "property_name": "Addition Rule for Probability",
+        "statement": "P(A∪B) = P(A) + P(B) - P(A∩B)",
+        "meaning": "Calculates the probability of either event A or B occurring"
+      },
+      {
+        "property_name": "Complement Rule",
+        "statement": "P(A') = 1 - P(A)",
+        "meaning": "Probability of an event not occurring is 1 minus the probability of it occurring"
+      },
+      {
+        "property_name": "Probability of Certain Event",
+        "statement": "P(S) = 1 where S is the sample space",
+        "meaning": "The probability of the entire sample space occurring is always 1"
+      },
+      {
+        "property_name": "Probability of Impossible Event",
+        "statement": "P(∅) = 0",
+        "meaning": "The probability of an impossible event is always 0"
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Calculating Conditional Probability",
+        "steps": [
+          "Identify the events A and B",
+          "Determine P(A∩B) - the probability of both events occurring",
+          "Find P(B) - the probability of the given event",
+          "Apply the formula P(A|B) = P(A∩B)/P(B)"
+        ]
+      },
+      {
+        "method_name": "Testing for Independence",
+        "steps": [
+          "Calculate P(A) and P(B)",
+          "Calculate P(A∩B)",
+          "Check if P(A∩B) = P(A)*P(B)",
+          "If true, events are independent; otherwise, they are dependent"
+        ]
+      },
+      {
+        "method_name": "Applying Total Probability Theorem",
+        "steps": [
+          "Identify all possible scenarios B₁, B₂, ..., Bₙ that partition the sample space",
+          "Calculate P(Bᵢ) for each scenario",
+          "Calculate P(A|Bᵢ) for each scenario",
+          "Apply the formula P(A) = Σ P(A|Bᵢ)*P(Bᵢ)"
+        ]
+      },
+      {
+        "method_name": "Using Bayes' Theorem",
+        "steps": [
+          "Identify the events A and B",
+          "Determine P(A) - the prior probability",
+          "Find P(B|A) - the likelihood",
+          "Calculate P(B) using total probability or directly",
+          "Apply Bayes' theorem P(A|B) = [P(B|A)*P(A)]/P(B)"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Conditional Probability Example",
+        "explanation": "A bag contains 5 red and 3 black balls. Two balls are drawn without replacement. Find the probability that the second ball is red given that the first ball drawn is red.",
+        "steps": [
+          "Total balls initially = 8 (5 red, 3 black)",
+          "Probability first ball is red = 5/8",
+          "After drawing one red ball, remaining balls = 7 (4 red, 3 black)",
+          "Probability second ball is red given first was red = 4/7",
+          "Therefore, P(second red | first red) = 4/7"
+        ]
+      },
+      {
+        "title": "Multiplication Theorem Example",
+        "explanation": "Two cards are drawn successively without replacement from a well-shuffled deck of 52 cards. Find the probability that both cards are kings.",
+        "steps": [
+          "Probability first card is king = 4/52",
+          "After drawing one king, remaining kings = 3 and total cards = 51",
+          "Probability second card is king = 3/51",
+          "Using multiplication theorem: P(both kings) = (4/52) * (3/51) = 1/221"
+        ]
+      },
+      {
+        "title": "Independent Events Example",
+        "explanation": "A fair coin is tossed twice. Show that the events 'first toss is head' and 'second toss is head' are independent.",
+        "steps": [
+          "Sample space = {HH, HT, TH, TT}",
+          "P(first head) = 2/4 = 1/2",
+          "P(second head) = 2/4 = 1/2",
+          "P(both heads) = 1/4",
+          "Check: P(first head) * P(second head) = (1/2)*(1/2) = 1/4 = P(both heads)",
+          "Since P(A∩B) = P(A)*P(B), events are independent"
+        ]
+      },
+      {
+        "title": "Total Probability Example",
+        "explanation": "In a factory, machines A, B, and C produce 50%, 30%, and 20% of the total output respectively. The defective rates are 2%, 3%, and 5%. Find the probability that a randomly selected item is defective.",
+        "steps": [
+          "Let D be the event that an item is defective",
+          "P(A) = 0.5, P(B) = 0.3, P(C) = 0.2",
+          "P(D|A) = 0.02, P(D|B) = 0.03, P(D|C) = 0.05",
+          "Using total probability: P(D) = P(D|A)*P(A) + P(D|B)*P(B) + P(D|C)*P(C)",
+          "P(D) = (0.02*0.5) + (0.03*0.3) + (0.05*0.2) = 0.01 + 0.009 + 0.01 = 0.029"
+        ]
+      },
+      {
+        "title": "Bayes' Theorem Example",
+        "explanation": "A medical test for a disease is 99% accurate. The disease prevalence is 0.5%. If a person tests positive, what is the probability they actually have the disease?",
+        "steps": [
+          "Let D be the event of having the disease, + be the event of testing positive",
+          "P(D) = 0.005 (prevalence), P(+|D) = 0.99 (true positive rate)",
+          "P(+) = P(+|D)*P(D) + P(+|not D)*P(not D) = 0.99*0.005 + 0.01*0.995 = 0.01495",
+          "Using Bayes' theorem: P(D|+) = [P(+|D)*P(D)]/P(+) = (0.99*0.005)/0.01495 ≈ 0.331"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Assuming events are independent without verification",
+        "correction": "Always verify independence by checking if P(A∩B) = P(A)*P(B) before assuming independence"
+      },
+      {
+        "mistake": "Confusing conditional probability with joint probability",
+        "correction": "Remember that P(A|B) is not the same as P(A∩B). Conditional probability is P(A|B) = P(A∩B)/P(B)"
+      },
+      {
+        "mistake": "Incorrectly applying the multiplication rule",
+        "correction": "Use P(A∩B) = P(A)*P(B|A) for dependent events and P(A∩B) = P(A)*P(B) for independent events"
+      },
+      {
+        "mistake": "Forgetting to check if events form a partition for total probability",
+        "correction": "Ensure the events Bᵢ are mutually exclusive and exhaustive before applying the total probability theorem"
+      },
+      {
+        "mistake": "Misapplying Bayes' theorem by swapping conditional probabilities",
+        "correction": "Carefully identify which probability is the prior (P(A)) and which is the likelihood (P(B|A)) when applying Bayes' theorem"
+      }
+    ],
+    "exam_notes": [
+      "Understand the difference between independent and mutually exclusive events",
+      "Remember that for independent events, P(A∩B) = P(A)*P(B)",
+      "In conditional probability problems, always check if events are dependent or independent",
+      "For Bayes' theorem problems, clearly identify the prior probability and the likelihood",
+      "When using total probability, ensure all scenarios are mutually exclusive and exhaustive",
+      "Practice problems involving sequential events to understand the multiplication theorem better",
+      "Remember that P(A|B) is not the same as P(B|A)",
+      "In probability problems, always define your events clearly at the beginning",
+      "Check if the given probabilities form a valid probability distribution",
+      "For problems involving replacement vs. without replacement, adjust probabilities accordingly"
+    ],
+    "quick_revision_points": [
+      "Conditional probability: P(A|B) = P(A∩B)/P(B)",
+      "Multiplication theorem: P(A∩B) = P(A)*P(B|A)",
+      "Independent events: P(A∩B) = P(A)*P(B)",
+      "Total probability: P(A) = Σ P(A|Bᵢ)*P(Bᵢ)",
+      "Bayes' theorem: P(A|B) = [P(B|A)*P(A)]/P(B)",
+      "Independent ≠ Mutually exclusive",
+      "P(A∪B) = P(A) + P(B) - P(A∩B)",
+      "P(A') = 1 - P(A)",
+      "Sample space probabilities sum to 1",
+      "Conditional probability requires P(B) > 0"
+    ],
+    "glossary": [
+      {
+        "term": "A priori probability",
+        "meaning": "The initial probability of an event before new information is considered"
+      },
+      {
+        "term": "Posterior probability",
+        "meaning": "The revised probability of an event after new information is taken into account"
+      },
+      {
+        "term": "Likelihood",
+        "meaning": "The probability of observing the data given a particular hypothesis"
+      },
+      {
+        "term": "Prior probability",
+        "meaning": "The probability assigned to an event before considering new evidence"
+      },
+      {
+        "term": "Random variable",
+        "meaning": "A variable whose possible values are numerical outcomes of a random phenomenon"
+      },
+      {
+        "term": "Probability distribution",
+        "meaning": "A mathematical function that provides the probabilities of occurrence of different possible outcomes"
+      },
+      {
+        "term": "Joint probability",
+        "meaning": "The probability of two or more events occurring simultaneously"
+      },
+      {
+        "term": "Marginal probability",
+        "meaning": "The probability of a single event without reference to any other event"
+      },
+      {
+        "term": "Bayesian inference",
+        "meaning": "A method of statistical inference in which Bayes' theorem is used to update the probability for a hypothesis as more evidence or information becomes available"
+      },
+      {
+        "term": "Frequentist probability",
+        "meaning": "An interpretation of probability based on the frequency of events in repeated trials"
+      }
+    ],
+    "final_summary": "This chapter on Probability covers essential concepts including conditional probability, which calculates the probability of an event given another has occurred. The multiplication theorem provides methods to find joint probabilities for both dependent and independent events. Independent events are characterized by the non-influence of one event's occurrence on another, mathematically verified by P(A∩B) = P(A)*P(B). The total probability theorem enables calculation of an event's probability by considering all possible scenarios through conditional probabilities. Bayes' theorem offers a powerful tool for updating probabilities based on new evidence, finding applications across various fields. Understanding these concepts and their interrelationships is crucial for solving complex probability problems and forms the foundation for advanced statistical analysis and decision-making processes."
+  }
+}

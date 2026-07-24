@@ -1,0 +1,631 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 1,
+    "chapter_name": "Continuity and Differentiability",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "chapter-overview",
+      "title": "Chapter Overview"
+    },
+    {
+      "id": "syllabus-scope",
+      "title": "Syllabus Scope"
+    },
+    {
+      "id": "key-concepts",
+      "title": "Key Concepts"
+    },
+    {
+      "id": "detailed-explanation",
+      "title": "Detailed Explanation"
+    },
+    {
+      "id": "important-formulas",
+      "title": "Important Formulas"
+    },
+    {
+      "id": "definitions",
+      "title": "Important Terms and Definitions"
+    },
+    {
+      "id": "methods",
+      "title": "Methods and Procedures"
+    },
+    {
+      "id": "revision",
+      "title": "Quick Revision"
+    },
+    {
+      "id": "summary",
+      "title": "Final Summary"
+    }
+  ],
+  "content": {
+    "chapter_overview": "This chapter introduces the fundamental concepts of continuity and differentiability, which are essential for understanding calculus. It covers the definitions, properties, and applications of these concepts, along with various methods to compute derivatives of different types of functions.",
+    "syllabus_scope": [
+      "Continuity and differentiability",
+      "Chain rule",
+      "Derivative of composite functions",
+      "Derivatives of inverse trigonometric functions",
+      "Derivative of implicit functions",
+      "Exponential and logarithmic functions",
+      "Derivatives of logarithmic and exponential functions",
+      "Logarithmic differentiation",
+      "Derivative of parametric forms",
+      "Second order derivatives"
+    ],
+    "learning_objectives": [
+      "Understand the concept of continuity and differentiability",
+      "Learn to apply the chain rule for differentiation",
+      "Compute derivatives of composite functions",
+      "Find derivatives of inverse trigonometric functions",
+      "Differentiate implicit functions",
+      "Understand and differentiate exponential and logarithmic functions",
+      "Apply logarithmic differentiation",
+      "Find derivatives of parametric forms",
+      "Compute second order derivatives"
+    ],
+    "key_concepts": [
+      {
+        "title": "Continuity",
+        "explanation": "A function f(x) is continuous at a point x = a if the limit of f(x) as x approaches a exists and is equal to f(a). Mathematically, lim(x->a) f(x) = f(a)."
+      },
+      {
+        "title": "Differentiability",
+        "explanation": "A function f(x) is differentiable at a point x = a if the derivative f'(a) exists, which means the left-hand and right-hand limits of the difference quotient are equal."
+      },
+      {
+        "title": "Chain Rule",
+        "explanation": "The chain rule is used to differentiate composite functions. If y = f(g(x)), then dy/dx = f'(g(x)) * g'(x)."
+      },
+      {
+        "title": "Derivative of Inverse Trigonometric Functions",
+        "explanation": "Derivatives of functions like arcsin(x), arccos(x), arctan(x), etc., are derived using implicit differentiation and trigonometric identities."
+      },
+      {
+        "title": "Implicit Differentiation",
+        "explanation": "A method to find the derivative of a function given implicitly by an equation involving both x and y."
+      },
+      {
+        "title": "Exponential and Logarithmic Functions",
+        "explanation": "Functions of the form f(x) = a^x and g(x) = log_a(x) are differentiable, and their derivatives can be found using specific rules."
+      },
+      {
+        "title": "Logarithmic Differentiation",
+        "explanation": "A technique to differentiate functions by taking the natural logarithm of both sides, simplifying using logarithm properties, and then differentiating."
+      },
+      {
+        "title": "Parametric Forms",
+        "explanation": "Functions defined parametrically as x = f(t) and y = g(t) can be differentiated using the chain rule to find dy/dx."
+      },
+      {
+        "title": "Second Order Derivatives",
+        "explanation": "The derivative of the derivative of a function, denoted as f''(x) or d^2y/dx^2, provides information about the concavity of the function."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Continuity",
+        "content": "A function f(x) is continuous at a point x = a if the following three conditions are met: 1) f(a) is defined, 2) lim(x->a) f(x) exists, and 3) lim(x->a) f(x) = f(a). If any of these conditions fail, the function is discontinuous at x = a. Continuity can be checked using limits and the definition of the function at the point.",
+        "important_points": [
+          "A polynomial function is continuous everywhere.",
+          "Rational functions are continuous wherever the denominator is not zero.",
+          "Trigonometric functions like sin(x), cos(x), and tan(x) are continuous in their domains.",
+          "The sum, difference, product, and quotient (where defined) of continuous functions are continuous."
+        ]
+      },
+      {
+        "section_title": "Differentiability",
+        "content": "A function f(x) is differentiable at a point x = a if the derivative f'(a) exists. This means the left-hand derivative and right-hand derivative at x = a are equal. Differentiability implies continuity, but the converse is not always true. For example, f(x) = |x| is continuous at x = 0 but not differentiable there.",
+        "important_points": [
+          "If a function is differentiable at a point, it is continuous at that point.",
+          "Differentiability can be checked using the definition of the derivative: f'(a) = lim(h->0) [f(a+h) - f(a)]/h.",
+          "Common points of non-differentiability include sharp corners, cusps, and vertical tangents."
+        ]
+      },
+      {
+        "section_title": "Chain Rule",
+        "content": "The chain rule is a fundamental rule in calculus for differentiating composite functions. If y = f(g(x)), then the derivative of y with respect to x is given by dy/dx = f'(g(x)) * g'(x). This rule allows us to break down the differentiation of complex functions into simpler parts.",
+        "important_points": [
+          "The chain rule can be applied multiple times for nested composite functions.",
+          "It is essential for differentiating functions like sin(2x), e^(3x), and ln(5x+1).",
+          "Remember to identify the inner and outer functions correctly."
+        ]
+      },
+      {
+        "section_title": "Derivative of Inverse Trigonometric Functions",
+        "content": "The derivatives of inverse trigonometric functions can be derived using implicit differentiation and trigonometric identities. For example, the derivative of arcsin(x) is 1/sqrt(1-x^2), and the derivative of arctan(x) is 1/(1+x^2). These derivatives are valid within the domain of the respective functions.",
+        "important_points": [
+          "The domain of arcsin(x) and arccos(x) is [-1, 1].",
+          "The domain of arctan(x) and arccot(x) is all real numbers.",
+          "The derivatives of inverse trigonometric functions are always positive in their domains."
+        ]
+      },
+      {
+        "section_title": "Implicit Differentiation",
+        "content": "Implicit differentiation is used when a function is given implicitly by an equation involving both x and y. To find dy/dx, differentiate both sides of the equation with respect to x, treating y as a function of x, and then solve for dy/dx.",
+        "important_points": [
+          "This method is useful for equations like x^2 + y^2 = r^2 or x^2y + y^3 = 6.",
+          "Always remember to apply the chain rule when differentiating terms involving y.",
+          "Solve for dy/dx after differentiating both sides."
+        ]
+      },
+      {
+        "section_title": "Exponential and Logarithmic Functions",
+        "content": "Exponential functions are of the form f(x) = a^x, where a > 0 and a ≠ 1. Logarithmic functions are of the form g(x) = log_a(x), where a > 0 and a ≠ 1. Both types of functions are differentiable, and their derivatives can be found using specific rules.",
+        "important_points": [
+          "The derivative of e^x is e^x.",
+          "The derivative of a^x is a^x * ln(a).",
+          "The derivative of ln(x) is 1/x.",
+          "The derivative of log_a(x) is 1/(x * ln(a))."
+        ]
+      },
+      {
+        "section_title": "Logarithmic Differentiation",
+        "content": "Logarithmic differentiation is a technique used to differentiate functions that are products, quotients, or powers of other functions. By taking the natural logarithm of both sides of the equation, simplifying using logarithm properties, and then differentiating, we can find the derivative more easily.",
+        "important_points": [
+          "This method is particularly useful for functions like x^x or (x^2 + 1)^(sin(x)).",
+          "Remember to exponentiate both sides after differentiating to return to the original function.",
+          "Always check the domain of the function before applying logarithmic differentiation."
+        ]
+      },
+      {
+        "section_title": "Derivative of Parametric Forms",
+        "content": "When a function is given parametrically as x = f(t) and y = g(t), the derivative dy/dx can be found using the chain rule. Specifically, dy/dx = (dy/dt) / (dx/dt), provided that dx/dt ≠ 0.",
+        "important_points": [
+          "This method is useful for curves like circles, ellipses, and cycloids.",
+          "Always ensure that dx/dt is not zero to avoid division by zero.",
+          "Parametric differentiation can be extended to higher-order derivatives."
+        ]
+      },
+      {
+        "section_title": "Second Order Derivatives",
+        "content": "The second order derivative of a function f(x), denoted as f''(x) or d^2y/dx^2, is the derivative of the first derivative f'(x). It provides information about the concavity of the function and is used in applications like the second derivative test for extrema.",
+        "important_points": [
+          "The second derivative can be found by differentiating f'(x) with respect to x.",
+          "If f''(x) > 0, the function is concave up at x. If f''(x) < 0, the function is concave down at x.",
+          "The second derivative test can help determine the nature of critical points."
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Definition of Continuity",
+        "formula": "A function f(x) is continuous at x = a if lim(x->a) f(x) = f(a).",
+        "meaning": "This formula checks if a function is continuous at a specific point by comparing the limit of the function as x approaches the point to the function's value at that point.",
+        "usage": "Used to verify continuity at a point."
+      },
+      {
+        "formula_name": "Definition of Differentiability",
+        "formula": "A function f(x) is differentiable at x = a if f'(a) = lim(h->0) [f(a+h) - f(a)]/h exists.",
+        "meaning": "This formula defines the derivative of a function at a point and checks if the function is differentiable there.",
+        "usage": "Used to find the derivative and check differentiability."
+      },
+      {
+        "formula_name": "Chain Rule",
+        "formula": "If y = f(g(x)), then dy/dx = f'(g(x)) * g'(x).",
+        "meaning": "The chain rule allows us to differentiate composite functions by breaking them down into simpler parts.",
+        "usage": "Used to find the derivative of composite functions."
+      },
+      {
+        "formula_name": "Derivative of arcsin(x)",
+        "formula": "d/dx [arcsin(x)] = 1 / sqrt(1 - x^2).",
+        "meaning": "This formula gives the derivative of the inverse sine function, valid for x in (-1, 1).",
+        "usage": "Used to differentiate functions involving arcsin(x)."
+      },
+      {
+        "formula_name": "Derivative of arccos(x)",
+        "formula": "d/dx [arccos(x)] = -1 / sqrt(1 - x^2).",
+        "meaning": "This formula gives the derivative of the inverse cosine function, valid for x in (-1, 1).",
+        "usage": "Used to differentiate functions involving arccos(x)."
+      },
+      {
+        "formula_name": "Derivative of arctan(x)",
+        "formula": "d/dx [arctan(x)] = 1 / (1 + x^2).",
+        "meaning": "This formula gives the derivative of the inverse tangent function, valid for all real x.",
+        "usage": "Used to differentiate functions involving arctan(x)."
+      },
+      {
+        "formula_name": "Derivative of arccot(x)",
+        "formula": "d/dx [arccot(x)] = -1 / (1 + x^2).",
+        "meaning": "This formula gives the derivative of the inverse cotangent function, valid for all real x.",
+        "usage": "Used to differentiate functions involving arccot(x)."
+      },
+      {
+        "formula_name": "Derivative of arcsec(x)",
+        "formula": "d/dx [arcsec(x)] = 1 / |x| sqrt(x^2 - 1).",
+        "meaning": "This formula gives the derivative of the inverse secant function, valid for |x| > 1.",
+        "usage": "Used to differentiate functions involving arcsec(x)."
+      },
+      {
+        "formula_name": "Derivative of arccsc(x)",
+        "formula": "d/dx [arccsc(x)] = -1 / |x| sqrt(x^2 - 1).",
+        "meaning": "This formula gives the derivative of the inverse cosecant function, valid for |x| > 1.",
+        "usage": "Used to differentiate functions involving arccsc(x)."
+      },
+      {
+        "formula_name": "Derivative of e^x",
+        "formula": "d/dx [e^x] = e^x.",
+        "meaning": "This formula gives the derivative of the exponential function with base e, which is unique in that it is its own derivative.",
+        "usage": "Used to differentiate exponential functions with base e."
+      },
+      {
+        "formula_name": "Derivative of a^x",
+        "formula": "d/dx [a^x] = a^x * ln(a).",
+        "meaning": "This formula gives the derivative of the exponential function with base a, where a > 0 and a ≠ 1.",
+        "usage": "Used to differentiate exponential functions with base a."
+      },
+      {
+        "formula_name": "Derivative of ln(x)",
+        "formula": "d/dx [ln(x)] = 1 / x.",
+        "meaning": "This formula gives the derivative of the natural logarithm function, valid for x > 0.",
+        "usage": "Used to differentiate logarithmic functions with base e."
+      },
+      {
+        "formula_name": "Derivative of log_a(x)",
+        "formula": "d/dx [log_a(x)] = 1 / (x * ln(a)).",
+        "meaning": "This formula gives the derivative of the logarithmic function with base a, where a > 0 and a ≠ 1, valid for x > 0.",
+        "usage": "Used to differentiate logarithmic functions with base a."
+      },
+      {
+        "formula_name": "Logarithmic Differentiation",
+        "formula": "If y = f(x), then ln(y) = ln(f(x)). Differentiating both sides with respect to x gives (1/y) * dy/dx = f'(x)/f(x), so dy/dx = y * f'(x)/f(x).",
+        "meaning": "This method simplifies the differentiation of complex functions by using logarithm properties.",
+        "usage": "Used to differentiate functions that are products, quotients, or powers."
+      },
+      {
+        "formula_name": "Derivative of Parametric Forms",
+        "formula": "If x = f(t) and y = g(t), then dy/dx = (dy/dt) / (dx/dt), provided dx/dt ≠ 0.",
+        "meaning": "This formula allows us to find the derivative of a function given in parametric form.",
+        "usage": "Used to differentiate parametric equations."
+      },
+      {
+        "formula_name": "Second Order Derivative",
+        "formula": "f''(x) = d/dx [f'(x)] or d^2y/dx^2 = d/dx [dy/dx].",
+        "meaning": "This formula gives the second derivative of a function, which is the derivative of the first derivative.",
+        "usage": "Used to find the second derivative and analyze concavity."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Continuity",
+        "definition": "A function f(x) is continuous at a point x = a if lim(x->a) f(x) = f(a)."
+      },
+      {
+        "term": "Differentiability",
+        "definition": "A function f(x) is differentiable at a point x = a if the derivative f'(a) exists, meaning the left-hand and right-hand limits of the difference quotient are equal."
+      },
+      {
+        "term": "Composite Function",
+        "definition": "A function formed by combining two functions such that the output of one function becomes the input of the other, denoted as f(g(x))."
+      },
+      {
+        "term": "Chain Rule",
+        "definition": "A rule in calculus for differentiating composite functions, stating that if y = f(g(x)), then dy/dx = f'(g(x)) * g'(x)."
+      },
+      {
+        "term": "Inverse Trigonometric Functions",
+        "definition": "Functions that reverse the trigonometric functions, such as arcsin(x), arccos(x), arctan(x), etc., with specific domains and ranges."
+      },
+      {
+        "term": "Implicit Differentiation",
+        "definition": "A method to find the derivative of a function given implicitly by an equation involving both x and y, by differentiating both sides with respect to x and solving for dy/dx."
+      },
+      {
+        "term": "Exponential Function",
+        "definition": "A function of the form f(x) = a^x, where a > 0 and a ≠ 1, characterized by a constant rate of growth."
+      },
+      {
+        "term": "Logarithmic Function",
+        "definition": "A function of the form g(x) = log_a(x), where a > 0 and a ≠ 1, which is the inverse of the exponential function."
+      },
+      {
+        "term": "Logarithmic Differentiation",
+        "definition": "A technique to differentiate functions by taking the natural logarithm of both sides, simplifying using logarithm properties, and then differentiating."
+      },
+      {
+        "term": "Parametric Form",
+        "definition": "A way to define a function using a third variable (parameter) such that x = f(t) and y = g(t), allowing the description of curves that may not be functions in the traditional sense."
+      },
+      {
+        "term": "Second Order Derivative",
+        "definition": "The derivative of the derivative of a function, denoted as f''(x) or d^2y/dx^2, which provides information about the concavity of the function."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Continuity of Polynomials",
+        "statement": "Every polynomial function is continuous everywhere.",
+        "meaning": "Polynomial functions have no breaks, jumps, or holes in their graphs."
+      },
+      {
+        "property_name": "Continuity of Rational Functions",
+        "statement": "A rational function is continuous wherever the denominator is not zero.",
+        "meaning": "Rational functions are continuous in their domain."
+      },
+      {
+        "property_name": "Continuity of Trigonometric Functions",
+        "statement": "Trigonometric functions like sin(x), cos(x), and tan(x) are continuous in their domains.",
+        "meaning": "These functions have no breaks or jumps within their defined intervals."
+      },
+      {
+        "property_name": "Differentiability Implies Continuity",
+        "statement": "If a function is differentiable at a point, then it is continuous at that point.",
+        "meaning": "Differentiability is a stronger condition than continuity."
+      },
+      {
+        "property_name": "Sum of Continuous Functions",
+        "statement": "The sum of two continuous functions is continuous.",
+        "meaning": "If f(x) and g(x) are continuous, then f(x) + g(x) is continuous."
+      },
+      {
+        "property_name": "Product of Continuous Functions",
+        "statement": "The product of two continuous functions is continuous.",
+        "meaning": "If f(x) and g(x) are continuous, then f(x) * g(x) is continuous."
+      },
+      {
+        "property_name": "Chain Rule for Composite Functions",
+        "statement": "If y = f(g(x)) and both f and g are differentiable, then y is differentiable and dy/dx = f'(g(x)) * g'(x).",
+        "meaning": "The chain rule allows us to differentiate composite functions by breaking them into simpler parts."
+      },
+      {
+        "property_name": "Derivative of Inverse Functions",
+        "statement": "If y = f(x) is differentiable and has an inverse function x = f^(-1)(y), then the derivative of the inverse function is dx/dy = 1 / (dy/dx).",
+        "meaning": "This property relates the derivatives of a function and its inverse."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Checking Continuity at a Point",
+        "steps": [
+          "Evaluate f(a) to ensure the function is defined at x = a.",
+          "Compute lim(x->a) f(x) from both left and right sides.",
+          "Check if lim(x->a) f(x) = f(a). If yes, the function is continuous at x = a."
+        ]
+      },
+      {
+        "method_name": "Checking Differentiability at a Point",
+        "steps": [
+          "Compute the left-hand derivative: lim(h->0-) [f(a+h) - f(a)]/h.",
+          "Compute the right-hand derivative: lim(h->0+) [f(a+h) - f(a)]/h.",
+          "If both limits exist and are equal, the function is differentiable at x = a."
+        ]
+      },
+      {
+        "method_name": "Applying the Chain Rule",
+        "steps": [
+          "Identify the inner function g(x) and the outer function f(u).",
+          "Differentiate the outer function f(u) with respect to u.",
+          "Differentiate the inner function g(x) with respect to x.",
+          "Multiply the derivatives: dy/dx = f'(g(x)) * g'(x)."
+        ]
+      },
+      {
+        "method_name": "Differentiating Inverse Trigonometric Functions",
+        "steps": [
+          "Use the known derivatives of inverse trigonometric functions.",
+          "Apply the chain rule if the argument is a function of x.",
+          "Ensure the argument is within the domain of the inverse trigonometric function."
+        ]
+      },
+      {
+        "method_name": "Implicit Differentiation",
+        "steps": [
+          "Differentiate both sides of the equation with respect to x, treating y as a function of x.",
+          "Apply the chain rule to terms involving y.",
+          "Solve the resulting equation for dy/dx."
+        ]
+      },
+      {
+        "method_name": "Differentiating Exponential and Logarithmic Functions",
+        "steps": [
+          "For exponential functions f(x) = a^x, use the formula d/dx [a^x] = a^x * ln(a).",
+          "For logarithmic functions g(x) = log_a(x), use the formula d/dx [log_a(x)] = 1 / (x * ln(a)).",
+          "For natural logarithm and exponential functions, use d/dx [ln(x)] = 1/x and d/dx [e^x] = e^x."
+        ]
+      },
+      {
+        "method_name": "Logarithmic Differentiation",
+        "steps": [
+          "Take the natural logarithm of both sides of the equation y = f(x).",
+          "Simplify using logarithm properties: ln(y) = ln(f(x)).",
+          "Differentiate both sides with respect to x.",
+          "Solve for dy/dx and exponentiate to return to the original variable."
+        ]
+      },
+      {
+        "method_name": "Differentiating Parametric Forms",
+        "steps": [
+          "Given x = f(t) and y = g(t), compute dx/dt and dy/dt.",
+          "Use the formula dy/dx = (dy/dt) / (dx/dt), provided dx/dt ≠ 0.",
+          "Simplify the expression to find dy/dx."
+        ]
+      },
+      {
+        "method_name": "Finding Second Order Derivatives",
+        "steps": [
+          "Find the first derivative f'(x) of the function f(x).",
+          "Differentiate f'(x) with respect to x to obtain f''(x).",
+          "Simplify the expression to find the second derivative."
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Checking Continuity of a Piecewise Function",
+        "explanation": "Consider the function f(x) = { x^2 if x <= 1, 2x - 1 if x > 1 }. Check if f(x) is continuous at x = 1.",
+        "steps": [
+          "Evaluate f(1) = 1^2 = 1.",
+          "Compute lim(x->1-) f(x) = lim(x->1-) x^2 = 1.",
+          "Compute lim(x->1+) f(x) = lim(x->1+) (2x - 1) = 1.",
+          "Since lim(x->1) f(x) = f(1) = 1, the function is continuous at x = 1."
+        ]
+      },
+      {
+        "title": "Differentiating a Composite Function Using Chain Rule",
+        "explanation": "Differentiate y = sin(3x^2 + 2x).",
+        "steps": [
+          "Identify the inner function u = 3x^2 + 2x and the outer function y = sin(u).",
+          "Differentiate the outer function: dy/du = cos(u).",
+          "Differentiate the inner function: du/dx = 6x + 2.",
+          "Apply the chain rule: dy/dx = cos(u) * (6x + 2) = (6x + 2) * cos(3x^2 + 2x)."
+        ]
+      },
+      {
+        "title": "Differentiating an Inverse Trigonometric Function",
+        "explanation": "Differentiate y = arctan(2x).",
+        "steps": [
+          "Use the derivative formula for arctan(u): dy/du = 1 / (1 + u^2).",
+          "Identify u = 2x, so du/dx = 2.",
+          "Apply the chain rule: dy/dx = (1 / (1 + (2x)^2)) * 2 = 2 / (1 + 4x^2)."
+        ]
+      },
+      {
+        "title": "Implicit Differentiation",
+        "explanation": "Given the equation x^2 + y^2 = 25, find dy/dx.",
+        "steps": [
+          "Differentiate both sides with respect to x: 2x + 2y * dy/dx = 0.",
+          "Solve for dy/dx: dy/dx = -x / y."
+        ]
+      },
+      {
+        "title": "Differentiating an Exponential Function",
+        "explanation": "Differentiate y = 5^x.",
+        "steps": [
+          "Use the formula for the derivative of a^x: dy/dx = a^x * ln(a).",
+          "Substitute a = 5: dy/dx = 5^x * ln(5)."
+        ]
+      },
+      {
+        "title": "Logarithmic Differentiation",
+        "explanation": "Differentiate y = x^x.",
+        "steps": [
+          "Take the natural logarithm of both sides: ln(y) = x * ln(x).",
+          "Differentiate both sides with respect to x: (1/y) * dy/dx = ln(x) + 1.",
+          "Solve for dy/dx: dy/dx = y * (ln(x) + 1) = x^x * (ln(x) + 1)."
+        ]
+      },
+      {
+        "title": "Differentiating Parametric Equations",
+        "explanation": "Given x = t^2 and y = t^3, find dy/dx.",
+        "steps": [
+          "Compute dx/dt = 2t and dy/dt = 3t^2.",
+          "Use the formula dy/dx = (dy/dt) / (dx/dt) = (3t^2) / (2t) = (3t) / 2.",
+          "Simplify: dy/dx = (3/2) * t."
+        ]
+      },
+      {
+        "title": "Finding Second Order Derivative",
+        "explanation": "Given y = x^3 + 2x^2 - 5x + 7, find d^2y/dx^2.",
+        "steps": [
+          "Find the first derivative: dy/dx = 3x^2 + 4x - 5.",
+          "Differentiate again to find the second derivative: d^2y/dx^2 = 6x + 4."
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Assuming continuity implies differentiability.",
+        "correction": "Continuity does not necessarily imply differentiability. For example, f(x) = |x| is continuous at x = 0 but not differentiable there."
+      },
+      {
+        "mistake": "Forgetting to apply the chain rule when differentiating composite functions.",
+        "correction": "Always identify the inner and outer functions and apply the chain rule to differentiate composite functions correctly."
+      },
+      {
+        "mistake": "Misapplying the derivative formulas for inverse trigonometric functions.",
+        "correction": "Remember the correct formulas and their domains. For example, d/dx [arcsin(x)] = 1 / sqrt(1 - x^2) is valid only for x in (-1, 1)."
+      },
+      {
+        "mistake": "Not treating y as a function of x during implicit differentiation.",
+        "correction": "When differentiating terms involving y, always apply the chain rule by multiplying by dy/dx."
+      },
+      {
+        "mistake": "Incorrectly differentiating exponential functions with base other than e.",
+        "correction": "For a^x, use the formula d/dx [a^x] = a^x * ln(a). For e^x, use d/dx [e^x] = e^x."
+      },
+      {
+        "mistake": "Forgetting to simplify logarithmic differentiation results.",
+        "correction": "After differentiating, always solve for dy/dx and simplify the expression to return to the original variable."
+      },
+      {
+        "mistake": "Dividing by zero when differentiating parametric forms.",
+        "correction": "Ensure that dx/dt ≠ 0 before applying the formula dy/dx = (dy/dt) / (dx/dt)."
+      }
+    ],
+    "exam_notes": [
+      "Always check the domain of the function before applying differentiation rules.",
+      "Remember that differentiability implies continuity, but continuity does not imply differentiability.",
+      "For inverse trigonometric functions, ensure the argument is within the valid domain.",
+      "When using logarithmic differentiation, ensure the function is positive in its domain.",
+      "For parametric differentiation, always verify that dx/dt is not zero.",
+      "Second order derivatives are useful for analyzing the concavity of functions and finding points of inflection."
+    ],
+    "quick_revision_points": [
+      "A function is continuous at a point if the limit equals the function value at that point.",
+      "Differentiability requires the existence of the derivative at a point.",
+      "The chain rule is essential for differentiating composite functions.",
+      "Derivatives of inverse trigonometric functions have specific formulas and domains.",
+      "Implicit differentiation involves differentiating both sides of an equation and solving for dy/dx.",
+      "Exponential and logarithmic functions have unique differentiation rules.",
+      "Logarithmic differentiation simplifies the differentiation of complex functions.",
+      "Parametric differentiation uses the chain rule to find dy/dx from x = f(t) and y = g(t).",
+      "Second order derivatives provide information about concavity and inflection points."
+    ],
+    "glossary": [
+      {
+        "term": "Continuity",
+        "meaning": "A function is continuous at a point if the limit of the function as x approaches the point equals the function's value at that point."
+      },
+      {
+        "term": "Differentiability",
+        "meaning": "A function is differentiable at a point if the derivative exists at that point, meaning the left-hand and right-hand limits of the difference quotient are equal."
+      },
+      {
+        "term": "Composite Function",
+        "meaning": "A function formed by combining two functions such that the output of one function becomes the input of the other."
+      },
+      {
+        "term": "Chain Rule",
+        "meaning": "A rule in calculus for differentiating composite functions, stating that the derivative of a composite function is the derivative of the outer function evaluated at the inner function times the derivative of the inner function."
+      },
+      {
+        "term": "Inverse Trigonometric Functions",
+        "meaning": "Functions that reverse the trigonometric functions, such as arcsin(x), arccos(x), arctan(x), with specific domains and ranges."
+      },
+      {
+        "term": "Implicit Differentiation",
+        "meaning": "A method to find the derivative of a function given implicitly by an equation involving both x and y, by differentiating both sides with respect to x and solving for dy/dx."
+      },
+      {
+        "term": "Exponential Function",
+        "meaning": "A function of the form f(x) = a^x, where a > 0 and a ≠ 1, characterized by a constant rate of growth."
+      },
+      {
+        "term": "Logarithmic Function",
+        "meaning": "A function of the form g(x) = log_a(x), where a > 0 and a ≠ 1, which is the inverse of the exponential function."
+      },
+      {
+        "term": "Logarithmic Differentiation",
+        "meaning": "A technique to differentiate functions by taking the natural logarithm of both sides, simplifying using logarithm properties, and then differentiating."
+      },
+      {
+        "term": "Parametric Form",
+        "meaning": "A way to define a function using a third variable (parameter) such that x = f(t) and y = g(t), allowing the description of curves that may not be functions in the traditional sense."
+      },
+      {
+        "term": "Second Order Derivative",
+        "meaning": "The derivative of the derivative of a function, which provides information about the concavity of the function."
+      }
+    ],
+    "final_summary": "This chapter covers the essential concepts of continuity and differentiability, which are foundational for calculus. It includes the definitions and properties of continuity and differentiability, methods to check these properties at points, and techniques to differentiate various types of functions such as composite functions, inverse trigonometric functions, implicit functions, exponential and logarithmic functions, and parametric forms. Additionally, it introduces logarithmic differentiation and second order derivatives. Understanding these concepts and methods is crucial for solving problems in calculus and applying them in further studies."
+  }
+}

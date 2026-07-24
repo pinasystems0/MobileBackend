@@ -1,0 +1,616 @@
+{
+  "metadata": {
+    "document_type": "Theoretical Question Answers",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 1,
+    "chapter_name": "Continuity and Differentiability",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "TQ1",
+      "topic": "Continuity",
+      "question": "Define continuity of a function at a point. What are the necessary conditions for a function to be continuous at a point?",
+      "marks": 1,
+      "answer": "A function f is said to be continuous at a point x = a if three conditions are met: (1) f(a) exists, (2) lim(x→a) f(x) exists, and (3) lim(x→a) f(x) = f(a).",
+      "explanation": "Continuity at a point requires the function to be defined at that point, the limit to exist as x approaches the point, and the limit value to equal the function value at that point.",
+      "rubric": {
+        "full_marks": "All three conditions of continuity are correctly stated.",
+        "partial_marks": "Two conditions are correctly stated."
+      }
+    },
+    {
+      "question_number": "TQ2",
+      "topic": "Differentiability",
+      "question": "What does it mean for a function to be differentiable at a point? How is differentiability related to continuity?",
+      "marks": 1,
+      "answer": "A function f is differentiable at x = a if the derivative f'(a) exists, i.e., lim(h→0) [f(a+h) - f(a)]/h exists. Differentiability implies continuity, but continuity does not necessarily imply differentiability.",
+      "explanation": "Differentiability requires the existence of a tangent line at the point, which ensures the function is smooth and continuous there. However, a continuous function may have sharp corners or cusps where it is not differentiable.",
+      "rubric": {
+        "full_marks": "Correct definition of differentiability and correct relationship with continuity.",
+        "partial_marks": "Correct definition but incomplete relationship."
+      }
+    },
+    {
+      "question_number": "TQ3",
+      "topic": "Chain Rule",
+      "question": "State the chain rule for differentiation. How is it used to find the derivative of a composite function?",
+      "marks": 1,
+      "answer": "The chain rule states that if y = f(g(x)), then dy/dx = f'(g(x)) * g'(x). It is used to differentiate composite functions by differentiating the outer function and multiplying by the derivative of the inner function.",
+      "explanation": "The chain rule is essential for differentiating functions composed of other functions. It breaks down the differentiation process into manageable parts.",
+      "rubric": {
+        "full_marks": "Correct statement of the chain rule and its application.",
+        "partial_marks": "Correct statement but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "TQ4",
+      "topic": "Derivative of Inverse Trigonometric Functions",
+      "question": "Write the derivative of the function f(x) = sin^(-1)(x). Explain the steps involved in deriving this formula.",
+      "marks": 1,
+      "answer": "The derivative of f(x) = sin^(-1)(x) is f'(x) = 1 / sqrt(1 - x^2). To derive this, let y = sin^(-1)(x), so x = sin(y). Differentiating both sides with respect to x gives 1 = cos(y) * dy/dx, and solving for dy/dx yields dy/dx = 1 / cos(y) = 1 / sqrt(1 - x^2).",
+      "explanation": "The derivative is derived using implicit differentiation and the Pythagorean identity. The domain of the function is restricted to ensure the derivative is real.",
+      "rubric": {
+        "full_marks": "Correct derivative formula and complete derivation steps.",
+        "partial_marks": "Correct formula but incomplete derivation."
+      }
+    },
+    {
+      "question_number": "TQ5",
+      "topic": "Derivative of Implicit Functions",
+      "question": "What is an implicit function? How do you find the derivative of an implicit function with respect to x?",
+      "marks": 1,
+      "answer": "An implicit function is defined by an equation involving x and y, such as F(x, y) = 0, where y is not explicitly solved in terms of x. To find dy/dx, differentiate both sides of the equation with respect to x, treating y as a function of x, and solve for dy/dx.",
+      "explanation": "Implicit differentiation is used when y cannot be easily isolated. It involves applying the chain rule to terms involving y.",
+      "rubric": {
+        "full_marks": "Correct definition and method for implicit differentiation.",
+        "partial_marks": "Correct definition but incomplete method."
+      }
+    },
+    {
+      "question_number": "TQ6",
+      "topic": "Exponential and Logarithmic Functions",
+      "question": "State the derivative of the exponential function f(x) = e^x. How is this derivative derived?",
+      "marks": 1,
+      "answer": "The derivative of f(x) = e^x is f'(x) = e^x. This is derived using the definition of the derivative: lim(h→0) [e^(x+h) - e^x]/h = e^x * lim(h→0) [e^h - 1]/h = e^x * 1 = e^x.",
+      "explanation": "The exponential function is unique because its derivative is itself. The proof relies on the limit definition of the derivative and the property that lim(h→0) [e^h - 1]/h = 1.",
+      "rubric": {
+        "full_marks": "Correct derivative and complete derivation.",
+        "partial_marks": "Correct derivative but incomplete derivation."
+      }
+    },
+    {
+      "question_number": "TQ7",
+      "topic": "Logarithmic Differentiation",
+      "question": "Explain the method of logarithmic differentiation. When is this method particularly useful?",
+      "marks": 1,
+      "answer": "Logarithmic differentiation involves taking the natural logarithm of both sides of an equation y = f(x), then differentiating implicitly with respect to x. This method is particularly useful for differentiating functions of the form y = [g(x)]^h(x) or products/quotients of multiple functions.",
+      "explanation": "Logarithmic differentiation simplifies the differentiation process by converting products into sums and exponents into multipliers, making it easier to apply the chain rule.",
+      "rubric": {
+        "full_marks": "Correct explanation and appropriate use case.",
+        "partial_marks": "Correct explanation but incomplete use case."
+      }
+    },
+    {
+      "question_number": "TQ8",
+      "topic": "Derivative of Parametric Forms",
+      "question": "How do you find the derivative dy/dx for a function defined parametrically by x = f(t) and y = g(t)?",
+      "marks": 1,
+      "answer": "For parametric equations x = f(t) and y = g(t), dy/dx = [dy/dt] / [dx/dt], provided dx/dt ≠ 0. This is derived using the chain rule: dy/dx = (dy/dt) * (dt/dx) = (dy/dt) / (dx/dt).",
+      "explanation": "Parametric differentiation allows finding the slope of the tangent line to a curve defined by parametric equations. The derivative is the ratio of the derivatives of y and x with respect to the parameter t.",
+      "rubric": {
+        "full_marks": "Correct formula and derivation.",
+        "partial_marks": "Correct formula but incomplete derivation."
+      }
+    },
+    {
+      "question_number": "TQ9",
+      "topic": "Second Order Derivatives",
+      "question": "What is a second order derivative? How is it denoted and computed?",
+      "marks": 1,
+      "answer": "The second order derivative is the derivative of the first derivative of a function. It is denoted as d^2y/dx^2 or f''(x). To compute it, first find the first derivative f'(x), then differentiate f'(x) with respect to x.",
+      "explanation": "Second order derivatives provide information about the concavity of a function and are used in applications such as acceleration in physics and the second derivative test in calculus.",
+      "rubric": {
+        "full_marks": "Correct definition, notation, and method of computation.",
+        "partial_marks": "Correct definition and notation but incomplete method."
+      }
+    },
+    {
+      "question_number": "TQ10",
+      "topic": "Continuity and Differentiability",
+      "question": "Can a function be continuous at a point but not differentiable there? Give an example to support your answer.",
+      "marks": 1,
+      "answer": "Yes, a function can be continuous at a point but not differentiable there. An example is f(x) = |x| at x = 0. The function is continuous at x = 0 because lim(x→0) |x| = 0 = f(0), but it is not differentiable at x = 0 because the left-hand and right-hand derivatives are not equal.",
+      "explanation": "Continuity does not guarantee differentiability. Functions with sharp corners or cusps are continuous but not differentiable at those points.",
+      "rubric": {
+        "full_marks": "Correct answer with a valid example and explanation.",
+        "partial_marks": "Correct answer with an example but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "TQ11",
+      "topic": "Continuity",
+      "question": "What is the difference between continuity at a point and continuity on an interval? Give an example of a function that is continuous on an interval but not at a point outside that interval.",
+      "marks": 2,
+      "answer": "A function f is continuous at a point c if lim(x->c) f(x) = f(c). It is continuous on an interval if it is continuous at every point in that interval. For example, f(x) = 1/x is continuous on (0, infinity) but not at x = 0.",
+      "explanation": "Continuity at a point requires the limit to exist and equal the function value at that point. Continuity on an interval extends this requirement to every point in the interval. The example shows a function discontinuous at a point outside its interval of continuity.",
+      "rubric": {
+        "full_marks": "Correct definition of continuity at a point and on an interval, and a valid example with explanation.",
+        "partial_marks": "Correct definitions but incomplete or incorrect example, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ12",
+      "topic": "Differentiability",
+      "question": "Prove that if a function is differentiable at a point, then it must be continuous at that point. Is the converse true? Justify your answer.",
+      "marks": 3,
+      "answer": "If f is differentiable at c, then lim(h->0) [f(c+h) - f(c)]/h exists. This implies lim(h->0) [f(c+h) - f(c)] = 0, so lim(x->c) f(x) = f(c), proving continuity. The converse is not true; for example, f(x) = |x| is continuous at 0 but not differentiable there.",
+      "explanation": "Differentiability implies the existence of the derivative, which requires the limit of the difference quotient to exist. This limit's existence forces the function to be continuous. The example of |x| shows continuity does not guarantee differentiability.",
+      "rubric": {
+        "full_marks": "Correct proof of differentiability implying continuity and a valid counterexample with explanation.",
+        "partial_marks": "Correct proof but missing or incorrect counterexample, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ13",
+      "topic": "Chain Rule",
+      "question": "State the chain rule for differentiation. Using the chain rule, find the derivative of f(x) = sin(3x^2 + 2x).",
+      "marks": 2,
+      "answer": "The chain rule states that if y = f(g(x)), then dy/dx = f'(g(x)) * g'(x). For f(x) = sin(3x^2 + 2x), f'(x) = cos(3x^2 + 2x) * (6x + 2).",
+      "explanation": "The chain rule is used to differentiate composite functions. The derivative of the outer function (sin) is multiplied by the derivative of the inner function (3x^2 + 2x).",
+      "rubric": {
+        "full_marks": "Correct statement of the chain rule and accurate derivative calculation.",
+        "partial_marks": "Correct chain rule statement but incorrect derivative, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ14",
+      "topic": "Derivative of Inverse Trigonometric Functions",
+      "question": "Derive the formula for the derivative of f(x) = cos^(-1)(x).",
+      "marks": 3,
+      "answer": "Let y = cos^(-1)(x), so x = cos(y). Differentiating both sides with respect to x, 1 = -sin(y) * dy/dx. Thus, dy/dx = -1/sin(y). Since sin(y) = sqrt(1 - x^2), dy/dx = -1/sqrt(1 - x^2).",
+      "explanation": "The derivative is derived using implicit differentiation and the Pythagorean identity. The negative sign arises from the derivative of cos(y).",
+      "rubric": {
+        "full_marks": "Correct derivation with all steps and final formula.",
+        "partial_marks": "Correct steps but missing or incorrect final formula, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ15",
+      "topic": "Derivative of Implicit Functions",
+      "question": "What is an implicit function? Find dy/dx for the implicit function x^2 + y^2 = 25.",
+      "marks": 2,
+      "answer": "An implicit function is defined by an equation involving x and y, not solved explicitly for y. For x^2 + y^2 = 25, differentiating both sides with respect to x gives 2x + 2y * dy/dx = 0, so dy/dx = -x/y.",
+      "explanation": "Implicit differentiation treats y as a function of x and applies the chain rule. The derivative is found by solving for dy/dx.",
+      "rubric": {
+        "full_marks": "Correct definition of implicit function and accurate derivative calculation.",
+        "partial_marks": "Correct definition but incorrect derivative, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ16",
+      "topic": "Exponential and Logarithmic Functions",
+      "question": "State the derivative of f(x) = a^x, where a > 0. Derive this formula using logarithmic differentiation.",
+      "marks": 3,
+      "answer": "The derivative of f(x) = a^x is f'(x) = a^x * ln(a). Derivation: Let y = a^x, so ln(y) = x * ln(a). Differentiating both sides, (1/y) * dy/dx = ln(a), so dy/dx = y * ln(a) = a^x * ln(a).",
+      "explanation": "Logarithmic differentiation simplifies the differentiation of exponential functions by taking the natural logarithm first. The derivative follows from implicit differentiation.",
+      "rubric": {
+        "full_marks": "Correct formula and accurate derivation with all steps.",
+        "partial_marks": "Correct formula but missing or incorrect derivation steps, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ17",
+      "topic": "Logarithmic Differentiation",
+      "question": "When is logarithmic differentiation particularly useful? Use logarithmic differentiation to find the derivative of f(x) = x^x.",
+      "marks": 2,
+      "answer": "Logarithmic differentiation is useful for functions of the form f(x) = g(x)^h(x) or products/quotients with variable exponents. For f(x) = x^x, ln(f(x)) = x * ln(x). Differentiating, (1/f(x)) * f'(x) = ln(x) + 1, so f'(x) = x^x * (ln(x) + 1).",
+      "explanation": "Logarithmic differentiation simplifies the differentiation of complex functions by converting products and exponents into sums and products, which are easier to differentiate.",
+      "rubric": {
+        "full_marks": "Correct identification of use cases and accurate derivative calculation.",
+        "partial_marks": "Correct use case but incorrect derivative, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ18",
+      "topic": "Derivative of Parametric Forms",
+      "question": "How do you find the derivative dy/dx for a function defined parametrically by x = t^2 and y = t^3? Compute dy/dx.",
+      "marks": 2,
+      "answer": "For parametric equations x = f(t) and y = g(t), dy/dx = (dy/dt) / (dx/dt). Here, dy/dt = 3t^2 and dx/dt = 2t, so dy/dx = (3t^2) / (2t) = (3/2) * t.",
+      "explanation": "The derivative dy/dx is found by dividing the derivative of y with respect to t by the derivative of x with respect to t. This method avoids eliminating the parameter t.",
+      "rubric": {
+        "full_marks": "Correct method and accurate derivative calculation.",
+        "partial_marks": "Correct method but incorrect derivative, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ19",
+      "topic": "Second Order Derivatives",
+      "question": "What is a second order derivative? Find the second order derivative of f(x) = x^3 + 2x^2 - 5x + 7.",
+      "marks": 2,
+      "answer": "The second order derivative is the derivative of the first derivative. For f(x) = x^3 + 2x^2 - 5x + 7, f'(x) = 3x^2 + 4x - 5, and f''(x) = 6x + 4.",
+      "explanation": "The second order derivative measures the rate of change of the first derivative. It is found by differentiating the first derivative again.",
+      "rubric": {
+        "full_marks": "Correct definition and accurate second order derivative calculation.",
+        "partial_marks": "Correct definition but incorrect derivative, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ20",
+      "topic": "Continuity and Differentiability",
+      "question": "Can a function be differentiable everywhere but not continuous everywhere? Justify your answer with an example.",
+      "marks": 2,
+      "answer": "No, a function cannot be differentiable everywhere without being continuous everywhere. Differentiability at a point requires continuity at that point. For example, f(x) = |x| is continuous everywhere but not differentiable at x = 0.",
+      "explanation": "Differentiability implies continuity, so a function differentiable everywhere must be continuous everywhere. The example shows a function continuous everywhere but not differentiable at a point.",
+      "rubric": {
+        "full_marks": "Correct answer with justification and a valid example.",
+        "partial_marks": "Correct answer but incomplete justification or no example, or vice versa."
+      }
+    },
+    {
+      "question_number": "TQ21",
+      "topic": "Continuity",
+      "question": "What is the definition of continuity of a function on an open interval (a, b)? How does this definition differ from continuity at a point?",
+      "marks": 2,
+      "answer": "A function f is continuous on an open interval (a, b) if it is continuous at every point in (a, b). This means for every c in (a, b), lim(x->c) f(x) = f(c). The definition differs from continuity at a point as it requires the condition to hold for all points in the interval, not just a single point.",
+      "explanation": "Continuity on an interval extends the concept of continuity at a point to all points within the interval. The key difference is the scope of the condition.",
+      "rubric": {
+        "full_marks": "Correct definition with clear distinction between point and interval continuity.",
+        "partial_marks": "Partial definition missing either the interval aspect or the point aspect."
+      }
+    },
+    {
+      "question_number": "TQ22",
+      "topic": "Differentiability",
+      "question": "State the relationship between differentiability and continuity. Is the converse true? Provide a justification for your answer.",
+      "marks": 2,
+      "answer": "If a function is differentiable at a point, then it must be continuous at that point. However, the converse is not true; a function can be continuous at a point but not differentiable there (e.g., f(x) = |x| at x = 0). Differentiability implies continuity because the existence of the derivative requires the function to be smooth at that point, which in turn ensures continuity.",
+      "explanation": "Differentiability is a stronger condition than continuity. The proof relies on the definition of the derivative and the limit properties.",
+      "rubric": {
+        "full_marks": "Correct statement of the relationship with justification and example.",
+        "partial_marks": "Correct statement but missing justification or example."
+      }
+    },
+    {
+      "question_number": "TQ23",
+      "topic": "Chain Rule",
+      "question": "Explain the chain rule for differentiation. Why is it essential for differentiating composite functions?",
+      "marks": 2,
+      "answer": "The chain rule states that if y = f(g(x)), then dy/dx = f'(g(x)) * g'(x). It is essential for differentiating composite functions because it allows us to break down the differentiation process into manageable parts, handling the outer and inner functions separately.",
+      "explanation": "The chain rule simplifies the differentiation of complex functions by treating them as compositions of simpler functions.",
+      "rubric": {
+        "full_marks": "Correct statement of the chain rule with explanation of its importance.",
+        "partial_marks": "Correct statement but missing explanation of importance."
+      }
+    },
+    {
+      "question_number": "TQ24",
+      "topic": "Derivative of Inverse Trigonometric Functions",
+      "question": "Derive the formula for the derivative of f(x) = tan^(-1)(x).",
+      "marks": 3,
+      "answer": "Let y = tan^(-1)(x). Then x = tan(y). Differentiating both sides with respect to x, we get 1 = sec^2(y) * dy/dx. Since sec^2(y) = 1 + tan^2(y) = 1 + x^2, we have dy/dx = 1 / (1 + x^2).",
+      "explanation": "The derivation uses implicit differentiation and the Pythagorean identity for trigonometric functions.",
+      "rubric": {
+        "full_marks": "Correct derivation with all steps clearly shown.",
+        "partial_marks": "Correct final formula but missing some steps or explanation."
+      }
+    },
+    {
+      "question_number": "TQ25",
+      "topic": "Derivative of Implicit Functions",
+      "question": "What is an implicit function? Provide an example and explain how to find its derivative with respect to x.",
+      "marks": 2,
+      "answer": "An implicit function is a function defined by an equation involving both x and y, where y is not explicitly solved for. For example, x^2 + y^2 = 1 defines y implicitly. To find dy/dx, differentiate both sides of the equation with respect to x, treating y as a function of x, and solve for dy/dx.",
+      "explanation": "Implicit differentiation is used when y cannot be easily isolated, allowing us to find the derivative directly from the equation.",
+      "rubric": {
+        "full_marks": "Correct definition, example, and explanation of the method.",
+        "partial_marks": "Correct definition and example but missing explanation of the method."
+      }
+    },
+    {
+      "question_number": "TQ26",
+      "topic": "Exponential and Logarithmic Functions",
+      "question": "State the derivative of the function f(x) = e^(kx), where k is a constant. Derive this formula using the definition of the derivative.",
+      "marks": 3,
+      "answer": "The derivative of f(x) = e^(kx) is f'(x) = k * e^(kx). Using the definition of the derivative, f'(x) = lim(h->0) [e^(k(x+h)) - e^(kx)] / h = e^(kx) * lim(h->0) [e^(kh) - 1] / h = e^(kx) * k.",
+      "explanation": "The derivation uses the limit definition of the derivative and properties of exponential functions.",
+      "rubric": {
+        "full_marks": "Correct formula and derivation with all steps clearly shown.",
+        "partial_marks": "Correct formula but missing some steps or explanation."
+      }
+    },
+    {
+      "question_number": "TQ27",
+      "topic": "Logarithmic Differentiation",
+      "question": "Differentiate the function f(x) = (sin x)^(cos x) using logarithmic differentiation.",
+      "marks": 2,
+      "answer": "Take natural logarithm on both sides: ln f(x) = cos x * ln(sin x). Differentiate implicitly: (1/f(x)) * f'(x) = -sin x * ln(sin x) + cos x * (cos x/sin x). Thus, f'(x) = (sin x)^(cos x) * [-sin x * ln(sin x) + cos x * cot x].",
+      "explanation": "Logarithmic differentiation simplifies the differentiation of functions where both the base and exponent are functions of x by converting the problem into a product of functions.",
+      "rubric": {
+        "full_marks": "Correct application of logarithmic differentiation with all steps shown.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "TQ28",
+      "topic": "Derivative of Parametric Forms",
+      "question": "How do you find the derivative dy/dx for a function defined parametrically by x = f(t) and y = g(t)? Provide the formula and explain its derivation.",
+      "marks": 3,
+      "answer": "The derivative dy/dx is given by (dy/dt) / (dx/dt). This is derived using the chain rule: dy/dx = (dy/dt) * (dt/dx) = (dy/dt) / (dx/dt).",
+      "explanation": "The formula is derived by treating y as a function of t and t as a function of x, then applying the chain rule.",
+      "rubric": {
+        "full_marks": "Correct formula and derivation with clear explanation.",
+        "partial_marks": "Correct formula but missing derivation or explanation."
+      }
+    },
+    {
+      "question_number": "TQ29",
+      "topic": "Second Order Derivatives",
+      "question": "Find the second order derivative of the function f(x) = x^2 * e^x.",
+      "marks": 2,
+      "answer": "First derivative: f'(x) = 2x * e^x + x^2 * e^x = e^x (x^2 + 2x). Second derivative: f''(x) = e^x (x^2 + 2x) + e^x (2x + 2) = e^x (x^2 + 4x + 2).",
+      "explanation": "The second order derivative is found by differentiating the first derivative, which involves applying the product rule twice.",
+      "rubric": {
+        "full_marks": "Correct first and second derivatives with all steps shown.",
+        "partial_marks": "Correct first derivative but error in second derivative."
+      }
+    },
+    {
+      "question_number": "TQ30",
+      "topic": "Continuity and Differentiability",
+      "question": "Prove that the function f(x) = x^(1/3) is continuous at x = 0 but not differentiable at x = 0.",
+      "marks": 3,
+      "answer": "Continuity: lim(x->0) x^(1/3) = 0 = f(0), so f is continuous at x = 0. Differentiability: The derivative f'(x) = (1/3)x^(-2/3) is undefined at x = 0, so f is not differentiable at x = 0.",
+      "explanation": "The function is continuous at x = 0 because the limit equals the function value. It is not differentiable there because the derivative does not exist (the slope is infinite).",
+      "rubric": {
+        "full_marks": "Correct proof for both continuity and differentiability with clear reasoning.",
+        "partial_marks": "Correct proof for continuity but missing or incorrect proof for differentiability."
+      }
+    },
+    {
+      "question_number": "TQ31",
+      "topic": "Continuity",
+      "question": "State the definition of continuity of a function on a closed interval [a, b]. How does this definition differ from continuity at a point?",
+      "marks": 1,
+      "answer": "A function f is continuous on a closed interval [a, b] if it is continuous at every point in the open interval (a, b), right continuous at x = a, and left continuous at x = b. This differs from continuity at a point where we only require the limit to exist and equal the function value at that single point.",
+      "explanation": "Continuity on a closed interval requires the function to satisfy additional conditions at the endpoints compared to continuity at a single point. At the endpoints, we only check one-sided limits.",
+      "rubric": {
+        "full_marks": "Correct definition mentioning continuity at all interior points and one-sided continuity at endpoints.",
+        "partial_marks": "Mentions continuity at interior points but misses one-sided continuity at endpoints."
+      }
+    },
+    {
+      "question_number": "TQ32",
+      "topic": "Differentiability",
+      "question": "Prove that if a function is differentiable at a point, then it must be continuous at that point.",
+      "marks": 2,
+      "answer": "Let f be differentiable at x = a. Then lim(h->0) [f(a+h) - f(a)]/h exists. Let this limit be L. Now, lim(h->0) [f(a+h) - f(a)] = lim(h->0) h * [f(a+h) - f(a)]/h = 0 * L = 0. Therefore, lim(x->a) f(x) = f(a), which means f is continuous at x = a.",
+      "explanation": "The proof uses the fact that differentiability implies the existence of the derivative, which in turn implies the limit of the difference quotient exists. This leads to the conclusion that the function value equals the limit at that point, satisfying continuity.",
+      "rubric": {
+        "full_marks": "Complete proof showing the relationship between differentiability and continuity.",
+        "partial_marks": "Partial proof missing key steps or logical flow."
+      }
+    },
+    {
+      "question_number": "TQ33",
+      "topic": "Chain Rule",
+      "question": "State the chain rule for differentiation. Why is it considered essential for differentiating composite functions?",
+      "marks": 1,
+      "answer": "The chain rule states that if y = f(u) and u = g(x) are differentiable functions, then dy/dx = dy/du * du/dx. It is essential because composite functions are common in calculus, and the chain rule provides a systematic way to differentiate them by breaking them into simpler parts.",
+      "explanation": "The chain rule allows us to handle nested functions by differentiating the outer function with respect to the inner function and multiplying by the derivative of the inner function with respect to the independent variable.",
+      "rubric": {
+        "full_marks": "Correct statement of the chain rule and explanation of its importance.",
+        "partial_marks": "Correct statement but incomplete or vague explanation."
+      }
+    },
+    {
+      "question_number": "TQ34",
+      "topic": "Derivative of Inverse Trigonometric Functions",
+      "question": "Derive the formula for the derivative of f(x) = sec^(-1)(x).",
+      "marks": 2,
+      "answer": "Let y = sec^(-1)(x). Then x = sec(y). Differentiating both sides with respect to x, we get 1 = sec(y)tan(y) dy/dx. Therefore, dy/dx = 1/(sec(y)tan(y)). Using the identity tan^2(y) = sec^2(y) - 1, we get dy/dx = 1/(x * sqrt(x^2 - 1)).",
+      "explanation": "The derivation uses implicit differentiation and trigonometric identities to express the derivative in terms of x.",
+      "rubric": {
+        "full_marks": "Complete derivation with correct use of identities and differentiation steps.",
+        "partial_marks": "Partial derivation missing key steps or identities."
+      }
+    },
+    {
+      "question_number": "TQ35",
+      "topic": "Derivative of Implicit Functions",
+      "question": "Find dy/dx for the implicit function x^3 + y^3 = 6xy.",
+      "marks": 2,
+      "answer": "Differentiate both sides with respect to x: 3x^2 + 3y^2 * dy/dx = 6y + 6x * dy/dx. Rearrange: dy/dx (3y^2 - 6x) = 6y - 3x^2. Thus, dy/dx = (6y - 3x^2)/(3y^2 - 6x) = (2y - x^2)/(y^2 - 2x).",
+      "explanation": "Implicit differentiation involves differentiating both sides of the equation and solving for dy/dx.",
+      "rubric": {
+        "full_marks": "Correct differentiation and rearrangement with all steps shown.",
+        "partial_marks": "Correct differentiation but error in rearrangement."
+      }
+    },
+    {
+      "question_number": "TQ36",
+      "topic": "Exponential and Logarithmic Functions",
+      "question": "State the derivative of the function f(x) = ln(x). Derive this formula using the definition of the derivative.",
+      "marks": 2,
+      "answer": "The derivative of f(x) = ln(x) is f'(x) = 1/x. Using the definition of the derivative, f'(x) = lim(h->0) [ln(x+h) - ln(x)]/h = lim(h->0) ln(1 + h/x)/h = lim(h->0) (1/x) * ln(1 + h/x)/(h/x) = (1/x) * lim(t->0) ln(1+t)/t = 1/x, where t = h/x.",
+      "explanation": "The derivation uses the limit definition of the derivative and properties of logarithms to simplify the expression.",
+      "rubric": {
+        "full_marks": "Correct statement of the derivative and complete derivation using the limit definition.",
+        "partial_marks": "Correct statement but incomplete or incorrect derivation."
+      }
+    },
+    {
+      "question_number": "TQ37",
+      "topic": "Logarithmic Differentiation",
+      "question": "Differentiate the function f(x) = x^(1/x) using logarithmic differentiation.",
+      "marks": 2,
+      "answer": "Take natural logarithm: ln f(x) = (1/x) * ln x. Differentiate implicitly: (1/f(x)) * f'(x) = (-1/x^2) * ln x + (1/x) * (1/x) = (1 - ln x)/x^2. Thus, f'(x) = x^(1/x) * (1 - ln x)/x^2.",
+      "explanation": "Logarithmic differentiation converts the problem into a simpler form by taking the logarithm of the function before differentiation.",
+      "rubric": {
+        "full_marks": "Correct application of logarithmic differentiation with all steps shown.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "TQ38",
+      "topic": "Derivative of Parametric Forms",
+      "question": "Given x = a cos^3 θ and y = a sin^3 θ, find dy/dx.",
+      "marks": 2,
+      "answer": "Compute dx/dθ = -3a cos^2 θ sin θ and dy/dθ = 3a sin^2 θ cos θ. Thus, dy/dx = (dy/dθ)/(dx/dθ) = (3a sin^2 θ cos θ)/(-3a cos^2 θ sin θ) = -tan θ.",
+      "explanation": "The derivative dy/dx for parametric equations is found by dividing the derivatives of y and x with respect to the parameter θ.",
+      "rubric": {
+        "full_marks": "Correct computation of dy/dx with all steps shown.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "TQ39",
+      "topic": "Second Order Derivatives",
+      "question": "Find the second order derivative of the function f(x) = tan^(-1)(x).",
+      "marks": 2,
+      "answer": "First derivative: f'(x) = 1/(1 + x^2). Second derivative: f''(x) = -2x/(1 + x^2)^2.",
+      "explanation": "The second order derivative is found by differentiating the first derivative, which involves applying the quotient rule.",
+      "rubric": {
+        "full_marks": "Correct first and second derivatives with all steps shown.",
+        "partial_marks": "Correct first derivative but error in second derivative."
+      }
+    },
+    {
+      "question_number": "TQ40",
+      "topic": "Continuity and Differentiability",
+      "question": "Show that the function f(x) = { x sin(1/x) for x ≠ 0, 0 for x = 0 } is continuous at x = 0 but not differentiable at x = 0.",
+      "marks": 2,
+      "answer": "Continuity: lim(x→0) x sin(1/x) = 0 = f(0), so f is continuous at x = 0. Differentiability: lim(h→0) [f(0+h) - f(0)]/h = lim(h→0) sin(1/h), which does not exist. Thus, f is not differentiable at x = 0.",
+      "explanation": "The proof demonstrates continuity by evaluating the limit and differentiability by showing the limit of the difference quotient does not exist.",
+      "rubric": {
+        "full_marks": "Complete proof for both continuity and differentiability.",
+        "partial_marks": "Correct proof for continuity but incomplete or incorrect proof for differentiability."
+      }
+    },
+    {
+      "question_number": "TQ41",
+      "topic": "Continuity",
+      "question": "State the definition of continuity of a function at a point. What are the three conditions that must be satisfied for a function to be continuous at a point?",
+      "marks": 1,
+      "answer": "A function f(x) is continuous at a point x = a if: (i) f(a) is defined, (ii) lim(x→a) f(x) exists, and (iii) lim(x→a) f(x) = f(a).",
+      "explanation": "Continuity at a point requires the function to be defined at that point, the limit to exist as x approaches the point, and the limit to equal the function value at that point.",
+      "rubric": {
+        "full_marks": "All three conditions are correctly stated.",
+        "partial_marks": "Two conditions are correctly stated."
+      }
+    },
+    {
+      "question_number": "TQ42",
+      "topic": "Differentiability",
+      "question": "Define differentiability of a function at a point. How is the derivative of a function at a point related to the tangent line at that point?",
+      "marks": 1,
+      "answer": "A function f(x) is differentiable at x = a if the limit lim(h→0) [f(a+h) - f(a)]/h exists. This limit is the derivative f'(a), which represents the slope of the tangent line to the curve y = f(x) at x = a.",
+      "explanation": "Differentiability implies the existence of a unique tangent line at the point, and the derivative is the slope of this tangent line.",
+      "rubric": {
+        "full_marks": "Both the definition and the relationship with the tangent line are correctly stated.",
+        "partial_marks": "Only one part is correctly stated."
+      }
+    },
+    {
+      "question_number": "TQ43",
+      "topic": "Chain Rule",
+      "question": "State the chain rule for differentiation. Why is the chain rule essential for differentiating composite functions?",
+      "marks": 1,
+      "answer": "The chain rule states that if y = f(g(x)), then dy/dx = f'(g(x)) * g'(x). The chain rule is essential because it allows us to differentiate composite functions by breaking them down into their constituent parts.",
+      "explanation": "The chain rule simplifies the differentiation of composite functions by applying the derivative to the outer function and then multiplying by the derivative of the inner function.",
+      "rubric": {
+        "full_marks": "Both the chain rule statement and its importance are correctly stated.",
+        "partial_marks": "Only one part is correctly stated."
+      }
+    },
+    {
+      "question_number": "TQ44",
+      "topic": "Derivative of Inverse Trigonometric Functions",
+      "question": "Derive the formula for the derivative of f(x) = cot^(-1)(x).",
+      "marks": 2,
+      "answer": "Let y = cot^(-1)(x). Then x = cot(y). Differentiating both sides with respect to x, we get 1 = -cosec^2(y) * dy/dx. Since cosec^2(y) = 1 + cot^2(y) = 1 + x^2, we have dy/dx = -1/(1 + x^2).",
+      "explanation": "The derivative is derived by expressing the inverse function in terms of the original trigonometric function, differentiating implicitly, and then substituting back to express the derivative in terms of x.",
+      "rubric": {
+        "full_marks": "The derivation is complete and correct.",
+        "partial_marks": "The derivation is partially correct but missing some steps."
+      }
+    },
+    {
+      "question_number": "TQ45",
+      "topic": "Derivative of Implicit Functions",
+      "question": "Find dy/dx for the implicit function x^2 y + y^3 = 2x.",
+      "marks": 1,
+      "answer": "Differentiate both sides with respect to x: 2x y + x^2 * dy/dx + 3y^2 * dy/dx = 2. Rearrange: dy/dx (x^2 + 3y^2) = 2 - 2x y. Thus, dy/dx = (2 - 2x y)/(x^2 + 3y^2).",
+      "explanation": "Implicit differentiation involves differentiating both sides of the equation and solving for dy/dx.",
+      "rubric": {
+        "full_marks": "Correct differentiation and rearrangement.",
+        "partial_marks": "Correct differentiation but error in rearrangement."
+      }
+    },
+    {
+      "question_number": "TQ46",
+      "topic": "Exponential and Logarithmic Functions",
+      "question": "State the derivative of the function f(x) = a^x, where a > 0. Derive this formula using logarithmic differentiation.",
+      "marks": 2,
+      "answer": "The derivative of f(x) = a^x is f'(x) = a^x * ln(a). To derive this, take the natural logarithm of both sides: ln(f(x)) = x * ln(a). Differentiating both sides with respect to x, we get f'(x)/f(x) = ln(a). Thus, f'(x) = f(x) * ln(a) = a^x * ln(a).",
+      "explanation": "Logarithmic differentiation simplifies the process by converting the exponential function into a product, making differentiation straightforward.",
+      "rubric": {
+        "full_marks": "The derivative and the derivation are complete and correct.",
+        "partial_marks": "The derivative is correct, but the derivation is incomplete."
+      }
+    },
+    {
+      "question_number": "TQ47",
+      "topic": "Logarithmic Differentiation",
+      "question": "Differentiate the function f(x) = (x^2 + 1)^(sin x) using logarithmic differentiation.",
+      "marks": 2,
+      "answer": "Take natural logarithm: ln f(x) = sin x * ln(x^2 + 1). Differentiate implicitly: (1/f(x)) * f'(x) = cos x * ln(x^2 + 1) + sin x * (2x)/(x^2 + 1). Thus, f'(x) = (x^2 + 1)^(sin x) * [cos x * ln(x^2 + 1) + (2x sin x)/(x^2 + 1)].",
+      "explanation": "Logarithmic differentiation simplifies the differentiation of functions where both the base and exponent are functions of x by converting the problem into a product of functions.",
+      "rubric": {
+        "full_marks": "Correct application of logarithmic differentiation with all steps shown.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "TQ48",
+      "topic": "Derivative of Parametric Forms",
+      "question": "Given x = a(t - sin t) and y = a(1 - cos t), find dy/dx.",
+      "marks": 2,
+      "answer": "Compute dx/dt = a(1 - cos t) and dy/dt = a sin t. Thus, dy/dx = (dy/dt)/(dx/dt) = (a sin t)/(a(1 - cos t)) = sin t/(1 - cos t).",
+      "explanation": "The derivative dy/dx for parametric equations is found by dividing the derivatives of y and x with respect to the parameter t.",
+      "rubric": {
+        "full_marks": "Correct computation of dy/dx with all steps shown.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "TQ49",
+      "topic": "Second Order Derivatives",
+      "question": "Find the second order derivative of the function f(x) = e^(2x) * sin(3x).",
+      "marks": 2,
+      "answer": "First derivative: f'(x) = 2e^(2x) * sin(3x) + 3e^(2x) * cos(3x) = e^(2x) (2 sin(3x) + 3 cos(3x)). Second derivative: f''(x) = 2e^(2x) (2 sin(3x) + 3 cos(3x)) + e^(2x) (6 cos(3x) - 9 sin(3x)) = e^(2x) (4 sin(3x) + 12 cos(3x) - 9 sin(3x)) = e^(2x) (12 cos(3x) - 5 sin(3x)).",
+      "explanation": "The second order derivative is found by differentiating the first derivative, which involves applying the product rule and chain rule.",
+      "rubric": {
+        "full_marks": "Correct first and second derivatives with all steps shown.",
+        "partial_marks": "Correct first derivative but error in second derivative."
+      }
+    },
+    {
+      "question_number": "TQ50",
+      "topic": "Continuity and Differentiability",
+      "question": "Prove that the function f(x) = { x^2 sin(1/x) for x ≠ 0, 0 for x = 0 } is continuous and differentiable at x = 0.",
+      "marks": 2,
+      "answer": "Continuity: lim(x→0) x^2 sin(1/x) = 0 = f(0), so f is continuous at x = 0. Differentiability: lim(h→0) [f(0+h) - f(0)]/h = lim(h→0) h sin(1/h) = 0. Thus, f is differentiable at x = 0 with f'(0) = 0.",
+      "explanation": "The proof demonstrates both continuity and differentiability by evaluating the appropriate limits.",
+      "rubric": {
+        "full_marks": "Complete proof for both continuity and differentiability.",
+        "partial_marks": "Correct proof for continuity but incomplete or incorrect proof for differentiability."
+      }
+    }
+  ]
+}

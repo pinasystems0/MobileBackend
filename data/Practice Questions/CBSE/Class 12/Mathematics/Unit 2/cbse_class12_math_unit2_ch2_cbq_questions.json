@@ -1,0 +1,816 @@
+{
+  "metadata": {
+    "document_type": "Competency-Based Questions",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 2,
+    "unit_name": "Algebra",
+    "chapter_number": 2,
+    "chapter_name": "Determinants",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "CQ1",
+      "question_type": "Case-based",
+      "competency": "Understanding",
+      "skill_tested": "Recall and computation",
+      "topic": "Determinant of a square matrix (up to 3x3)",
+      "marks": 3,
+      "question": "Given a 2x2 matrix A = [[a, b], [c, d]], where a=3, b=5, c=2, and d=4. Calculate the determinant of matrix A.",
+      "answer": "2",
+      "explanation": "The determinant of a 2x2 matrix [[a, b], [c, d]] is calculated as ad - bc. Substituting the given values: (3*4) - (5*2) = 12 - 10 = 2.",
+      "reasoning": "This question tests the basic computation of a determinant for a 2x2 matrix, which is a fundamental concept in the chapter.",
+      "rubric": {
+        "full_marks": "Correct calculation of determinant as 2.",
+        "partial_marks": "Correct formula but minor arithmetic error."
+      }
+    },
+    {
+      "question_number": "CQ2",
+      "question_type": "Application-based",
+      "competency": "Application",
+      "skill_tested": "Problem-solving",
+      "topic": "Applications in finding area of triangle",
+      "marks": 4,
+      "question": "Find the area of a triangle with vertices at (1, 2), (3, 4), and (5, 6) using determinants.",
+      "answer": "0",
+      "explanation": "The area of a triangle with vertices (x1,y1), (x2,y2), (x3,y3) is given by the absolute value of (1/2)*det([[x1,y1,1],[x2,y2,1],[x3,y3,1]]). Substituting the values: det([[1,2,1],[3,4,1],[5,6,1]]) = 1*(4*1 - 6*1) - 2*(3*1 - 5*1) + 1*(3*6 - 5*4) = 1*(-2) - 2*(-2) + 1*(-2) = -2 + 4 - 2 = 0. The area is |0/2| = 0.",
+      "reasoning": "This question applies the concept of determinants to find the area of a triangle, testing the student's ability to connect theory with practical applications.",
+      "rubric": {
+        "full_marks": "Correct calculation of area as 0, with proper explanation.",
+        "partial_marks": "Correct formula but minor calculation error."
+      }
+    },
+    {
+      "question_number": "CQ3",
+      "question_type": "Reasoning-based",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "If A is a 3×3 square matrix and det(A) = 5, what is det(2A)?\nA) 20\nB) 40\nC) 80\nD) 160",
+      "answer": "B) 40",
+      "explanation": "For a square matrix of order n, det(kA) = k^n det(A). Here n = 3 and k = 2, so det(2A) = 2^3 × 5 = 8 × 5 = 40.",
+      "reasoning": "The determinant scales by the cube of the scalar for a 3×3 matrix because each of the three rows is multiplied by 2.",
+      "rubric": {
+        "full_marks": "Correct option B with the correct property and calculation.",
+        "partial_marks": "Correct property but arithmetic error, or correct answer with incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ4",
+      "question_type": "Scenario-based",
+      "competency": "Application",
+      "skill_tested": "Problem-solving",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 4,
+      "question": "Given matrix A = [[1, 2], [3, 4]], find its adjoint and then use it to find the inverse of A.",
+      "answer": "A inverse = [[-2, 1], [1.5, -0.5]]",
+      "explanation": "The adjoint of A is [[4, -2], [-3, 1]]. The inverse of A is (1/det(A)) * adjoint(A). det(A) = (1*4) - (2*3) = -2. So, A inverse = (1/-2) * [[4, -2], [-3, 1]] = [[-2, 1], [1.5, -0.5]].",
+      "reasoning": "This question tests the student's ability to compute the adjoint and inverse of a matrix, applying the theoretical concepts.",
+      "rubric": {
+        "full_marks": "Correct adjoint and inverse with proper steps.",
+        "partial_marks": "Correct adjoint but minor error in inverse calculation."
+      }
+    },
+    {
+      "question_number": "CQ5",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Critical thinking",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 4,
+      "question": "For the system of equations 2x + 3y = 5 and 4x + 6y = 10, determine if the system is consistent or inconsistent. Justify your answer.",
+      "answer": "Consistent and dependent",
+      "explanation": "The second equation is a multiple of the first (2*(2x + 3y) = 4x + 6y = 10). This means the two equations represent the same line, so the system is consistent and dependent (infinitely many solutions).",
+      "reasoning": "This question tests the student's ability to analyze the consistency of a system of linear equations using determinants or other methods.",
+      "rubric": {
+        "full_marks": "Correct identification of consistency and justification.",
+        "partial_marks": "Correct identification but incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ6",
+      "question_type": "Assertion-Reason",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "Assertion: The minor of an element in a matrix is the determinant of the submatrix formed by deleting the row and column of that element. Reason: The cofactor of an element is the minor multiplied by (-1)^(i+j), where i and j are the row and column indices of the element. Are both the assertion and reason correct? If yes, is the reason the correct explanation for the assertion?",
+      "answer": "Both assertion and reason are correct, and the reason is the correct explanation for the assertion.",
+      "explanation": "The assertion correctly defines the minor of an element. The reason correctly defines the cofactor and explains how it relates to the minor. The reason is indeed the correct explanation for the assertion.",
+      "reasoning": "This question tests the student's understanding of minors and cofactors and their relationship.",
+      "rubric": {
+        "full_marks": "Correct identification of both assertion and reason as correct, with proper explanation.",
+        "partial_marks": "Correct identification but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ7",
+      "question_type": "Interpretation-style",
+      "competency": "Understanding",
+      "skill_tested": "Comprehension",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "Given that det(A) = 7 for a 3×3 matrix A, what is det(A^T)?\nA) 0\nB) 7\nC) -7\nD) 14",
+      "answer": "B) 7",
+      "explanation": "A fundamental property of determinants is that the determinant of a matrix equals the determinant of its transpose. Therefore, det(A^T) = det(A) = 7.",
+      "reasoning": "Transposing a matrix does not change its determinant.",
+      "rubric": {
+        "full_marks": "Correct option B with proper explanation.",
+        "partial_marks": "Correct answer but explanation is incomplete."
+      }
+    },
+    {
+      "question_number": "CQ8",
+      "question_type": "Application-based",
+      "competency": "Application",
+      "skill_tested": "Problem-solving",
+      "topic": "Solving system of linear equations using inverse",
+      "marks": 4,
+      "question": "Solve the system of equations x + 2y = 5 and 3x + 4y = 11 using the inverse of the coefficient matrix.",
+      "answer": "x = 1, y = 2",
+      "explanation": "The coefficient matrix A = [[1, 2], [3, 4]] has det(A) = -2. The inverse A inverse = (1/-2)*[[4, -2], [-3, 1]] = [[-2, 1], [1.5, -0.5]]. The system can be written as AX = B, where X = A inverse * B. B = [5, 11]. So, X = [[-2, 1], [1.5, -0.5]] * [5, 11] = [(-2*5 + 1*11), (1.5*5 - 0.5*11)] = [1, 2]. Thus, x = 1, y = 2.",
+      "reasoning": "This question tests the student's ability to apply the inverse of a matrix to solve a system of linear equations.",
+      "rubric": {
+        "full_marks": "Correct solution with proper steps.",
+        "partial_marks": "Correct inverse but minor error in multiplication."
+      }
+    },
+    {
+      "question_number": "CQ9",
+      "question_type": "Reasoning-based",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "If A and B are square matrices of the same order, is det(AB) always equal to det(A) × det(B)?\nA) Yes, always\nB) No, never\nC) Only if A and B are diagonal\nD) Only if A and B are symmetric",
+      "answer": "A) Yes, always",
+      "explanation": "Yes. For any two square matrices of the same order, det(AB) = det(A) × det(B). This is a standard property of determinants.",
+      "reasoning": "The determinant of a product is the product of the determinants for square matrices of the same order.",
+      "rubric": {
+        "full_marks": "Correct option A with valid justification.",
+        "partial_marks": "Correct answer but incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ10",
+      "question_type": "Scenario-based",
+      "competency": "Application",
+      "skill_tested": "Problem-solving",
+      "topic": "Applications in finding area of triangle",
+      "marks": 4,
+      "question": "A triangle has vertices at (0,0), (4,0), and (0,3). Find its area using determinants. What is the type of this triangle based on its sides?",
+      "answer": "Area = 6, Right-angled triangle",
+      "explanation": "The area is calculated using the determinant formula: (1/2)*det([[0,0,1],[4,0,1],[0,3,1]]) = (1/2)*(0*(0*1 - 3*1) - 0*(4*1 - 0*1) + 1*(4*3 - 0*0)) = (1/2)*(12) = 6. The sides are 3, 4, and 5 (hypotenuse), so it is a right-angled triangle.",
+      "reasoning": "This question tests the student's ability to apply determinants to find the area of a triangle and classify the triangle based on its sides.",
+      "rubric": {
+        "full_marks": "Correct area and classification with proper explanation.",
+        "partial_marks": "Correct area but incomplete classification."
+      }
+    },
+    {
+      "question_number": "CQ11",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Calculation of minors and cofactors",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "Given a 3×3 matrix A = [[1, 2, 3], [4, 5, 6], [7, 8, 9]], find the minor and cofactor of the element a₃₂ (third row, second column).",
+      "answer": "Minor = -6, Cofactor = 6",
+      "explanation": "The minor of a₃₂ is the determinant of the submatrix obtained by deleting the 3rd row and 2nd column: det([[1, 3], [4, 6]]) = (1×6 - 3×4) = -6. The cofactor is (-1)^(3+2) × minor = (-1)^5 × (-6) = 6.",
+      "reasoning": "Minor is calculated by removing the specified row and column, then computing the determinant of the remaining 2×2 matrix. Cofactor applies the sign based on the element's position.",
+      "rubric": {
+        "full_marks": "Correct calculation of both minor and cofactor with proper explanation.",
+        "partial_marks": "Correct minor but incorrect cofactor sign or vice versa. Minor calculation wrong but method correct."
+      }
+    },
+    {
+      "question_number": "CQ12",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of determinant properties to solve problems",
+      "topic": "Properties of determinants",
+      "marks": 4,
+      "question": "If det(A) = 8 for a 3×3 matrix A, find det(3A).\nA) 24\nB) 72\nC) 216\nD) 648",
+      "answer": "C) 216",
+      "explanation": "For an n×n matrix, det(kA) = k^n det(A). Here n = 3, so det(3A) = 3^3 × 8 = 27 × 8 = 216.",
+      "reasoning": "Since the matrix is 3×3, multiplying A by 3 multiplies each row by 3, so the determinant is multiplied by 3^3.",
+      "rubric": {
+        "full_marks": "Correct application of the property and correct calculation.",
+        "partial_marks": "Correct formula but minor calculation error."
+      }
+    },
+    {
+      "question_number": "CQ13",
+      "question_type": "Reasoning-based",
+      "competency": "Analytical Thinking",
+      "skill_tested": "Logical reasoning about determinant and inverse",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "If A is a 3×3 matrix and det(A) = 0, can A have an inverse?\nA) Yes, it can\nB) No, it cannot\nC) Only if A is symmetric\nD) Only if A is diagonal",
+      "answer": "B) No, it cannot",
+      "explanation": "A square matrix has an inverse only when its determinant is non-zero. Since det(A) = 0, A is not invertible.",
+      "reasoning": "Zero determinant implies the matrix is singular and therefore has no inverse.",
+      "rubric": {
+        "full_marks": "Correct option B with clear justification.",
+        "partial_marks": "Correct answer but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ14",
+      "question_type": "Scenario-based",
+      "competency": "Real-world Application",
+      "skill_tested": "Using determinants to find the area of a triangle",
+      "topic": "Applications in finding area of triangle",
+      "marks": 4,
+      "question": "Three points P(1, 2), Q(4, 6), and R(5, 3) form a triangle. Using determinants, find the area of triangle PQR and determine if the points are collinear.",
+      "answer": "Area = 7.5 square units, Points are not collinear.",
+      "explanation": "Area = 0.5 * |det([[1, 2, 1], [4, 6, 1], [5, 3, 1]])| = 0.5 * |(1*(6-3) - 2*(4-5) + 1*(12-30))| = 0.5 * |3 + 2 - 18| = 0.5 * 13 = 6.5. Since area is non-zero, points are not collinear.",
+      "reasoning": "The determinant method for area involves forming a matrix with the coordinates and computing its determinant. Non-zero area indicates non-collinearity.",
+      "rubric": {
+        "full_marks": "Correct calculation of area and correct conclusion about collinearity.",
+        "partial_marks": "Correct area but incorrect collinearity conclusion. Correct method but calculation error."
+      }
+    },
+    {
+      "question_number": "CQ15",
+      "question_type": "HOTS",
+      "competency": "Higher Order Thinking Skills",
+      "skill_tested": "Critical analysis of determinant properties",
+      "topic": "Properties of determinants",
+      "marks": 4,
+      "question": "If A and B are 3×3 matrices such that det(A) = 2 and det(B) = -3, find det(AB) and det(A^2B).\nA) det(AB) = -6, det(A^2B) = -12\nB) det(AB) = 6, det(A^2B) = 12\nC) det(AB) = -6, det(A^2B) = 12\nD) det(AB) = 6, det(A^2B) = -12",
+      "answer": "A) det(AB) = -6, det(A^2B) = -12",
+      "explanation": "Using det(AB) = det(A)det(B), we get det(AB) = 2 × (-3) = -6. Also, det(A^2B) = det(A^2)det(B) = (det(A))^2 × det(B) = 2^2 × (-3) = -12.",
+      "reasoning": "The multiplicative property of determinants and the power rule are used here.",
+      "rubric": {
+        "full_marks": "Correct application of properties with accurate calculations.",
+        "partial_marks": "Correct method but one calculation error."
+      }
+    },
+    {
+      "question_number": "CQ16",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluative Thinking",
+      "skill_tested": "Understanding adjoint and inverse relationship",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 4,
+      "question": "Assertion: For an invertible square matrix A, A^(-1) = (1/det(A)) adj(A).\nReason: The adjoint of a matrix is the transpose of its cofactor matrix.\nA) Both assertion and reason are correct, and the reason is the correct explanation for the assertion.\nB) Both assertion and reason are correct, but the reason is not the correct explanation for the assertion.\nC) Assertion is correct but reason is incorrect.\nD) Assertion is incorrect but reason is correct.",
+      "answer": "B) Both assertion and reason are correct, but the reason is not the correct explanation for the assertion.",
+      "explanation": "Both statements are true. However, the reason gives the definition of adjoint, not the direct explanation of why the inverse formula holds.",
+      "reasoning": "The inverse formula uses the adjoint, but the definition of adjoint alone does not prove the formula.",
+      "rubric": {
+        "full_marks": "Correct evaluation of both statements with proper relation between them.",
+        "partial_marks": "Correct answer but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ17",
+      "question_type": "Interpretation-style",
+      "competency": "Data Interpretation",
+      "skill_tested": "Reading and interpreting determinant-based results",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 3,
+      "question": "For the system of equations: 2x + 3y = 5 and 4x + 6y = 11, interpret the determinant of the coefficient matrix to determine if the system is consistent or inconsistent.",
+      "answer": "Inconsistent",
+      "explanation": "The coefficient matrix is [[2, 3], [4, 6]]. Its determinant is (2*6 - 3*4) = 0. Since the determinant is zero and the equations are not multiples of each other, the system is inconsistent.",
+      "reasoning": "A zero determinant indicates either no solution or infinitely many solutions. Here, the equations are parallel but not identical, so no solution exists.",
+      "rubric": {
+        "full_marks": "Correct interpretation with proper justification.",
+        "partial_marks": "Correct conclusion but incomplete reasoning. Correct determinant calculation but incorrect conclusion."
+      }
+    },
+    {
+      "question_number": "CQ18",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Solving linear equations using matrix inverse",
+      "topic": "Solving system of linear equations using inverse",
+      "marks": 4,
+      "question": "Solve the system of equations: x + y + z = 6, 2x + y + 3z = 14, and x - y + z = 2 using the inverse of the coefficient matrix.",
+      "answer": "x = 1, y = 2, z = 3",
+      "explanation": "Coefficient matrix A = [[1, 1, 1], [2, 1, 3], [1, -1, 1]]. det(A) = 1*(1*1 - 3*(-1)) - 1*(2*1 - 3*1) + 1*(2*(-1) - 1*1) = 4 + 1 - 3 = 2. adj(A) = [[4, -2, 2], [-1, 0, 1], [-3, 2, -1]]. A^(-1) = (1/2)*adj(A). Solution X = A^(-1)B = [1, 2, 3].",
+      "reasoning": "The system AX = B is solved by X = A^(-1)B, where A^(-1) is computed using the adjoint and determinant.",
+      "rubric": {
+        "full_marks": "Correct solution with accurate inverse calculation.",
+        "partial_marks": "Correct solution but incomplete steps. Correct inverse but incorrect final solution."
+      }
+    },
+    {
+      "question_number": "CQ19",
+      "question_type": "Reasoning-based",
+      "competency": "Analytical Thinking",
+      "skill_tested": "Logical deduction about matrix properties",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 3,
+      "question": "If A is a 2×2 matrix with det(A) = 5, can A be equal to its adjoint?\nA) Yes, always\nB) No, never\nC) Yes, only for some matrices\nD) Only if A is diagonal",
+      "answer": "C) Yes, only for some matrices",
+      "explanation": "Let A = [[a, b], [c, d]]. Then adj(A) = [[d, -b], [-c, a]]. If A = adj(A), then a = d, b = 0, and c = 0. So A must be of the form [[a, 0], [0, a]], and det(A) = a^2 = 5. Over real numbers, such matrices exist, for example [[√5, 0], [0, √5]].",
+      "reasoning": "Equality with the adjoint imposes special conditions, but it is possible for specific matrices.",
+      "rubric": {
+        "full_marks": "Correct option C with valid reasoning and example.",
+        "partial_marks": "Correct conclusion but incomplete reasoning or example."
+      }
+    },
+    {
+      "question_number": "CQ20",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Application of determinant properties in real scenarios",
+      "topic": "Applications in finding area of triangle",
+      "marks": 4,
+      "question": "A triangle has vertices at (2, 3), (5, 7), and (8, 4). Using determinants, find its area and determine if it is a right-angled triangle.",
+      "answer": "Area = 10.5 square units, Not a right-angled triangle.",
+      "explanation": "Area = 0.5 * |det([[2, 3, 1], [5, 7, 1], [8, 4, 1]])| = 0.5 * |2*(7-4) - 3*(5-8) + 1*(20-56)| = 0.5 * |6 + 9 - 36| = 0.5 * 21 = 10.5. To check if right-angled, compute slopes: m1 = (7-3)/(5-2) = 4/3, m2 = (4-7)/(8-5) = -1, m3 = (4-3)/(8-2) = 1/6. None of the products of slopes is -1, so not right-angled.",
+      "reasoning": "The determinant method gives the area. Checking for right angles involves verifying if the product of slopes of any two sides is -1.",
+      "rubric": {
+        "full_marks": "Correct area calculation and correct conclusion about the triangle type.",
+        "partial_marks": "Correct area but incomplete or incorrect triangle type conclusion. Correct method but calculation errors."
+      }
+    },
+    {
+      "question_number": "CQ21",
+      "question_type": "Case-based",
+      "competency": "Understanding and Calculation",
+      "skill_tested": "Computing determinant of a 3×3 matrix using expansion",
+      "topic": "Determinant of a square matrix (up to 3×3)",
+      "marks": 3,
+      "question": "Given matrix A = [[2, 3, 1], [0, 1, 2], [3, 2, 1]], calculate det(A) by expanding along the first row.\nA) 6\nB) 8\nC) 9\nD) 12",
+      "answer": "C) 9",
+      "explanation": "Expanding along the first row: det(A) = 2[(1)(1) - (2)(2)] - 3[(0)(1) - (2)(3)] + 1[(0)(2) - (1)(3)] = 2(-3) - 3(-6) + 1(-3) = -6 + 18 - 3 = 9.",
+      "reasoning": "This tests expansion by minors and cofactors. The computed determinant is 9.",
+      "rubric": {
+        "full_marks": "Correct calculation with proper expansion and final option C.",
+        "partial_marks": "Correct method but arithmetic mistake."
+      }
+    },
+    {
+      "question_number": "CQ22",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Using determinants to find area of a triangle",
+      "topic": "Applications in finding area of triangle",
+      "marks": 3,
+      "question": "Find the area of a triangle with vertices at (1, 4), (2, 6), and (5, 8) using determinants. Also, determine if the points are collinear.",
+      "answer": "Area = 1/2 |1(6-8) - 4(2-5) + 1(2*8 - 6*5)| = 1/2 |1*(-2) - 4*(-3) + 1*(-14)| = 1/2 |-2 + 12 - 14| = 1/2 |-4| = 2. Since area is not zero, points are not collinear.",
+      "explanation": "The area of a triangle with vertices (x1,y1), (x2,y2), (x3,y3) is given by 1/2 |x1(y2-y3) + x2(y3-y1) + x3(y1-y2)|. Collinearity is checked by verifying if the area is zero.",
+      "reasoning": "The formula is derived from the determinant of a matrix formed by the coordinates. The absolute value ensures positive area. Non-zero area confirms non-collinearity.",
+      "rubric": {
+        "full_marks": "Correct area calculation and correct conclusion about collinearity.",
+        "partial_marks": "Correct formula but minor calculation errors, or incomplete conclusion."
+      }
+    },
+    {
+      "question_number": "CQ23",
+      "question_type": "Reasoning-based",
+      "competency": "Analytical Thinking",
+      "skill_tested": "Understanding properties of determinants",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "If A is a 3×3 matrix and det(A) = 4, what is det(A^2)?\nA) 8\nB) 16\nC) 64\nD) 256",
+      "answer": "B) 16",
+      "explanation": "Since det(A^2) = det(A·A) = det(A)det(A) = 4 × 4 = 16.",
+      "reasoning": "Use the multiplicative property of determinants.",
+      "rubric": {
+        "full_marks": "Correct option B with valid property usage.",
+        "partial_marks": "Correct answer but incomplete reasoning."
+      }
+    },
+    {
+      "question_number": "CQ24",
+      "question_type": "Scenario-based",
+      "competency": "Application",
+      "skill_tested": "Finding adjoint and inverse of a matrix",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 4,
+      "question": "Given matrix B = [[1, 0, 2], [0, 1, 3], [2, 3, 1]], find its adjoint and then determine if B is invertible. If invertible, find B^(-1).",
+      "answer": "Cofactor matrix of B = [[-8, 6, -3], [6, -3, -2], [-3, -2, 1]]. Adjoint(B) = transpose of cofactor matrix = [[-8, 6, -3], [6, -3, -2], [-3, -2, 1]]. det(B) = 1*(-8) - 0*6 + 2*(-3) = -8 - 6 = -14 ≠ 0, so B is invertible. B^(-1) = (1/-14) * adjoint(B).",
+      "explanation": "The adjoint is the transpose of the cofactor matrix. A matrix is invertible if its determinant is non-zero. The inverse is given by (1/det(B)) * adjoint(B).",
+      "reasoning": "The cofactor for each element is calculated, then transposed to get the adjoint. The determinant is computed to check invertibility. The inverse formula is applied if det ≠ 0.",
+      "rubric": {
+        "full_marks": "Correct adjoint, correct determinant, correct conclusion about invertibility, and correct inverse calculation.",
+        "partial_marks": "Correct adjoint but minor errors in inverse calculation, or missing steps."
+      }
+    },
+    {
+      "question_number": "CQ25",
+      "question_type": "HOTS",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analyzing consistency of linear equations using determinants",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 4,
+      "question": "For the system of equations: x + 2y + 3z = 6, 2x + 4y + 6z = 12, and 3x + 6y + 9z = 18, use determinants to determine if the system is consistent or inconsistent. Explain your reasoning.",
+      "answer": "The coefficient matrix A = [[1,2,3],[2,4,6],[3,6,9]] has det(A) = 0. The augmented matrix has the same rank as A, so the system is consistent with infinitely many solutions.",
+      "explanation": "A system is consistent if the determinant of the coefficient matrix is non-zero (unique solution) or if the rank of the coefficient matrix equals the rank of the augmented matrix (infinitely many solutions). Here, det(A) = 0 and all equations are multiples, so rank(A) = rank(augmented) = 1.",
+      "reasoning": "The determinant being zero indicates either no solution or infinitely many solutions. Checking the augmented matrix confirms consistency.",
+      "rubric": {
+        "full_marks": "Correct determination of consistency, correct explanation using determinants and ranks.",
+        "partial_marks": "Correct determinant but incomplete explanation about consistency."
+      }
+    },
+    {
+      "question_number": "CQ26",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluation",
+      "skill_tested": "Understanding adjoint and inverse relationship",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 3,
+      "question": "Assertion: If A is a 2×2 matrix with det(A) = 1, then A^(-1) = adj(A).\nReason: For any invertible matrix A, A^(-1) = (1/det(A)) × adj(A).\nA) Both assertion and reason are correct, and the reason is the correct explanation for the assertion.\nB) Both assertion and reason are correct, but the reason is not the correct explanation for the assertion.\nC) Assertion is correct but reason is incorrect.\nD) Assertion is incorrect but reason is correct.",
+      "answer": "A) Both assertion and reason are correct, and the reason is the correct explanation for the assertion.",
+      "explanation": "If det(A) = 1, then the general formula gives A^(-1) = (1/1) adj(A) = adj(A).",
+      "reasoning": "The assertion is a direct special case of the general inverse formula.",
+      "rubric": {
+        "full_marks": "Correct evaluation and correct explanation.",
+        "partial_marks": "Correct answer but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ27",
+      "question_type": "Interpretation-style",
+      "competency": "Interpretation",
+      "skill_tested": "Interpreting determinant values in context of linear equations",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 3,
+      "question": "For the system of equations: 2x + y = 5 and 4x + 2y = 10, interpret the determinant of the coefficient matrix to determine the nature of the solution.",
+      "answer": "The coefficient matrix is [[2,1],[4,2]] with det = 2*2 - 1*4 = 0. Since det = 0 and the equations are multiples, the system has infinitely many solutions.",
+      "explanation": "A zero determinant indicates either no solution or infinitely many solutions. Here, the equations are proportional, so infinitely many solutions exist.",
+      "reasoning": "The determinant being zero means the matrix is singular. Checking the equations shows they are dependent, leading to infinitely many solutions.",
+      "rubric": {
+        "full_marks": "Correct interpretation of determinant, correct conclusion about solution type.",
+        "partial_marks": "Correct determinant but incomplete interpretation."
+      }
+    },
+    {
+      "question_number": "CQ28",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Solving linear equations using inverse of matrix",
+      "topic": "Solving system of linear equations using inverse",
+      "marks": 4,
+      "question": "Solve the system of equations: x + y = 3 and 2x - y = 0 using the inverse of the coefficient matrix.",
+      "answer": "Coefficient matrix A = [[1,1],[2,-1]], det(A) = -1 - 2 = -3. A^(-1) = (1/-3)*[[-1,-1],[-2,1]] = [[1/3,1/3],[2/3,-1/3]]. Solution: X = A^(-1)B = [[1/3,1/3],[2/3,-1/3]]*[[3],[0]] = [[1],[2]]. So x=1, y=2.",
+      "explanation": "The system AX = B is solved by X = A^(-1)B. The inverse is calculated using the adjoint and determinant, then multiplied by the constant matrix B.",
+      "reasoning": "The inverse exists since det(A) ≠ 0. The solution is obtained by matrix multiplication of the inverse with the constant vector.",
+      "rubric": {
+        "full_marks": "Correct inverse calculation, correct solution for x and y.",
+        "partial_marks": "Correct method but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "CQ29",
+      "question_type": "Reasoning-based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Understanding properties of minors and cofactors",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "If the minor of an element in a 3x3 matrix is zero, can the cofactor of that element be non-zero? Justify your answer.",
+      "answer": "No, the cofactor is the minor multiplied by (-1)^(i+j). If the minor is zero, the cofactor must also be zero regardless of the sign.",
+      "explanation": "The cofactor C_ij = (-1)^(i+j) * M_ij, where M_ij is the minor. If M_ij = 0, then C_ij = 0.",
+      "reasoning": "The cofactor is directly proportional to the minor. A zero minor implies a zero cofactor, irrespective of the position (i,j).",
+      "rubric": {
+        "full_marks": "Correct answer with clear justification.",
+        "partial_marks": "Correct answer but incomplete reasoning."
+      }
+    },
+    {
+      "question_number": "CQ30",
+      "question_type": "Case-based",
+      "competency": "Understanding and Calculation",
+      "skill_tested": "Computing minors and cofactors for a 3x3 matrix",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "Given matrix C = [[1, 0, 2], [3, 1, 4], [2, 0, 3]], find the minor and cofactor of the element c23 (second row, third column).",
+      "answer": "Minor M23 = det([[1,0],[2,0]]) = 1*0 - 0*2 = 0. Cofactor C23 = (-1)^(2+3) * M23 = (-1)^5 * 0 = 0.",
+      "explanation": "The minor is the determinant of the submatrix obtained by deleting the second row and third column. The cofactor is the minor multiplied by (-1)^(i+j).",
+      "reasoning": "The submatrix for M23 is [[1,0],[2,0]], whose determinant is zero. The cofactor calculation follows directly from the minor.",
+      "rubric": {
+        "full_marks": "Correct minor and cofactor values with correct steps.",
+        "partial_marks": "Correct minor but minor error in cofactor calculation."
+      }
+    },
+    {
+      "question_number": "CQ31",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Calculation and Application",
+      "topic": "Determinant of a square matrix (up to 3x3)",
+      "marks": 3,
+      "question": "A company's sales data for three products over three months is represented by matrix A = [[4, 5, 6], [7, 8, 9], [1, 2, 3]]. Calculate the determinant of matrix A to analyze the overall sales trend. What does the sign of the determinant indicate about the matrix?",
+      "answer": "det(A) = 0. The determinant being zero indicates that the matrix is singular and does not have an inverse.",
+      "explanation": "For a 3x3 matrix A = [[a, b, c], [d, e, f], [g, h, i]], the determinant is calculated as a(ei - fh) - b(di - fg) + c(dh - eg). Substituting the values from matrix A gives det(A) = 4(8*3 - 9*2) - 5(7*3 - 9*1) + 6(7*2 - 8*1) = 4(24 - 18) - 5(21 - 9) + 6(14 - 8) = 4*6 - 5*12 + 6*6 = 24 - 60 + 36 = 0. The zero determinant indicates the matrix is singular.",
+      "reasoning": "The calculation follows the standard formula for a 3x3 determinant. The result being zero is significant as it implies the matrix is not invertible, which is crucial for solving systems of equations involving this matrix.",
+      "rubric": {
+        "full_marks": "Correct calculation of determinant (0) and correct interpretation of the result.",
+        "partial_marks": "Correct calculation but incomplete or incorrect interpretation. Or correct interpretation but minor calculation errors."
+      }
+    },
+    {
+      "question_number": "CQ32",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of properties",
+      "topic": "Properties of determinants",
+      "marks": 4,
+      "question": "If A is a 3×3 matrix with det(A) = -2, find det(5A).\nA) -1250\nB) -250\nC) -50\nD) -10",
+      "answer": "B) -250",
+      "explanation": "For a 3×3 matrix, det(5A) = 5^3 det(A) = 125 × (-2) = -250.",
+      "reasoning": "Each row is multiplied by 5, so determinant is multiplied by 5^3.",
+      "rubric": {
+        "full_marks": "Correct option B with valid justification.",
+        "partial_marks": "Correct answer but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ33",
+      "question_type": "Reasoning-based",
+      "competency": "Analytical Thinking",
+      "skill_tested": "Logical Reasoning",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "In a 3×3 matrix, if the minor of an element aᵢⱼ is zero, can the cofactor of aᵢⱼ be non-zero? Explain with an example.",
+      "answer": "No, the cofactor cannot be non-zero if the minor is zero. The cofactor is the minor multiplied by (-1)^(i+j), so if the minor is zero, the cofactor must also be zero.",
+      "explanation": "The cofactor Cᵢⱼ of an element aᵢⱼ in a matrix is defined as Cᵢⱼ = (-1)^(i+j) × Mᵢⱼ, where Mᵢⱼ is the minor of aᵢⱼ. If Mᵢⱼ = 0, then Cᵢⱼ = 0 regardless of the sign factor (-1)^(i+j). For example, in matrix [[1, 2, 3], [4, 5, 6], [7, 8, 9]], the minor of a₁₁ (element 1) is det([[5,6],[8,9]]) = 45 - 48 = -3 (non-zero), and the cofactor is (-1)^(1+1) × (-3) = -3. If the minor were zero, the cofactor would also be zero.",
+      "reasoning": "This question tests the understanding of the relationship between minors and cofactors. The cofactor is directly proportional to the minor, so if the minor is zero, the cofactor must also be zero.",
+      "rubric": {
+        "full_marks": "Correct answer with clear explanation and example.",
+        "partial_marks": "Correct answer but incomplete explanation or no example. Or incorrect answer but logical reasoning attempt."
+      }
+    },
+    {
+      "question_number": "CQ34",
+      "question_type": "Scenario-based",
+      "competency": "Real-world Application",
+      "skill_tested": "Problem Solving and Interpretation",
+      "topic": "Applications in finding area of triangle",
+      "marks": 4,
+      "question": "A farmer has a triangular field with vertices at points A(0, 0), B(4, 0), and C(2, 6). Using determinants, calculate the area of the field. If the farmer wants to divide the field into two equal areas by a line parallel to the base AB, where should the dividing line be placed?",
+      "answer": "Area = 12 square units. The dividing line should be placed at y = 3 (half the height of the triangle).",
+      "explanation": "The area of the triangle with vertices (x1,y1), (x2,y2), (x3,y3) is given by (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. Substituting the points: (1/2)|0(0 - 6) + 4(6 - 0) + 2(0 - 0)| = (1/2)|24| = 12. To divide the area equally, the dividing line must be parallel to AB and at half the height (y = 3).",
+      "reasoning": "This question applies the determinant formula for the area of a triangle to a real-world scenario. The division of the area requires understanding that parallel lines maintain proportional heights.",
+      "rubric": {
+        "full_marks": "Correct calculation of area and correct placement of the dividing line.",
+        "partial_marks": "Correct area calculation but incorrect or incomplete placement of the dividing line. Or correct placement but minor calculation error."
+      }
+    },
+    {
+      "question_number": "CQ35",
+      "question_type": "HOTS",
+      "competency": "Higher Order Thinking Skills",
+      "skill_tested": "Critical Analysis and Justification",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 4,
+      "question": "Given a 2×2 matrix A = [[a, b], [c, d]], prove that if A is invertible, then A^(-1) = (1/det(A)) adj(A).\nA) The proof is valid and the inverse is unique.\nB) The proof is valid but the inverse is not unique.\nC) The proof is invalid but the inverse is unique.\nD) The proof is invalid and the inverse is not unique.",
+      "answer": "A) The proof is valid and the inverse is unique.",
+      "explanation": "For an invertible matrix, the formula A^(-1) = (1/det(A)) adj(A) holds, and a matrix can have only one inverse.",
+      "reasoning": "Uniqueness of inverse is a standard property of invertible matrices.",
+      "rubric": {
+        "full_marks": "Correct conclusion with proper justification.",
+        "partial_marks": "Correct answer but incomplete proof idea."
+      }
+    },
+    {
+      "question_number": "CQ36",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluative Thinking",
+      "skill_tested": "Logical Reasoning and Evaluation",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 3,
+      "question": "Assertion: For the system of equations 3x + 2y = 5 and 6x + 4y = 10, the determinant of the coefficient matrix is zero, indicating the system is either inconsistent or has infinitely many solutions. Reason: A zero determinant means the equations are linearly dependent. Are both the assertion and reason correct? If yes, is the reason the correct explanation for the assertion?",
+      "answer": "Both the assertion and reason are correct, and the reason is the correct explanation for the assertion.",
+      "explanation": "The coefficient matrix is [[3, 2], [6, 4]], and its determinant is 3*4 - 2*6 = 12 - 12 = 0. The reason is correct because linear dependence means one equation is a multiple of the other (6x + 4y = 2*(3x + 2y)), so the system has infinitely many solutions, not inconsistent.",
+      "reasoning": "This question tests understanding of the relationship between the determinant of the coefficient matrix and the nature of the solution of a system of linear equations.",
+      "rubric": {
+        "full_marks": "Correct evaluation of both assertion and reason, and correct explanation of their relationship.",
+        "partial_marks": "Correct evaluation but incomplete explanation of the relationship. Or correct explanation but incorrect evaluation of assertion or reason."
+      }
+    },
+    {
+      "question_number": "CQ37",
+      "question_type": "Interpretation-style",
+      "competency": "Data Interpretation",
+      "skill_tested": "Analysis and Inference",
+      "topic": "Solving system of linear equations using inverse",
+      "marks": 4,
+      "question": "Given the system of equations: 2x + y = 5 and x - 3y = -1. The coefficient matrix is A = [[2, 1], [1, -3]] with det(A) = -7. Use the inverse method to solve the system.\nA) x = 2, y = 1\nB) x = 1, y = 2\nC) x = 3, y = -1\nD) x = -1, y = 3",
+      "answer": "A) x = 2, y = 1",
+      "explanation": "A^(-1) = (1/(-7))[[-3, -1], [-1, 2]] = [[3/7, 1/7], [1/7, -2/7]]. Multiplying by [5, -1]^T gives [2, 1]^T.",
+      "reasoning": "Solve AX = B using X = A^(-1)B.",
+      "rubric": {
+        "full_marks": "Correct solution and inverse method.",
+        "partial_marks": "Correct solution but minor arithmetic error."
+      }
+    },
+    {
+      "question_number": "CQ38",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Calculation and Application",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 3,
+      "question": "A student is given a 2×2 matrix A = [[4, 7], [2, 6]] and asked to find its inverse using the adjoint method. The student calculates the adjoint as [[6, -7], [-2, 4]] and det(A) = 10. What is the inverse of A?\nA) [[0.6, -0.7], [-0.2, 0.4]]\nB) [[0.6, -0.2], [-0.7, 0.4]]\nC) [[0.4, -0.7], [-0.2, 0.6]]\nD) [[0.6, 0.7], [0.2, 0.4]]",
+      "answer": "A) [[0.6, -0.7], [-0.2, 0.4]]",
+      "explanation": "adj(A) = [[6, -7], [-2, 4]] and A^(-1) = (1/10)adj(A) = [[0.6, -0.7], [-0.2, 0.4]].",
+      "reasoning": "Use the inverse formula involving adjoint and determinant.",
+      "rubric": {
+        "full_marks": "Correct inverse and correct adjoint.",
+        "partial_marks": "Correct method but small arithmetic error."
+      }
+    },
+    {
+      "question_number": "CQ39",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of Properties",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 4,
+      "question": "For the system of equations: x + 2y + 3z = 6, 2x + 4y + 6z = 11, and 3x + 6y + 9z = 17, use determinants to determine if the system is consistent or inconsistent. Explain your reasoning.",
+      "answer": "The system is inconsistent. The determinant of the coefficient matrix is zero, and the constants do not satisfy the linear dependence of the equations.",
+      "explanation": "The coefficient matrix is [[1, 2, 3], [2, 4, 6], [3, 6, 9]], which has rank 1 (all rows are multiples of the first row). The determinant is zero. The constants [6, 11, 17] are not multiples of the first row's constants [6, 12, 18], so the system is inconsistent.",
+      "reasoning": "This question tests the understanding of the relationship between the determinant of the coefficient matrix, the rank of the matrix, and the consistency of the system of equations.",
+      "rubric": {
+        "full_marks": "Correct determination of inconsistency with clear explanation.",
+        "partial_marks": "Correct determination but incomplete explanation. Or correct explanation but minor error in determining inconsistency."
+      }
+    },
+    {
+      "question_number": "CQ40",
+      "question_type": "Reasoning-based",
+      "competency": "Analytical Thinking",
+      "skill_tested": "Logical Reasoning",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "If A and B are 2x2 matrices with det(A) = 3 and det(B) = -2, what is the value of det(AB)? Justify your answer using determinant properties. Can you generalize this result for n x n matrices? Choose the correct option:\nA) det(AB) = -6, and det(AB) = det(A) * det(B) for n x n matrices\nB) det(AB) = 6, and det(AB) = det(A) + det(B) for n x n matrices\nC) det(AB) = -6, and det(AB) = det(A) + det(B) for n x n matrices\nD) det(AB) = 6, and det(AB) = det(A) * det(B) for n x n matrices",
+      "answer": "A) det(AB) = -6, and det(AB) = det(A) * det(B) for n x n matrices",
+      "explanation": "For 2x2 matrices, det(AB) = det(A) * det(B) = 3 * (-2) = -6. This property holds for all square matrices of the same order, not just 2x2. The proof involves the multiplicative property of determinants and the definition of matrix multiplication.",
+      "reasoning": "This question tests the understanding of the multiplicative property of determinants and the ability to generalize from specific cases to a broader mathematical principle.",
+      "rubric": {
+        "full_marks": "Correct calculation and correct generalization with justification (A).",
+        "partial_marks": "Correct calculation but incomplete or incorrect generalization. Or correct generalization but minor calculation error."
+      }
+    },
+    {
+      "question_number": "CQ41",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Calculation of determinant and interpretation",
+      "topic": "Determinant of a square matrix (up to 3x3)",
+      "marks": 3,
+      "question": "A 3x3 matrix A represents the transformation of a geometric figure. The matrix is given as A = [[1, 2, 3], [0, 1, 4], [5, 6, 0]]. Calculate the determinant of matrix A. What does the sign of the determinant indicate about the transformation represented by matrix A?",
+      "answer": "-29",
+      "explanation": "The determinant is calculated by expanding along the first row: det(A) = 1*(1*0 - 4*6) - 2*(0*0 - 4*5) + 3*(0*6 - 1*5) = 1*(-24) - 2*(-20) + 3*(-5) = -24 + 40 - 15 = -29. The negative determinant indicates that the transformation involves a reflection in addition to scaling and rotation.",
+      "reasoning": "The determinant of a 3x3 matrix is computed using the rule of Sarrus or cofactor expansion. The sign of the determinant indicates the orientation of the transformation: positive for orientation-preserving and negative for orientation-reversing.",
+      "rubric": {
+        "full_marks": "Correct calculation of determinant (-29) and correct interpretation of the sign.",
+        "partial_marks": "Correct calculation but incorrect or missing interpretation (2 marks). Partial calculation with some errors (1 mark)."
+      }
+    },
+    {
+      "question_number": "CQ42",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Application of properties of determinants",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "Given a 3×3 matrix B where det(B) = 7, find det(2B).\nA) 56\nB) 14\nC) 28\nD) 112",
+      "answer": "A) 56",
+      "explanation": "det(2B) = 2^3 det(B) = 8 × 7 = 56.",
+      "reasoning": "For a 3×3 matrix, scaling by 2 scales the determinant by 2^3.",
+      "rubric": {
+        "full_marks": "Correct answer with valid property use.",
+        "partial_marks": "Correct answer but incomplete reasoning."
+      }
+    },
+    {
+      "question_number": "CQ43",
+      "question_type": "Reasoning-based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Understanding of minors and cofactors",
+      "topic": "Minors and cofactors",
+      "marks": 3,
+      "question": "In a 3x3 matrix, if the minor of an element a_ij is zero, can the cofactor of a_ij be non-zero? Provide an example to support your answer.",
+      "answer": "Yes, it is possible.",
+      "explanation": "The cofactor of a_ij is given by C_ij = (-1)^(i+j) * M_ij, where M_ij is the minor. If M_ij = 0, then C_ij = 0. Therefore, if the minor is zero, the cofactor must also be zero. The answer is no.",
+      "reasoning": "The cofactor is directly proportional to the minor, with the sign depending on the position. If the minor is zero, the cofactor cannot be non-zero.",
+      "rubric": {
+        "full_marks": "Correct answer (No) with correct reasoning and example (3 marks).",
+        "partial_marks": "Correct answer but missing or incorrect reasoning (2 marks). Incorrect answer but correct reasoning (1 mark)."
+      }
+    },
+    {
+      "question_number": "CQ44",
+      "question_type": "Scenario-based",
+      "competency": "Analysis",
+      "skill_tested": "Application of adjoint and inverse",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 4,
+      "question": "A student is given a 2x2 matrix A = [[3, 1], [2, 4]] and asked to find its inverse using the adjoint method. The student calculates the adjoint as [[4, -1], [-2, 3]] and det(A) = 10. Verify the student's calculations and find the inverse of A.\nA) A^(-1) = [[0.4, -0.1], [-0.2, 0.3]], calculations are correct\nB) A^(-1) = [[0.4, 0.1], [0.2, 0.3]], calculations are correct\nC) A^(-1) = [[0.4, -0.1], [-0.2, 0.3]], calculations have errors\nD) A^(-1) = [[0.3, -0.1], [-0.2, 0.4]], calculations are correct",
+      "answer": "A) A^(-1) = [[0.4, -0.1], [-0.2, 0.3]], calculations are correct",
+      "explanation": "adj(A) = [[4, -1], [-2, 3]] and det(A) = 10, so A^(-1) = (1/10)adj(A) = [[0.4, -0.1], [-0.2, 0.3]].",
+      "reasoning": "The student has used the correct adjoint method.",
+      "rubric": {
+        "full_marks": "Correct verification and inverse.",
+        "partial_marks": "Minor arithmetic error."
+      }
+    },
+    {
+      "question_number": "CQ45",
+      "question_type": "HOTS",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analysis of consistency in linear equations",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 4,
+      "question": "For the system of equations: x + y + z = 3, 2x + 3y + 4z = 9, and x + 2y + 3z = 6, determine if the system is consistent or inconsistent. Use determinants to justify your answer. If consistent, find the nature of the solution.",
+      "answer": "The system is consistent with infinitely many solutions.",
+      "explanation": "The determinant of the coefficient matrix A = [[1, 1, 1], [2, 3, 4], [1, 2, 3]] is det(A) = 1*(3*3 - 4*2) - 1*(2*3 - 4*1) + 1*(2*2 - 3*1) = 1*(9-8) - 1*(6-4) + 1*(4-3) = 1 - 2 + 1 = 0. Since det(A) = 0, the system is either inconsistent or has infinitely many solutions. Checking the augmented matrix, the system is consistent with infinitely many solutions.",
+      "reasoning": "A zero determinant indicates that the equations are linearly dependent. The system is consistent if the augmented matrix has the same rank as the coefficient matrix. Here, the rank is 2, so there are infinitely many solutions.",
+      "rubric": {
+        "full_marks": "Correct determination of consistency and nature of solution with correct determinant calculation (4 marks).",
+        "partial_marks": "Correct determinant but incorrect conclusion (3 marks). Partial calculation with some errors (2 marks). Significant errors in method (1 mark)."
+      }
+    },
+    {
+      "question_number": "CQ46",
+      "question_type": "Assertion-Reason",
+      "competency": "Evaluation",
+      "skill_tested": "Understanding of determinant properties",
+      "topic": "Properties of determinants",
+      "marks": 3,
+      "question": "Assertion: If A is a square matrix of order 3 and det(A) = 0, then A is not invertible. Reason: A matrix is invertible if and only if its determinant is non-zero.\nA) Both assertion and reason are correct, and the reason is the correct explanation for the assertion.\nB) Both assertion and reason are correct, but the reason is not the correct explanation for the assertion.\nC) Assertion is correct but reason is incorrect.\nD) Assertion is incorrect but reason is correct.",
+      "answer": "A) Both assertion and reason are correct, and the reason is the correct explanation for the assertion.",
+      "explanation": "A zero determinant means the matrix is singular and therefore not invertible.",
+      "reasoning": "This is the standard invertibility criterion.",
+      "rubric": {
+        "full_marks": "Correct evaluation and explanation.",
+        "partial_marks": "Correct answer but incomplete explanation."
+      }
+    },
+    {
+      "question_number": "CQ47",
+      "question_type": "Interpretation-style",
+      "competency": "Analysis",
+      "skill_tested": "Interpretation of determinant in linear equations",
+      "topic": "Consistency and inconsistency of linear equations",
+      "marks": 3,
+      "question": "For the system of equations: 3x + 2y = 5 and 6x + 4y = 11, interpret the determinant of the coefficient matrix to determine if the system is consistent or inconsistent. What does this imply about the lines represented by the equations?",
+      "answer": "The system is inconsistent. The lines are parallel and distinct.",
+      "explanation": "The coefficient matrix is A = [[3, 2], [6, 4]]. The determinant is det(A) = 3*4 - 2*6 = 12 - 12 = 0. Since det(A) = 0, the system is either inconsistent or has infinitely many solutions. The augmented matrix [[3, 2, 5], [6, 4, 11]] has rank 2, which is greater than the rank of A (1), so the system is inconsistent. The lines are parallel and distinct.",
+      "reasoning": "A zero determinant indicates that the equations are linearly dependent. The system is inconsistent if the augmented matrix has a higher rank than the coefficient matrix, implying parallel lines.",
+      "rubric": {
+        "full_marks": "Correct interpretation of inconsistency and explanation of lines (3 marks).",
+        "partial_marks": "Correct determinant but incorrect interpretation (2 marks). Partial calculation with some errors (1 mark)."
+      }
+    },
+    {
+      "question_number": "CQ48",
+      "question_type": "Application-based",
+      "competency": "Problem Solving",
+      "skill_tested": "Solving linear equations using inverse",
+      "topic": "Solving system of linear equations using inverse",
+      "marks": 4,
+      "question": "Solve the system of equations: 2x + y = 5 and x - y = 1 using the inverse of the coefficient matrix. Show all steps, including the calculation of the inverse.",
+      "answer": "x = 2, y = 1",
+      "explanation": "The coefficient matrix is A = [[2, 1], [1, -1]] with det(A) = 2*(-1) - 1*1 = -2 - 1 = -3. The adjoint of A is [[-1, -1], [-1, 2]], so A^(-1) = (1/-3) * [[-1, -1], [-1, 2]] = [[1/3, 1/3], [1/3, -2/3]]. The solution is X = A^(-1)B, where B = [[5], [1]]. Thus, X = [[1/3*5 + 1/3*1], [1/3*5 - 2/3*1]] = [[6/3], [3/3]] = [[2], [1]].",
+      "reasoning": "The inverse of a 2x2 matrix is calculated using the formula A^(-1) = (1/det(A)) * adj(A). The solution to AX = B is then X = A^(-1)B. The calculations are verified step-by-step.",
+      "rubric": {
+        "full_marks": "Correct calculation of inverse and solution (4 marks).",
+        "partial_marks": "Correct inverse but incorrect solution (3 marks). Partial calculation with some errors (2 marks). Significant errors in method (1 mark)."
+      }
+    },
+    {
+      "question_number": "CQ49",
+      "question_type": "Reasoning-based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Understanding of adjoint and inverse",
+      "topic": "Adjoint and inverse of square matrix",
+      "marks": 3,
+      "question": "If A is a 2×2 matrix with det(A) = 1, can A be equal to its adjoint?\nA) Yes, it is possible\nB) No, it is not possible\nC) Only if A is symmetric\nD) Only if A is diagonal",
+      "answer": "A) Yes, it is possible",
+      "explanation": "If A = [[1, 0], [0, 1]], then det(A) = 1 and adj(A) = A.",
+      "reasoning": "The identity matrix is an example where A equals its adjoint.",
+      "rubric": {
+        "full_marks": "Correct answer with example.",
+        "partial_marks": "Correct answer but no example."
+      }
+    },
+    {
+      "question_number": "CQ50",
+      "question_type": "Case-based",
+      "competency": "Conceptual Understanding",
+      "skill_tested": "Application of area using determinants",
+      "topic": "Applications in finding area of triangle",
+      "marks": 3,
+      "question": "A triangle has vertices at points P(1, 1), Q(4, 5), and R(6, 2). Using determinants, calculate the area of triangle PQR. What is the type of this triangle based on its sides?",
+      "answer": "Area = 9.5 square units. The triangle is scalene.",
+      "explanation": "The area of triangle PQR is given by (1/2) * |det([[1, 1, 1], [4, 5, 1], [6, 2, 1]])| = (1/2) * |1*(5*1 - 1*2) - 1*(4*1 - 1*6) + 1*(4*2 - 5*6)| = (1/2) * |3 - (-2) + (-22)| = (1/2) * |-17| = 8.5. The sides are PQ = sqrt((4-1)^2 + (5-1)^2) = 5, QR = sqrt((6-4)^2 + (2-5)^2) = sqrt(13), PR = sqrt((6-1)^2 + (2-1)^2) = sqrt(26). All sides are of different lengths, so the triangle is scalene.",
+      "reasoning": "The area of a triangle with vertices (x1,y1), (x2,y2), (x3,y3) is given by the absolute value of the determinant of the matrix formed by the coordinates divided by 2. The type of triangle is determined by comparing the lengths of its sides.",
+      "rubric": {
+        "full_marks": "Correct calculation of area (9.5) and correct classification as scalene (3 marks).",
+        "partial_marks": "Correct area but incorrect classification (2 marks). Partial calculation with some errors (1 mark)."
+      }
+    }
+  ]
+}

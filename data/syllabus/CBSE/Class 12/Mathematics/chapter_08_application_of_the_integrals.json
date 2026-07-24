@@ -1,0 +1,402 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 3,
+    "unit_name": "Calculus",
+    "chapter_number": 8,
+    "chapter_name": "Application of the Integrals",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "area-under-a-curve",
+      "title": "Area under a Curve"
+    },
+    {
+      "id": "area-between-two-curves",
+      "title": "Area between Two Curves"
+    },
+    {
+      "id": "standard-forms-of-curves",
+      "title": "Standard Forms of Curves"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Area under simple curves",
+      "Lines, circles, parabolas, ellipses in standard form"
+    ],
+    "learning_objectives": [
+      "Understand the concept of area under curves using definite integrals",
+      "Learn to compute areas bounded by lines, circles, parabolas, and ellipses",
+      "Apply integration techniques to find areas in standard coordinate geometry",
+      "Develop problem-solving skills for real-world applications involving area calculations"
+    ],
+    "key_concepts": [
+      {
+        "title": "Area under a Curve",
+        "explanation": "The area under a curve y=f(x) from x=a to x=b is given by the definite integral ∫[a to b] f(x) dx. This represents the signed area between the curve and the x-axis."
+      },
+      {
+        "title": "Area between Two Curves",
+        "explanation": "The area between two curves y=f(x) and y=g(x) from x=a to x=b is given by ∫[a to b] |f(x)-g(x)| dx, where f(x)≥g(x) in the interval [a,b]."
+      },
+      {
+        "title": "Standard Forms of Curves",
+        "explanation": "Lines, circles, parabolas, and ellipses have standard equations in coordinate geometry that can be used to compute areas using integration techniques."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Area under Simple Curves",
+        "content": "The area under a curve y=f(x) between x=a and x=b is calculated using the definite integral ∫[a to b] f(x) dx. This integral gives the net area between the curve and the x-axis, where areas above the x-axis are positive and areas below are negative. For practical area calculations, we take the absolute value of the integral or split the integral at points where the curve crosses the x-axis.",
+        "important_points": [
+          "The area under a curve is always non-negative",
+          "Split the integral at points where the curve intersects the x-axis",
+          "Use absolute value when computing total area between curve and x-axis",
+          "The definite integral gives signed area"
+        ]
+      },
+      {
+        "section_title": "Area Bounded by Lines",
+        "content": "Lines in standard form y=mx+c or ax+by+c=0 can be used to find areas between the line and the x-axis or y-axis. The area between a line and the x-axis from x=a to x=b is given by ∫[a to b] (mx+c) dx. For vertical lines x=a and x=b, the area is ∫[a to b] f(x) dx where f(x) is the function between these lines.",
+        "important_points": [
+          "Area between line and x-axis: ∫(mx+c)dx",
+          "Area between two parallel lines: difference of integrals",
+          "Area between intersecting lines: split into regions"
+        ]
+      },
+      {
+        "section_title": "Area of Circles",
+        "content": "The standard equation of a circle with center (h,k) and radius r is (x-h)² + (y-k)² = r². To find the area of a circle using integration, we typically solve for y and integrate from the leftmost to rightmost points. For a circle centered at origin, the area is 4∫[0 to r] √(r²-x²) dx = πr².",
+        "important_points": [
+          "Circle area formula: πr²",
+          "Integration method depends on circle position",
+          "Solve for y to set up integral",
+          "Use symmetry for simplification"
+        ]
+      },
+      {
+        "section_title": "Area of Parabolas",
+        "content": "A parabola in standard form y²=4ax opens rightward with vertex at origin. The area under a parabola y²=4ax from x=0 to x=a is ∫[0 to a] 2√(ax) dx = (4/3)a². For parabolas opening upward/downward (x²=4ay), the area is calculated similarly by solving for y.",
+        "important_points": [
+          "Standard form y²=4ax for right-opening parabola",
+          "Area under parabola: ∫2√(ax)dx",
+          "Use symmetry to simplify calculations",
+          "Check direction of opening before integration"
+        ]
+      },
+      {
+        "section_title": "Area of Ellipses",
+        "content": "The standard equation of an ellipse centered at origin is x²/a² + y²/b² = 1. The area of an ellipse is πab. Using integration, we can compute this as 4∫[0 to a] (b/a)√(a²-x²) dx. The integral represents the area of the upper half of the ellipse multiplied by 4 due to symmetry.",
+        "important_points": [
+          "Ellipse area formula: πab",
+          "Integration method similar to circle",
+          "Use symmetry about both axes",
+          "Solve for y to set up integral"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Area under a Curve",
+        "formula": "A = ∫[a to b] f(x) dx",
+        "meaning": "Computes the signed area between curve y=f(x) and x-axis from x=a to x=b",
+        "usage": "Used when finding area between a curve and x-axis"
+      },
+      {
+        "formula_name": "Area between Two Curves",
+        "formula": "A = ∫[a to b] |f(x) - g(x)| dx",
+        "meaning": "Computes the total area between two curves y=f(x) and y=g(x) from x=a to x=b",
+        "usage": "Used when finding area between two curves"
+      },
+      {
+        "formula_name": "Area of Circle",
+        "formula": "A = πr²",
+        "meaning": "Computes the area of a circle with radius r",
+        "usage": "Used for any circle regardless of position"
+      },
+      {
+        "formula_name": "Area under Parabola y²=4ax",
+        "formula": "A = ∫[0 to a] 2√(ax) dx = (4/3)a²",
+        "meaning": "Computes the area under the parabola y²=4ax from x=0 to x=a",
+        "usage": "Used for right-opening parabolas"
+      },
+      {
+        "formula_name": "Area of Ellipse",
+        "formula": "A = πab",
+        "meaning": "Computes the area of an ellipse with semi-major axis a and semi-minor axis b",
+        "usage": "Used for any ellipse centered at origin"
+      },
+      {
+        "formula_name": "Area between Line and x-axis",
+        "formula": "A = ∫[a to b] (mx+c) dx",
+        "meaning": "Computes the area between line y=mx+c and x-axis from x=a to x=b",
+        "usage": "Used for linear functions"
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Definite Integral",
+        "definition": "An integral with specified upper and lower limits, representing the signed area under a curve."
+      },
+      {
+        "term": "Signed Area",
+        "definition": "The area between a curve and the x-axis where areas above the axis are positive and areas below are negative."
+      },
+      {
+        "term": "Standard Form",
+        "definition": "The simplest equation form of a curve (line, circle, parabola, ellipse) that follows specific conventions for coefficients and constants."
+      },
+      {
+        "term": "Semi-major Axis",
+        "definition": "The longest radius of an ellipse, denoted as 'a' in standard form x²/a² + y²/b² = 1."
+      },
+      {
+        "term": "Semi-minor Axis",
+        "definition": "The shortest radius of an ellipse, denoted as 'b' in standard form x²/a² + y²/b² = 1."
+      },
+      {
+        "term": "Vertex of Parabola",
+        "definition": "The point where a parabola changes direction, located at the origin for standard forms y²=4ax or x²=4ay."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Linearity of Integration",
+        "statement": "∫[a to b] (k₁f(x) + k₂g(x)) dx = k₁∫[a to b] f(x) dx + k₂∫[a to b] g(x) dx for constants k₁, k₂",
+        "meaning": "Integration is a linear operation that distributes over addition and scalar multiplication"
+      },
+      {
+        "property_name": "Additivity of Integrals",
+        "statement": "∫[a to b] f(x) dx + ∫[b to c] f(x) dx = ∫[a to c] f(x) dx",
+        "meaning": "Integrals can be split at any point within the interval"
+      },
+      {
+        "property_name": "Symmetry in Area Calculation",
+        "statement": "For even functions f(x)=f(-x), ∫[-a to a] f(x) dx = 2∫[0 to a] f(x) dx; for odd functions f(-x)=-f(x), ∫[-a to a] f(x) dx = 0",
+        "meaning": "Symmetry can simplify area calculations significantly"
+      },
+      {
+        "property_name": "Area Bounded by Axes",
+        "statement": "For a curve y=f(x) in first quadrant, area bounded by curve, x-axis, and y-axis is ∫[0 to a] f(x) dx where f(a)=0",
+        "meaning": "Special case when curve intersects x-axis at x=a"
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Finding Area under a Curve",
+        "steps": [
+          "Identify the function y=f(x) and interval [a,b]",
+          "Determine if curve crosses x-axis in [a,b]",
+          "If yes, split integral at crossing points",
+          "Compute ∫[a to b] f(x) dx",
+          "Take absolute value if total area is needed"
+        ]
+      },
+      {
+        "method_name": "Finding Area between Two Curves",
+        "steps": [
+          "Identify both functions y=f(x) and y=g(x)",
+          "Determine which function is greater in [a,b]",
+          "Set up integral ∫[a to b] |f(x)-g(x)| dx",
+          "Compute the integral",
+          "Verify the result makes sense geometrically"
+        ]
+      },
+      {
+        "method_name": "Finding Area of Circle using Integration",
+        "steps": [
+          "Write circle equation in standard form",
+          "Solve for y to get upper and lower semicircles",
+          "Set up integral for upper semicircle: ∫√(r²-x²)dx",
+          "Multiply by 2 for full circle area",
+          "Use symmetry if circle is not centered at origin"
+        ]
+      },
+      {
+        "method_name": "Finding Area of Parabola using Integration",
+        "steps": [
+          "Write parabola equation in standard form",
+          "Solve for y to get the function",
+          "Determine limits of integration based on problem",
+          "Set up integral ∫2√(ax)dx for y²=4ax",
+          "Compute the integral and simplify"
+        ]
+      },
+      {
+        "method_name": "Finding Area of Ellipse using Integration",
+        "steps": [
+          "Write ellipse equation in standard form x²/a² + y²/b² = 1",
+          "Solve for y to get upper half: y=(b/a)√(a²-x²)",
+          "Set up integral for upper half: ∫(b/a)√(a²-x²)dx",
+          "Multiply by 4 for full ellipse area",
+          "Use symmetry about both axes"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Area under a straight line",
+        "explanation": "Find the area bounded by the line y=2x+3, x-axis, x=-1, and x=2.",
+        "steps": [
+          "Identify the function: f(x)=2x+3",
+          "Determine interval: [-1,2]",
+          "Check if line crosses x-axis: 2x+3=0 ⇒ x=-1.5",
+          "Since -1.5 is outside [-1,2], no splitting needed",
+          "Set up integral: A=∫[-1 to 2] (2x+3)dx",
+          "Compute integral: [x²+3x] from -1 to 2",
+          "Evaluate: (4+6)-(-1+(-3)) = 10-(-4) = 14",
+          "Area is 14 square units"
+        ]
+      },
+      {
+        "title": "Area between two curves",
+        "explanation": "Find the area between y=x² and y=x from x=0 to x=1.",
+        "steps": [
+          "Identify functions: f(x)=x², g(x)=x",
+          "Determine which is greater: x≥x² in [0,1]",
+          "Set up integral: A=∫[0 to 1] (x-x²)dx",
+          "Compute integral: [x²/2 - x³/3] from 0 to 1",
+          "Evaluate: (1/2 - 1/3) - (0-0) = 1/6",
+          "Area is 1/6 square units"
+        ]
+      },
+      {
+        "title": "Area of a circle",
+        "explanation": "Find the area of circle x²+y²=16 using integration.",
+        "steps": [
+          "Write equation: x²+y²=16",
+          "Solve for y: y=±√(16-x²)",
+          "Set up integral for upper semicircle: ∫[0 to 4] √(16-x²)dx",
+          "Use substitution x=4sinθ, dx=4cosθdθ",
+          "Integral becomes ∫[0 to π/2] 16cos²θ dθ = 8∫[0 to π/2] (1+cos2θ)dθ",
+          "Evaluate: 8[θ + (sin2θ)/2] from 0 to π/2 = 8(π/2) = 4π",
+          "Multiply by 2 for full circle: 8π",
+          "Area is 8π square units"
+        ]
+      },
+      {
+        "title": "Area of a parabola",
+        "explanation": "Find the area bounded by parabola y²=4x, x-axis, and x=4.",
+        "steps": [
+          "Write equation: y²=4x",
+          "Solve for y: y=±2√x",
+          "Set up integral: A=∫[0 to 4] 2√x dx",
+          "Compute integral: 2∫[0 to 4] x^(1/2)dx = 2[x^(3/2)/(3/2)] from 0 to 4",
+          "Evaluate: (4/3)(4^(3/2)) = (4/3)(8) = 32/3",
+          "Area is 32/3 square units"
+        ]
+      },
+      {
+        "title": "Area of an ellipse",
+        "explanation": "Find the area of ellipse x²/9 + y²/4 = 1 using integration.",
+        "steps": [
+          "Write equation: x²/9 + y²/4 = 1",
+          "Solve for y: y=±(2/3)√(9-x²)",
+          "Set up integral for upper half: ∫[0 to 3] (2/3)√(9-x²)dx",
+          "Use substitution x=3sinθ, dx=3cosθdθ",
+          "Integral becomes (2/3)∫[0 to π/2] 9cos²θ dθ = 6∫[0 to π/2] cos²θ dθ",
+          "Evaluate: 6[θ/2 + (sin2θ)/4] from 0 to π/2 = 6(π/4) = 3π/2",
+          "Multiply by 4 for full ellipse: 6π",
+          "Area is 6π square units"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Ignoring the sign of the area when curve is below x-axis",
+        "correction": "Take absolute value of the integral or split the integral at points where curve crosses x-axis"
+      },
+      {
+        "mistake": "Using wrong limits of integration",
+        "correction": "Carefully identify the correct interval [a,b] based on the problem statement and curve behavior"
+      },
+      {
+        "mistake": "Forgetting to multiply by 2 or 4 when using symmetry",
+        "correction": "Remember to account for all symmetric regions when using symmetry properties"
+      },
+      {
+        "mistake": "Incorrectly solving for y in circle/ellipse equations",
+        "correction": "Solve the equation properly for y, remembering both positive and negative roots"
+      },
+      {
+        "mistake": "Not checking which curve is above the other when finding area between curves",
+        "correction": "Always determine which function is greater in the interval before setting up the integral"
+      },
+      {
+        "mistake": "Using area formulas without verifying the standard form",
+        "correction": "Ensure the curve equation is in standard form before applying area formulas"
+      }
+    ],
+    "exam_notes": [
+      "Always check if the curve crosses the x-axis within the given interval",
+      "Remember to take absolute value when computing total area between curve and x-axis",
+      "Use symmetry properties to simplify calculations whenever possible",
+      "Verify your answer makes sense geometrically",
+      "Practice finding areas for different standard forms of curves",
+      "Pay attention to the direction of parabolas (upward/downward/leftward/rightward)",
+      "For circles and ellipses, solving for y is often the most straightforward method",
+      "When finding area between curves, always determine which function is greater in the interval"
+    ],
+    "quick_revision_points": [
+      "Area under curve: ∫f(x)dx from a to b",
+      "Area between curves: ∫|f(x)-g(x)|dx",
+      "Circle area: πr² (can be derived via integration)",
+      "Parabola y²=4ax: area under from 0 to a is (4/3)a²",
+      "Ellipse area: πab (can be derived via integration)",
+      "Line area: ∫(mx+c)dx",
+      "Always check for symmetry",
+      "Split integrals at curve crossings",
+      "Take absolute values for total area",
+      "Standard forms are crucial for correct setup"
+    ],
+    "glossary": [
+      {
+        "term": "Definite Integral",
+        "meaning": "An integral with specified upper and lower limits representing area under a curve."
+      },
+      {
+        "term": "Semi-circle",
+        "meaning": "Half of a circle, obtained by solving circle equation for y and taking positive root."
+      },
+      {
+        "term": "Standard Position",
+        "meaning": "When a curve is centered at origin with axes aligned to coordinate axes."
+      },
+      {
+        "term": "Symmetric Region",
+        "meaning": "A region that is identical on both sides of an axis, allowing simplification of area calculations."
+      },
+      {
+        "term": "Vertex",
+        "meaning": "The point where a parabola changes direction, located at origin for standard forms."
+      },
+      {
+        "term": "Semi-major Axis",
+        "meaning": "The longer radius of an ellipse, denoted 'a' in standard form."
+      },
+      {
+        "term": "Semi-minor Axis",
+        "meaning": "The shorter radius of an ellipse, denoted 'b' in standard form."
+      },
+      {
+        "term": "Signed Area",
+        "meaning": "Area that can be positive or negative depending on whether it's above or below the x-axis."
+      },
+      {
+        "term": "Total Area",
+        "meaning": "The absolute value of the signed area, always non-negative."
+      },
+      {
+        "term": "Integration Limits",
+        "meaning": "The values a and b that define the interval over which the integral is computed."
+      }
+    ],
+    "final_summary": "The chapter on Application of Integrals focuses on using definite integrals to compute areas bounded by various curves. It covers the fundamental concept of area under a curve using ∫f(x)dx, extending to areas between curves using ∫|f(x)-g(x)|dx. The chapter systematically covers standard forms of lines, circles, parabolas, and ellipses, showing how integration techniques can derive their area formulas. Key methods include setting up proper integrals by solving for y, determining correct limits, and using symmetry properties. The chapter emphasizes understanding the geometric interpretation of integrals and applying integration techniques to compute areas in coordinate geometry. Through worked examples, it demonstrates the step-by-step process of area calculation for different curve types, highlighting common pitfalls and exam strategies."
+  }
+}

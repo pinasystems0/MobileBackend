@@ -1,20 +1,11 @@
-# Backend Migration TODO
+# Backend Verification - Hotels & Lodging companyCode Fix
 
-## Centralized Notification Migration (Registration + Welcome)
+## Step 1: Add pre("save") auto-increment hook to HotelsLodgingProfile model
+- [x] Add Counter import to HotelsLodgingProfile.js ✅
+- [x] Add pre("save") hook identical to TravelAgencyProfile's pattern ✅
+- [x] Use counter id: "hotelsLodgingCompanyCode" ✅
+- [x] Remove `required: true` from companyCode to match Travel Agency ✅
 
-### Phase 1 - Registration migration (in progress)
-- [x] Implement/fix `backend/src/services/NotificationService.js` with `sendTemplate(templateCode, userId)`
-- [x] Migrate `backend/src/routes/registrationSuccessNotificationRoute.js` to call `NotificationService.sendTemplate("REGISTRATION_SUCCESS", userId)`
-- [x] Ensure required logs for registration flow match spec
-
-- [ ] Validate there are no remaining direct registration success FCM/local calls
-
-### Phase 2 - Welcome migration (pending approval)
-- [ ] Identify current Welcome notification trigger file(s)
-- [ ] Migrate Welcome to `await NotificationService.sendTemplate("WELCOME", userId)`
-- [ ] Add welcome idempotency (exactly once per login session)
-
-### Phase 3 - Cleanup / Final validation
-- [ ] Remove old registration/welcome notification helpers
-- [ ] Final validation for duplication + logging strings
+## Step 2: Remove companyCode from route handler
+- [x] Remove `companyCode: Date.now()` from hotelsLodgingRoutes.js ✅
 

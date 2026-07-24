@@ -1,0 +1,460 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 2,
+    "unit_name": "Algebra",
+    "chapter_number": 4,
+    "chapter_name": "Determinants",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "determinant-of-a-square-matrix",
+      "title": "Determinant of a Square Matrix"
+    },
+    {
+      "id": "minors-and-co-factors",
+      "title": "Minors and Co-factors"
+    },
+    {
+      "id": "applications-in-finding-area-of-triangle",
+      "title": "Applications in Finding Area of Triangle"
+    },
+    {
+      "id": "adjoint-and-inverse-of-a-square-matrix",
+      "title": "Adjoint and Inverse of a Square Matrix"
+    },
+    {
+      "id": "consistency-and-inconsistency-of-linear-equations",
+      "title": "Consistency and Inconsistency of Linear Equations"
+    },
+    {
+      "id": "solving-system-of-linear-equations-using-inverse",
+      "title": "Solving System of Linear Equations Using Inverse"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Determinant of square matrix (up to 3x3)",
+      "Minors and co-factors",
+      "Applications in finding area of triangle",
+      "Adjoint and inverse of square matrix",
+      "Consistency and inconsistency of linear equations",
+      "Solving system of linear equations using inverse"
+    ],
+    "learning_objectives": [
+      "Understand the concept and definition of determinants for square matrices of order up to 3x3",
+      "Learn to compute minors and co-factors of matrix elements",
+      "Apply determinants to find the area of a triangle",
+      "Understand the concept of adjoint and inverse of a square matrix",
+      "Analyze the consistency and inconsistency of a system of linear equations",
+      "Solve systems of linear equations using the inverse of a matrix"
+    ],
+    "key_concepts": [
+      {
+        "title": "Determinant of a Square Matrix",
+        "explanation": "The determinant is a scalar value that can be computed from the elements of a square matrix. It provides important information about the matrix, such as whether it is invertible or not. For a 1x1 matrix, the determinant is the single element itself. For a 2x2 matrix, it is calculated using the formula ad - bc. For a 3x3 matrix, it is calculated using the rule of Sarrus or Laplace expansion."
+      },
+      {
+        "title": "Minors and Co-factors",
+        "explanation": "The minor of an element in a matrix is the determinant of the submatrix formed by deleting the row and column of that element. The co-factor is the minor multiplied by (-1) raised to the power of the sum of the row and column indices of the element."
+      },
+      {
+        "title": "Applications in Finding Area of Triangle",
+        "explanation": "The area of a triangle formed by three points (x1,y1), (x2,y2), and (x3,y3) can be found using the determinant formula: Area = (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. This formula is derived from the concept of determinants and is useful in coordinate geometry."
+      },
+      {
+        "title": "Adjoint and Inverse of a Square Matrix",
+        "explanation": "The adjoint of a matrix is the transpose of the co-factor matrix. The inverse of a matrix A is given by A^(-1) = (1/det(A)) * adj(A), provided that det(A) is not zero. The inverse exists only if the determinant of the matrix is non-zero."
+      },
+      {
+        "title": "Consistency and Inconsistency of Linear Equations",
+        "explanation": "A system of linear equations is consistent if it has at least one solution, and inconsistent if it has no solution. The determinant of the coefficient matrix helps determine the consistency of the system. If the determinant is zero, the system may be either inconsistent or have infinitely many solutions."
+      },
+      {
+        "title": "Solving System of Linear Equations Using Inverse",
+        "explanation": "A system of linear equations can be represented in matrix form as AX = B, where A is the coefficient matrix, X is the column matrix of variables, and B is the column matrix of constants. If A is invertible, the solution is given by X = A^(-1)B."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Determinant of a Square Matrix",
+        "content": "A determinant is a scalar value that can be computed from the elements of a square matrix. It is denoted by |A| or det(A). The determinant provides crucial information about the matrix, such as whether it is invertible or not. For a 1x1 matrix [a], the determinant is simply a. For a 2x2 matrix [[a, b], [c, d]], the determinant is calculated as ad - bc. For a 3x3 matrix, the determinant can be calculated using the rule of Sarrus or the Laplace expansion method. The determinant is zero if and only if the matrix is singular (non-invertible).",
+        "important_points": [
+          "Determinant of a 1x1 matrix is the element itself",
+          "Determinant of a 2x2 matrix is ad - bc",
+          "Determinant of a 3x3 matrix can be calculated using Sarrus rule or Laplace expansion",
+          "A matrix is invertible if and only if its determinant is non-zero"
+        ]
+      },
+      {
+        "section_title": "Minors and Co-factors",
+        "content": "The minor of an element in a matrix is the determinant of the submatrix formed by deleting the row and column of that element. For example, in a 3x3 matrix, the minor of the element a11 is the determinant of the 2x2 matrix formed by deleting the first row and first column. The co-factor of an element is given by Cij = (-1)^(i+j) * Mij, where Mij is the minor of the element. Co-factors are used in the calculation of the adjoint and inverse of a matrix.",
+        "important_points": [
+          "Minor is the determinant of the submatrix obtained by deleting the row and column of the element",
+          "Co-factor is the minor multiplied by (-1) raised to the sum of the row and column indices",
+          "Co-factors are used in the calculation of the adjoint and inverse of a matrix"
+        ]
+      },
+      {
+        "section_title": "Applications in Finding Area of Triangle",
+        "content": "The area of a triangle formed by three points (x1,y1), (x2,y2), and (x3,y3) can be found using the determinant formula: Area = (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|. This formula is derived from the concept of determinants and is useful in coordinate geometry. The absolute value ensures that the area is always positive.",
+        "important_points": [
+          "Area of triangle formula uses the determinant of a 3x3 matrix formed by the coordinates",
+          "The formula is derived from the concept of determinants",
+          "The absolute value ensures the area is positive"
+        ]
+      },
+      {
+        "section_title": "Adjoint and Inverse of a Square Matrix",
+        "content": "The adjoint of a matrix is the transpose of the co-factor matrix. For a matrix A, the adjoint is denoted as adj(A). The inverse of a matrix A is given by A^(-1) = (1/det(A)) * adj(A), provided that det(A) is not zero. The inverse exists only if the determinant of the matrix is non-zero. The adjoint and inverse are used in solving systems of linear equations and in various applications of linear algebra.",
+        "important_points": [
+          "Adjoint is the transpose of the co-factor matrix",
+          "Inverse exists only if the determinant is non-zero",
+          "Inverse is given by A^(-1) = (1/det(A)) * adj(A)"
+        ]
+      },
+      {
+        "section_title": "Consistency and Inconsistency of Linear Equations",
+        "content": "A system of linear equations is consistent if it has at least one solution, and inconsistent if it has no solution. The determinant of the coefficient matrix helps determine the consistency of the system. If the determinant is zero, the system may be either inconsistent or have infinitely many solutions. If the determinant is non-zero, the system has a unique solution. The consistency of a system can also be checked using the rank of the matrix.",
+        "important_points": [
+          "Consistent system has at least one solution",
+          "Inconsistent system has no solution",
+          "Determinant zero implies either inconsistency or infinitely many solutions",
+          "Determinant non-zero implies unique solution"
+        ]
+      },
+      {
+        "section_title": "Solving System of Linear Equations Using Inverse",
+        "content": "A system of linear equations can be represented in matrix form as AX = B, where A is the coefficient matrix, X is the column matrix of variables, and B is the column matrix of constants. If A is invertible, the solution is given by X = A^(-1)B. This method is efficient for solving systems of linear equations when the inverse of the coefficient matrix is known. It is important to ensure that the matrix A is invertible (i.e., det(A) ≠ 0) before applying this method.",
+        "important_points": [
+          "System of equations can be written as AX = B",
+          "Solution is X = A^(-1)B if A is invertible",
+          "Matrix A must be invertible (det(A) ≠ 0) for this method"
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "Determinant of 2x2 Matrix",
+        "formula": "|A| = ad - bc",
+        "meaning": "The determinant of a 2x2 matrix [[a, b], [c, d]] is calculated as the product of the diagonal elements minus the product of the off-diagonal elements.",
+        "usage": "Used to find the determinant of a 2x2 matrix, which is essential for determining if the matrix is invertible and for calculating the inverse."
+      },
+      {
+        "formula_name": "Determinant of 3x3 Matrix (Rule of Sarrus)",
+        "formula": "|A| = a(ei − fh) − b(di − fg) + c(dh − eg)",
+        "meaning": "The determinant of a 3x3 matrix [[a, b, c], [d, e, f], [g, h, i]] is calculated using the rule of Sarrus, which involves multiplying the elements along the diagonals and subtracting the products of the elements along the anti-diagonals.",
+        "usage": "Used to find the determinant of a 3x3 matrix efficiently, which is essential for determining if the matrix is invertible and for calculating the inverse."
+      },
+      {
+        "formula_name": "Area of Triangle",
+        "formula": "Area = (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|",
+        "meaning": "The area of a triangle formed by three points (x1,y1), (x2,y2), and (x3,y3) is calculated using the determinant formula, which involves the coordinates of the points.",
+        "usage": "Used in coordinate geometry to find the area of a triangle given its vertices."
+      },
+      {
+        "formula_name": "Adjoint of a Matrix",
+        "formula": "adj(A) = transpose of co-factor matrix",
+        "meaning": "The adjoint of a matrix A is the transpose of the co-factor matrix of A. The co-factor matrix is formed by calculating the co-factors of each element in A.",
+        "usage": "Used to find the inverse of a matrix and in various applications of linear algebra."
+      },
+      {
+        "formula_name": "Inverse of a Matrix",
+        "formula": "A^(-1) = (1/det(A)) * adj(A)",
+        "meaning": "The inverse of a matrix A is given by the formula A^(-1) = (1/det(A)) * adj(A), provided that det(A) is not zero. The inverse exists only if the determinant of the matrix is non-zero.",
+        "usage": "Used to solve systems of linear equations and in various applications of linear algebra."
+      },
+      {
+        "formula_name": "Solution of Linear Equations Using Inverse",
+        "formula": "X = A^(-1)B",
+        "meaning": "The solution of a system of linear equations AX = B is given by X = A^(-1)B, provided that the matrix A is invertible (i.e., det(A) ≠ 0).",
+        "usage": "Used to solve systems of linear equations efficiently when the inverse of the coefficient matrix is known."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Determinant",
+        "definition": "A scalar value computed from the elements of a square matrix that provides important information about the matrix, such as whether it is invertible or not."
+      },
+      {
+        "term": "Minor",
+        "definition": "The determinant of the submatrix formed by deleting the row and column of a given element in a matrix."
+      },
+      {
+        "term": "Co-factor",
+        "definition": "The minor of an element multiplied by (-1) raised to the power of the sum of the row and column indices of the element."
+      },
+      {
+        "term": "Adjoint",
+        "definition": "The transpose of the co-factor matrix of a given matrix."
+      },
+      {
+        "term": "Inverse of a Matrix",
+        "definition": "A matrix A^(-1) such that AA^(-1) = A^(-1)A = I, where I is the identity matrix. The inverse exists only if the determinant of the matrix is non-zero."
+      },
+      {
+        "term": "Consistent System",
+        "definition": "A system of linear equations that has at least one solution."
+      },
+      {
+        "term": "Inconsistent System",
+        "definition": "A system of linear equations that has no solution."
+      },
+      {
+        "term": "Singular Matrix",
+        "definition": "A square matrix whose determinant is zero. Such a matrix is non-invertible."
+      },
+      {
+        "term": "Non-singular Matrix",
+        "definition": "A square matrix whose determinant is non-zero. Such a matrix is invertible."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Property 1: Linearity",
+        "statement": "The determinant is a linear function of each row (or column) when the other rows (or columns) are held fixed.",
+        "meaning": "This property implies that the determinant can be computed by expanding along any row or column, and the result will be the same."
+      },
+      {
+        "property_name": "Property 2: Effect of Row Operations",
+        "statement": "Swapping two rows (or columns) of a matrix changes the sign of the determinant. Multiplying a row (or column) by a scalar multiplies the determinant by that scalar. Adding a multiple of one row (or column) to another does not change the determinant.",
+        "meaning": "These properties are useful for simplifying the calculation of determinants and for understanding how row operations affect the determinant."
+      },
+      {
+        "property_name": "Property 3: Determinant of Product",
+        "statement": "For any two square matrices A and B of the same size, det(AB) = det(A) * det(B).",
+        "meaning": "This property shows that the determinant of the product of two matrices is equal to the product of their determinants."
+      },
+      {
+        "property_name": "Property 4: Determinant of Transpose",
+        "statement": "The determinant of a matrix is equal to the determinant of its transpose, i.e., det(A) = det(A^T).",
+        "meaning": "This property implies that the determinant is invariant under the transpose operation."
+      },
+      {
+        "property_name": "Property 5: Determinant of Triangular Matrix",
+        "statement": "The determinant of a triangular matrix (upper or lower) is the product of the diagonal elements.",
+        "meaning": "This property simplifies the calculation of determinants for triangular matrices."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Calculating Determinant of a 2x2 Matrix",
+        "steps": [
+          "Write the matrix in the form [[a, b], [c, d]]",
+          "Apply the formula |A| = ad - bc",
+          "Compute the value of the determinant"
+        ]
+      },
+      {
+        "method_name": "Calculating Determinant of a 3x3 Matrix (Rule of Sarrus)",
+        "steps": [
+          "Write the matrix in the form [[a, b, c], [d, e, f], [g, h, i]]",
+          "Repeat the first two columns to the right of the matrix",
+          "Calculate the sum of the products of the diagonals from the top left to the bottom right",
+          "Calculate the sum of the products of the diagonals from the top right to the bottom left",
+          "Subtract the second sum from the first sum to get the determinant"
+        ]
+      },
+      {
+        "method_name": "Calculating Determinant of a 3x3 Matrix (Laplace Expansion)",
+        "steps": [
+          "Choose a row or column to expand along",
+          "For each element in the chosen row or column, calculate the co-factor",
+          "Multiply each element by its co-factor and sum the results to get the determinant"
+        ]
+      },
+      {
+        "method_name": "Finding Minors and Co-factors",
+        "steps": [
+          "For each element in the matrix, delete the row and column of the element to form the submatrix",
+          "Calculate the determinant of the submatrix to get the minor",
+          "Multiply the minor by (-1) raised to the power of the sum of the row and column indices to get the co-factor"
+        ]
+      },
+      {
+        "method_name": "Finding Adjoint of a Matrix",
+        "steps": [
+          "Calculate the co-factor matrix of the given matrix",
+          "Take the transpose of the co-factor matrix to get the adjoint"
+        ]
+      },
+      {
+        "method_name": "Finding Inverse of a Matrix",
+        "steps": [
+          "Calculate the determinant of the matrix",
+          "If the determinant is zero, the matrix is non-invertible",
+          "Calculate the adjoint of the matrix",
+          "Divide the adjoint by the determinant to get the inverse"
+        ]
+      },
+      {
+        "method_name": "Checking Consistency of a System of Linear Equations",
+        "steps": [
+          "Write the system of equations in matrix form AX = B",
+          "Calculate the determinant of the coefficient matrix A",
+          "If det(A) ≠ 0, the system has a unique solution",
+          "If det(A) = 0, the system may be inconsistent or have infinitely many solutions"
+        ]
+      },
+      {
+        "method_name": "Solving System of Linear Equations Using Inverse",
+        "steps": [
+          "Write the system of equations in matrix form AX = B",
+          "Calculate the inverse of the coefficient matrix A",
+          "Multiply the inverse by the constant matrix B to get the solution X = A^(-1)B"
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Example 1: Calculating Determinant of a 2x2 Matrix",
+        "explanation": "Consider the matrix A = [[3, 2], [1, 4]]. To find the determinant of A, we use the formula |A| = ad - bc, where a = 3, b = 2, c = 1, and d = 4.",
+        "steps": [
+          "Write the matrix in the form [[3, 2], [1, 4]]",
+          "Apply the formula |A| = (3)(4) - (2)(1)",
+          "Compute the value: |A| = 12 - 2 = 10"
+        ]
+      },
+      {
+        "title": "Example 2: Calculating Determinant of a 3x3 Matrix (Rule of Sarrus)",
+        "explanation": "Consider the matrix A = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]. To find the determinant of A using the rule of Sarrus, we repeat the first two columns to the right of the matrix and calculate the sum of the products of the diagonals.",
+        "steps": [
+          "Write the matrix and repeat the first two columns: [[1, 2, 3, 1, 2], [4, 5, 6, 4, 5], [7, 8, 9, 7, 8]]",
+          "Calculate the sum of the products of the diagonals from the top left to the bottom right: (1*5*9) + (2*6*7) + (3*4*8) = 45 + 84 + 96 = 225",
+          "Calculate the sum of the products of the diagonals from the top right to the bottom left: (3*5*7) + (2*4*9) + (1*6*8) = 105 + 72 + 48 = 225",
+          "Subtract the second sum from the first sum: |A| = 225 - 225 = 0"
+        ]
+      },
+      {
+        "title": "Example 3: Finding Area of Triangle Using Determinant",
+        "explanation": "Consider the points A(1, 2), B(3, 4), and C(5, 6). To find the area of the triangle formed by these points, we use the determinant formula for the area of a triangle.",
+        "steps": [
+          "Write the coordinates of the points: A(1, 2), B(3, 4), C(5, 6)",
+          "Apply the formula: Area = (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|",
+          "Substitute the values: Area = (1/2)|1(4 - 6) + 3(6 - 2) + 5(2 - 4)|",
+          "Compute the value: Area = (1/2)|1(-2) + 3(4) + 5(-2)| = (1/2)|-2 + 12 - 10| = (1/2)|0| = 0"
+        ]
+      },
+      {
+        "title": "Example 4: Finding Adjoint and Inverse of a Matrix",
+        "explanation": "Consider the matrix A = [[1, 2], [3, 4]]. To find the adjoint and inverse of A, we first calculate the co-factors and then the adjoint.",
+        "steps": [
+          "Calculate the co-factors: C11 = 4, C12 = -3, C21 = -2, C22 = 1",
+          "Form the co-factor matrix: [[4, -3], [-2, 1]",
+          "Take the transpose to get the adjoint: adj(A) = [[4, -2], [-3, 1]",
+          "Calculate the determinant: |A| = (1)(4) - (2)(3) = 4 - 6 = -2",
+          "Calculate the inverse: A^(-1) = (1/-2) * [[4, -2], [-3, 1]] = [[-2, 1], [1.5, -0.5]"
+        ]
+      },
+      {
+        "title": "Example 5: Solving System of Linear Equations Using Inverse",
+        "explanation": "Consider the system of equations: 2x + 3y = 5 and 4x + 5y = 6. To solve this system using the inverse of the coefficient matrix, we first write the system in matrix form and then find the inverse of the coefficient matrix.",
+        "steps": [
+          "Write the system in matrix form: [[2, 3], [4, 5]] * [[x], [y]] = [[5], [6]]",
+          "Calculate the determinant of the coefficient matrix: |A| = (2)(5) - (3)(4) = 10 - 12 = -2",
+          "Calculate the adjoint of the coefficient matrix: adj(A) = [[5, -3], [-4, 2]",
+          "Calculate the inverse: A^(-1) = (1/-2) * [[5, -3], [-4, 2]] = [[-2.5, 1.5], [2, -1]",
+          "Multiply the inverse by the constant matrix to get the solution: [[x], [y]] = [[-2.5, 1.5], [2, -1]] * [[5], [6]] = [[-12.5 + 9], [10 - 6]] = [[-3.5], [4]]"
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Confusing the formula for the determinant of a 2x2 matrix",
+        "correction": "The correct formula for the determinant of a 2x2 matrix [[a, b], [c, d]] is ad - bc. Ensure that you multiply the diagonal elements correctly and subtract the product of the off-diagonal elements."
+      },
+      {
+        "mistake": "Incorrectly calculating minors and co-factors",
+        "correction": "When calculating minors, ensure that you delete the correct row and column for each element. When calculating co-factors, remember to multiply the minor by (-1) raised to the power of the sum of the row and column indices."
+      },
+      {
+        "mistake": "Forgetting to take the absolute value when calculating the area of a triangle",
+        "correction": "The formula for the area of a triangle using determinants includes an absolute value to ensure that the area is always positive. Do not forget to take the absolute value of the determinant."
+      },
+      {
+        "mistake": "Assuming that a matrix is invertible without checking its determinant",
+        "correction": "A matrix is invertible only if its determinant is non-zero. Always calculate the determinant before attempting to find the inverse of a matrix."
+      },
+      {
+        "mistake": "Incorrectly applying the formula for the inverse of a matrix",
+        "correction": "The inverse of a matrix A is given by A^(-1) = (1/det(A)) * adj(A). Ensure that you divide the adjoint by the determinant and not the other way around."
+      },
+      {
+        "mistake": "Assuming that a system of linear equations is consistent without checking the determinant",
+        "correction": "A system of linear equations is consistent if it has at least one solution. If the determinant of the coefficient matrix is zero, the system may be inconsistent or have infinitely many solutions. Always check the determinant to determine consistency."
+      }
+    ],
+    "exam_notes": [
+      "Determinant of a matrix is zero if and only if the matrix is singular (non-invertible)",
+      "The adjoint of a matrix is the transpose of the co-factor matrix",
+      "The inverse of a matrix exists only if the determinant is non-zero",
+      "A system of linear equations is consistent if it has at least one solution and inconsistent if it has no solution",
+      "The area of a triangle can be found using the determinant formula involving the coordinates of its vertices",
+      "Always check the determinant before attempting to find the inverse of a matrix",
+      "Remember to take the absolute value when calculating the area of a triangle using determinants",
+      "The determinant of a triangular matrix is the product of its diagonal elements",
+      "The determinant of a matrix is equal to the determinant of its transpose",
+      "The determinant of the product of two matrices is equal to the product of their determinants"
+    ],
+    "quick_revision_points": [
+      "Determinant of 1x1 matrix is the element itself",
+      "Determinant of 2x2 matrix is ad - bc",
+      "Determinant of 3x3 matrix can be calculated using Sarrus rule or Laplace expansion",
+      "Minor is the determinant of the submatrix obtained by deleting the row and column of the element",
+      "Co-factor is the minor multiplied by (-1)^(i+j)",
+      "Adjoint is the transpose of the co-factor matrix",
+      "Inverse exists only if det(A) ≠ 0",
+      "Area of triangle = (1/2)|x1(y2 - y3) + x2(y3 - y1) + x3(y1 - y2)|",
+      "System of equations AX = B has unique solution if det(A) ≠ 0",
+      "Solution X = A^(-1)B if A is invertible"
+    ],
+    "glossary": [
+      {
+        "term": "Determinant",
+        "meaning": "A scalar value computed from the elements of a square matrix that provides important information about the matrix, such as whether it is invertible or not."
+      },
+      {
+        "term": "Minor",
+        "meaning": "The determinant of the submatrix formed by deleting the row and column of a given element in a matrix."
+      },
+      {
+        "term": "Co-factor",
+        "meaning": "The minor of an element multiplied by (-1) raised to the power of the sum of the row and column indices of the element."
+      },
+      {
+        "term": "Adjoint",
+        "meaning": "The transpose of the co-factor matrix of a given matrix."
+      },
+      {
+        "term": "Inverse of a Matrix",
+        "meaning": "A matrix A^(-1) such that AA^(-1) = A^(-1)A = I, where I is the identity matrix. The inverse exists only if the determinant of the matrix is non-zero."
+      },
+      {
+        "term": "Consistent System",
+        "meaning": "A system of linear equations that has at least one solution."
+      },
+      {
+        "term": "Inconsistent System",
+        "meaning": "A system of linear equations that has no solution."
+      },
+      {
+        "term": "Singular Matrix",
+        "meaning": "A square matrix whose determinant is zero. Such a matrix is non-invertible."
+      },
+      {
+        "term": "Non-singular Matrix",
+        "meaning": "A square matrix whose determinant is non-zero. Such a matrix is invertible."
+      },
+      {
+        "term": "Triangular Matrix",
+        "meaning": "A matrix that is either upper triangular or lower triangular, where all elements below or above the main diagonal are zero."
+      }
+    ],
+    "final_summary": "Determinants are fundamental concepts in linear algebra with wide applications in mathematics and other fields. This chapter covers the definition and calculation of determinants for square matrices up to order 3x3, including the use of minors and co-factors. It also explores the applications of determinants in finding the area of a triangle and solving systems of linear equations. The chapter further delves into the concepts of adjoint and inverse of a matrix, and discusses the consistency and inconsistency of linear equations. Understanding these concepts is crucial for solving problems in linear algebra and for applications in various fields such as physics, engineering, and computer science."
+  }
+}

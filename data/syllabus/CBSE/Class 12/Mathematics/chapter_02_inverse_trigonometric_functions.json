@@ -1,0 +1,247 @@
+{
+  "metadata": {
+    "document_type": "Study Material",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 1,
+    "unit_name": "Relations and Functions",
+    "chapter_number": 2,
+    "chapter_name": "Inverse Trigonometric Functions",
+    "academic_year": "2025-26",
+    "source": "database_syllabus"
+  },
+  "index": [
+    {
+      "id": "inverse-trigonometric-functions",
+      "title": "Inverse Trigonometric Functions"
+    },
+    {
+      "id": "principal-value-branch",
+      "title": "Principal Value Branch"
+    }
+  ],
+  "content": {
+    "syllabus_scope": [
+      "Definition of inverse trigonometric functions",
+      "Range and domain of inverse trigonometric functions",
+      "Principal value branch of inverse trigonometric functions",
+      "Graphs of inverse trigonometric functions"
+    ],
+    "learning_objectives": [
+      "Understand the concept of inverse trigonometric functions",
+      "Learn the range and domain of inverse trigonometric functions",
+      "Identify the principal value branch for each inverse trigonometric function",
+      "Analyze and sketch the graphs of inverse trigonometric functions"
+    ],
+    "key_concepts": [
+      {
+        "title": "Inverse Trigonometric Functions",
+        "explanation": "Inverse trigonometric functions are the inverse functions of the trigonometric functions. They are used to find the angle when the value of a trigonometric function is known. The standard notation for inverse trigonometric functions includes arcsin, arccos, arctan, arccsc, arcsec, and arccot."
+      },
+      {
+        "title": "Principal Value Branch",
+        "explanation": "The principal value branch of an inverse trigonometric function is the range in which the function is defined to return a unique value. For example, the principal value branch of arcsin(x) is [-π/2, π/2], and for arccos(x) it is [0, π]."
+      }
+    ],
+    "detailed_explanation": [
+      {
+        "section_title": "Definition of Inverse Trigonometric Functions",
+        "content": "Inverse trigonometric functions are defined as the inverse of the trigonometric functions sine, cosine, tangent, cosecant, secant, and cotangent. For a function f(x) to have an inverse, it must be bijective (both injective and surjective). However, trigonometric functions are periodic and not bijective over their entire domain. Therefore, their domains are restricted to specific intervals to make them bijective, enabling the definition of their inverses.",
+        "important_points": [
+          "Inverse trigonometric functions are denoted as arcsin(x), arccos(x), arctan(x), arccsc(x), arcsec(x), and arccot(x).",
+          "The domain of the original trigonometric function becomes the range of its inverse, and vice versa."
+        ]
+      },
+      {
+        "section_title": "Range and Domain of Inverse Trigonometric Functions",
+        "content": "The range and domain of inverse trigonometric functions are carefully defined to ensure they are functions (i.e., they pass the vertical line test and return a unique output for each input). The range of each inverse trigonometric function is the principal value branch, which is a subset of the real numbers.",
+        "important_points": [
+          "For arcsin(x) and arccos(x), the domain is [-1, 1].",
+          "For arctan(x) and arccot(x), the domain is all real numbers.",
+          "For arcsec(x) and arccsc(x), the domain is (-∞, -1] ∪ [1, ∞)."
+        ]
+      },
+      {
+        "section_title": "Principal Value Branch",
+        "content": "The principal value branch is the specific interval in which the inverse trigonometric function is defined to return a unique value. This is necessary because trigonometric functions are periodic and not one-to-one over their entire domain. The principal value branch for each inverse trigonometric function is as follows:",
+        "important_points": [
+          "arcsin(x): Range is [-π/2, π/2]",
+          "arccos(x): Range is [0, π]",
+          "arctan(x): Range is (-π/2, π/2)",
+          "arccot(x): Range is (0, π)",
+          "arcsec(x): Range is [0, π/2) ∪ (π/2, π]",
+          "arccsc(x): Range is [-π/2, 0) ∪ (0, π/2]"
+        ]
+      },
+      {
+        "section_title": "Graphs of Inverse Trigonometric Functions",
+        "content": "The graphs of inverse trigonometric functions are obtained by reflecting the graphs of the corresponding trigonometric functions over the line y = x. This reflection swaps the domain and range of the original function. The graphs are restricted to the principal value branches to ensure they represent functions.",
+        "important_points": [
+          "The graph of arcsin(x) is the reflection of sin(x) over y = x, restricted to the domain [-1, 1] and range [-π/2, π/2].",
+          "The graph of arccos(x) is the reflection of cos(x) over y = x, restricted to the domain [-1, 1] and range [0, π]."
+        ]
+      }
+    ],
+    "important_formulas": [
+      {
+        "formula_name": "arcsin(x) + arccos(x)",
+        "formula": "arcsin(x) + arccos(x) = π/2",
+        "meaning": "This identity shows the complementary relationship between arcsin(x) and arccos(x).",
+        "usage": "Used to simplify expressions involving arcsin(x) and arccos(x)."
+      },
+      {
+        "formula_name": "arctan(x) + arccot(x)",
+        "formula": "arctan(x) + arccot(x) = π/2",
+        "meaning": "This identity shows the complementary relationship between arctan(x) and arccot(x).",
+        "usage": "Used to simplify expressions involving arctan(x) and arccot(x)."
+      },
+      {
+        "formula_name": "arcsec(x) + arccsc(x)",
+        "formula": "arcsec(x) + arccsc(x) = π/2",
+        "meaning": "This identity shows the complementary relationship between arcsec(x) and arccsc(x).",
+        "usage": "Used to simplify expressions involving arcsec(x) and arccsc(x)."
+      },
+      {
+        "formula_name": "arctan(x) + arctan(1/x)",
+        "formula": "arctan(x) + arctan(1/x) = π/2 for x > 0",
+        "meaning": "This identity relates arctan(x) and arctan(1/x) for positive x.",
+        "usage": "Used to simplify expressions involving arctan(x) and arctan(1/x)."
+      }
+    ],
+    "important_terms_and_definitions": [
+      {
+        "term": "Inverse Trigonometric Function",
+        "definition": "A function that reverses the effect of a trigonometric function, allowing us to find the angle when the value of the trigonometric function is known."
+      },
+      {
+        "term": "Principal Value Branch",
+        "definition": "The specific interval in which an inverse trigonometric function is defined to return a unique value."
+      },
+      {
+        "term": "Bijective Function",
+        "definition": "A function that is both injective (one-to-one) and surjective (onto), ensuring that it has an inverse."
+      }
+    ],
+    "important_properties": [
+      {
+        "property_name": "Domain and Range Relationship",
+        "statement": "For an inverse trigonometric function y = f^{-1}(x), the domain of f^{-1}(x) is the range of f(x), and the range of f^{-1}(x) is the domain of f(x).",
+        "meaning": "This property ensures that the inverse function is well-defined and returns a unique output for each input."
+      },
+      {
+        "property_name": "Composition of Functions",
+        "statement": "For a trigonometric function f(x) and its inverse f^{-1}(x), f(f^{-1}(x)) = x and f^{-1}(f(x)) = x, provided x is within the domain of the respective functions.",
+        "meaning": "This property shows that applying a function and its inverse in succession returns the original input."
+      },
+      {
+        "property_name": "Symmetry in Graphs",
+        "statement": "The graphs of inverse trigonometric functions are symmetric to the graphs of their corresponding trigonometric functions about the line y = x.",
+        "meaning": "This symmetry is a result of the reflection used to define the inverse function."
+      }
+    ],
+    "methods_and_procedures": [
+      {
+        "method_name": "Finding Principal Value",
+        "steps": [
+          "Identify the inverse trigonometric function involved.",
+          "Determine the range of the function based on its principal value branch.",
+          "Find the angle θ within the principal value branch that satisfies the given trigonometric equation."
+        ]
+      },
+      {
+        "method_name": "Evaluating Inverse Trigonometric Functions",
+        "steps": [
+          "Ensure the input value is within the domain of the inverse trigonometric function.",
+          "Use the principal value branch to determine the unique angle.",
+          "Express the angle in radians or degrees as required."
+        ]
+      }
+    ],
+    "worked_examples": [
+      {
+        "title": "Evaluating arcsin(1/2)",
+        "explanation": "To evaluate arcsin(1/2), we need to find the angle θ in the principal value branch of arcsin(x), which is [-π/2, π/2], such that sin(θ) = 1/2.",
+        "steps": [
+          "Identify the inverse trigonometric function: arcsin(x).",
+          "Determine the principal value branch: [-π/2, π/2].",
+          "Find θ such that sin(θ) = 1/2 within the principal value branch.",
+          "θ = π/6 satisfies sin(π/6) = 1/2 and lies within [-π/2, π/2].",
+          "Therefore, arcsin(1/2) = π/6."
+        ]
+      },
+      {
+        "title": "Evaluating arccos(-1/2)",
+        "explanation": "To evaluate arccos(-1/2), we need to find the angle θ in the principal value branch of arccos(x), which is [0, π], such that cos(θ) = -1/2.",
+        "steps": [
+          "Identify the inverse trigonometric function: arccos(x).",
+          "Determine the principal value branch: [0, π].",
+          "Find θ such that cos(θ) = -1/2 within the principal value branch.",
+          "θ = 2π/3 satisfies cos(2π/3) = -1/2 and lies within [0, π].",
+          "Therefore, arccos(-1/2) = 2π/3."
+        ]
+      },
+      {
+        "title": "Evaluating arctan(√3)",
+        "explanation": "To evaluate arctan(√3), we need to find the angle θ in the principal value branch of arctan(x), which is (-π/2, π/2), such that tan(θ) = √3.",
+        "steps": [
+          "Identify the inverse trigonometric function: arctan(x).",
+          "Determine the principal value branch: (-π/2, π/2).",
+          "Find θ such that tan(θ) = √3 within the principal value branch.",
+          "θ = π/3 satisfies tan(π/3) = √3 and lies within (-π/2, π/2).",
+          "Therefore, arctan(√3) = π/3."
+        ]
+      }
+    ],
+    "common_mistakes": [
+      {
+        "mistake": "Assuming the range of arcsin(x) is [0, π].",
+        "correction": "The range of arcsin(x) is [-π/2, π/2], not [0, π]. The range [0, π] is for arccos(x)."
+      },
+      {
+        "mistake": "Forgetting to restrict the domain of trigonometric functions to make them bijective before defining their inverses.",
+        "correction": "Always restrict the domain of trigonometric functions to a specific interval where they are bijective to define their inverses."
+      },
+      {
+        "mistake": "Confusing the principal value branch of arctan(x) with that of arccot(x).",
+        "correction": "The principal value branch of arctan(x) is (-π/2, π/2), while that of arccot(x) is (0, π)."
+      }
+    ],
+    "exam_notes": [
+      "Always mention the principal value branch when evaluating inverse trigonometric functions.",
+      "Ensure the input value is within the domain of the inverse trigonometric function before evaluation.",
+      "Use the identities arcsin(x) + arccos(x) = π/2, arctan(x) + arccot(x) = π/2, and arcsec(x) + arccsc(x) = π/2 to simplify expressions.",
+      "Be careful with the signs when dealing with negative inputs in inverse trigonometric functions."
+    ],
+    "quick_revision_points": [
+      "Inverse trigonometric functions are the inverses of trigonometric functions.",
+      "The range of inverse trigonometric functions is their principal value branch.",
+      "The domain of inverse trigonometric functions is the range of the corresponding trigonometric functions.",
+      "The graphs of inverse trigonometric functions are reflections of the corresponding trigonometric functions over the line y = x.",
+      "The principal value branch for arcsin(x) is [-π/2, π/2], for arccos(x) is [0, π], and for arctan(x) is (-π/2, π/2)."
+    ],
+    "glossary": [
+      {
+        "term": "Inverse Trigonometric Function",
+        "meaning": "A function that reverses the effect of a trigonometric function, allowing us to find the angle when the value of the trigonometric function is known."
+      },
+      {
+        "term": "Principal Value Branch",
+        "meaning": "The specific interval in which an inverse trigonometric function is defined to return a unique value."
+      },
+      {
+        "term": "Bijective Function",
+        "meaning": "A function that is both injective (one-to-one) and surjective (onto), ensuring that it has an inverse."
+      },
+      {
+        "term": "Domain",
+        "meaning": "The set of all possible input values for which a function is defined."
+      },
+      {
+        "term": "Range",
+        "meaning": "The set of all possible output values of a function."
+      }
+    ],
+    "final_summary": "Inverse trigonometric functions are essential tools in mathematics that allow us to find angles when the values of trigonometric functions are known. They are defined by restricting the domains of trigonometric functions to make them bijective, enabling the definition of their inverses. The principal value branch is a crucial concept that ensures each inverse trigonometric function returns a unique value. The graphs of inverse trigonometric functions are obtained by reflecting the graphs of trigonometric functions over the line y = x, and they are restricted to their principal value branches. Understanding the range, domain, and principal value branches of inverse trigonometric functions is vital for solving problems involving these functions."
+  }
+}

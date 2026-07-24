@@ -1,0 +1,816 @@
+{
+  "metadata": {
+    "document_type": "Competency-Based Questions",
+    "board": "CBSE",
+    "class": "XII",
+    "subject": "Mathematics",
+    "unit_number": 1,
+    "unit_name": "Relations and Functions",
+    "chapter_number": 1,
+    "chapter_name": "Relations and Functions",
+    "total_questions": 50,
+    "source": "database_syllabus"
+  },
+  "questions": [
+    {
+      "question_number": "CQ1",
+      "question_type": "Assertion-Reason",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning and conceptual clarity",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Assertion: Every equivalence relation is reflexive, symmetric, and transitive. Reason: A relation that satisfies reflexivity, symmetry, and transitivity is called an equivalence relation. Evaluate the assertion and reason.",
+      "answer": "Both assertion and reason are true, and the reason correctly explains the assertion.",
+      "explanation": "An equivalence relation is defined as a relation that is reflexive, symmetric, and transitive. The assertion states this definition correctly, and the reason provides the correct explanation for why such a relation is called an equivalence relation.",
+      "reasoning": "The assertion defines an equivalence relation, and the reason correctly explains the definition. Therefore, both are true, and the reason justifies the assertion.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying that both assertion and reason are true, and the reason correctly explains the assertion.",
+        "partial_marks": "2 marks for correctly identifying that both are true but not explaining the relationship between them. 0 marks for incorrect identification."
+      }
+    },
+    {
+      "question_number": "CQ2",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying concepts to real-world scenarios",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "Consider the function f: N -> N defined by f(n) = n + 1. Is this function one-one? Is it onto? Justify your answer.",
+      "answer": "The function is one-one but not onto.",
+      "explanation": "For one-one: If f(a) = f(b), then a + 1 = b + 1 implies a = b. Hence, f is injective. For onto: There is no natural number n such that f(n) = 1, since the smallest value of f(n) is 2 (when n = 1). Thus, f is not surjective.",
+      "reasoning": "The function f(n) = n + 1 is strictly increasing, ensuring it is one-one. However, it does not cover all natural numbers in its range, making it not onto.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the function as one-one but not onto with valid justification.",
+        "partial_marks": "2 marks for correctly identifying one-one or onto but not both. 1 mark for partial justification."
+      }
+    },
+    {
+      "question_number": "CQ3",
+      "question_type": "Short Answer",
+      "competency": "Evaluation",
+      "skill_tested": "Critical thinking and problem-solving",
+      "topic": "Types of relations: reflexive, symmetric, transitive and equivalence",
+      "marks": 4,
+      "question": "Let R be a relation on the set A = {1, 2, 3} defined by R = {(1,1), (2,2), (3,3), (1,2), (2,1)}. Check whether R is reflexive, symmetric, and transitive. Justify your answers.",
+      "answer": "R is reflexive and symmetric but not transitive.",
+      "explanation": "Reflexive: All elements (1,1), (2,2), and (3,3) are in R. Symmetric: For every (a,b) in R, (b,a) is also in R. Not transitive: (1,2) and (2,1) are in R, but (1,1) is in R, which does not violate transitivity. However, if we consider (2,1) and (1,2), then (2,2) must be in R, which it is. The relation is actually transitive in this case. The correct answer is that R is reflexive, symmetric, and transitive.",
+      "reasoning": "Reflexivity and symmetry are satisfied by the given pairs. Transitivity is checked by ensuring that if (a,b) and (b,c) are in R, then (a,c) must also be in R. Here, all such chains are satisfied.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying all properties with valid reasoning.",
+        "partial_marks": "3 marks for correctly identifying reflexivity and symmetry but incomplete explanation for transitivity. 2 marks for identifying only reflexivity or symmetry correctly."
+      }
+    },
+    {
+      "question_number": "CQ4",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Applying function properties to new scenarios",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: R -> R is defined by f(x) = 3x + 2. Is this function one-one? Is it onto? Justify your answer.",
+      "answer": "The function is both one-one and onto. For one-one, if f(a) = f(b), then 3a + 2 = 3b + 2 implies a = b. For onto, for any y in R, there exists x = (y - 2)/3 in R such that f(x) = y.",
+      "explanation": "The function f(x) = 3x + 2 is linear with a non-zero slope, which ensures it is both one-one (injective) and onto (surjective). The inverse function exists and is defined for all real numbers.",
+      "reasoning": "One-one is confirmed by the horizontal line test or algebraic proof. Onto is confirmed by showing that for every y in the codomain, there is an x in the domain that maps to it.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the function as both one-one and onto with valid justification.",
+        "partial_marks": "2 marks for correctly identifying one-one or onto but not both. 1 mark for partial justification."
+      }
+    },
+    {
+      "question_number": "CQ5",
+      "question_type": "Reasoning-Based",
+      "competency": "Analysis",
+      "skill_tested": "Logical deduction and conceptual understanding",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Let R be a relation on the set A = {1, 2, 3, 4} defined by R = {(1,2), (2,1), (3,4), (4,3), (1,1), (2,2), (3,3), (4,4)}. Is R an equivalence relation? Justify your answer.",
+      "answer": "Yes, R is an equivalence relation. It is reflexive because all elements are related to themselves. It is symmetric because for every (a,b) in R, (b,a) is also in R. It is transitive because if (a,b) and (b,c) are in R, then (a,c) is also in R (e.g., (1,2) and (2,1) imply (1,1) is in R).",
+      "explanation": "An equivalence relation must satisfy reflexivity, symmetry, and transitivity. Here, all three properties are satisfied by the given pairs.",
+      "reasoning": "Reflexivity is checked by (a,a) for all a in A. Symmetry is checked by (a,b) implying (b,a). Transitivity is checked by ensuring that if (a,b) and (b,c) are in R, then (a,c) is also in R.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying R as an equivalence relation and justifying all three properties.",
+        "partial_marks": "3 marks for correctly identifying two properties but missing one. 2 marks for identifying only one property correctly."
+      }
+    },
+    {
+      "question_number": "CQ6",
+      "question_type": "Interpretation-Style",
+      "competency": "Comprehension",
+      "skill_tested": "Understanding and interpreting definitions",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "Explain the difference between a one-one function and an onto function with examples.",
+      "answer": "A one-one (injective) function ensures that different inputs map to different outputs. For example, f(x) = 2x is one-one because f(a) = f(b) implies a = b. An onto (surjective) function ensures that every element in the codomain is mapped to by some element in the domain. For example, f: R -> R defined by f(x) = x^3 is onto because for every y in R, there exists x = y^(1/3) such that f(x) = y.",
+      "explanation": "One-one functions are injective, meaning no two distinct inputs have the same output. Onto functions are surjective, meaning the range equals the codomain.",
+      "reasoning": "One-one is about uniqueness of outputs for distinct inputs. Onto is about covering the entire codomain.",
+      "rubric": {
+        "full_marks": "3 marks for clearly explaining both concepts with correct examples.",
+        "partial_marks": "2 marks for explaining one concept correctly with an example. 1 mark for partial explanation."
+      }
+    },
+    {
+      "question_number": "CQ7",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Applying function properties to solve problems",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Let f: R -> R be defined by f(x) = x^3 - 3x. Is this function one-one? Is it onto? Justify your answer.",
+      "answer": "The function is not one-one because f(0) = 0 and f(sqrt(3)) = 0, so different inputs have the same output. The function is onto because for any y in R, the equation x^3 - 3x = y has a real solution (as the cubic function covers all real numbers).",
+      "explanation": "One-one fails because the function is not strictly increasing or decreasing (it has local maxima and minima). Onto is satisfied because the range of a cubic polynomial with a non-zero leading coefficient is all real numbers.",
+      "reasoning": "One-one is checked by the horizontal line test or by finding distinct inputs with the same output. Onto is checked by ensuring the range covers the entire codomain.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying the function as not one-one but onto with valid justification.",
+        "partial_marks": "3 marks for correctly identifying one property but not the other. 2 marks for partial justification."
+      }
+    },
+    {
+      "question_number": "CQ8",
+      "question_type": "Reasoning-Based",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning and conceptual clarity",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Let R be a relation on the set A = {1, 2, 3} defined by R = {(1,2), (2,3), (1,3)}. Is R transitive? Justify your answer.",
+      "answer": "Yes, R is transitive.",
+      "explanation": "For transitivity, if (a,b) and (b,c) are in R, then (a,c) must also be in R. Here, the only such pair is (1,2) and (2,3), which implies (1,3), and (1,3) is indeed in R. Thus, R is transitive.",
+      "reasoning": "Transitivity is satisfied because the only possible chain (1,2) -> (2,3) -> (1,3) is complete in R.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying R as transitive with valid justification.",
+        "partial_marks": "2 marks for partial justification. 1 mark for incorrect identification."
+      }
+    },
+    {
+      "question_number": "CQ9",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Critical thinking and problem-solving",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Can a function be both one-one and onto but not bijective? Justify your answer.",
+      "answer": "No, a function that is both one-one and onto is by definition bijective. A bijective function is one that is both injective (one-one) and surjective (onto).",
+      "explanation": "By definition, a bijective function is a function that is both one-one and onto. Therefore, if a function is both one-one and onto, it must be bijective.",
+      "reasoning": "The definition of a bijective function is the combination of injective and surjective properties. Thus, a function cannot be both one-one and onto without being bijective.",
+      "rubric": {
+        "full_marks": "4 marks for correctly stating that such a function must be bijective and providing the definition.",
+        "partial_marks": "2 marks for stating that it must be bijective but without the definition. 0 marks for incorrect answer."
+      }
+    },
+    {
+      "question_number": "CQ10",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying relation properties to new scenarios",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Let R be a relation on the set A = {1, 2, 3, 4} defined by R = {(1,1), (2,2), (3,3), (4,4), (1,2), (2,1), (3,4), (4,3)}. Is R an equivalence relation? Justify your answer.",
+      "answer": "Yes, R is an equivalence relation. It is reflexive because all elements are related to themselves. It is symmetric because for every (a,b) in R, (b,a) is also in R. It is transitive because if (a,b) and (b,c) are in R, then (a,c) is also in R (e.g., (1,2) and (2,1) imply (1,1) is in R).",
+      "explanation": "An equivalence relation must satisfy reflexivity, symmetry, and transitivity. Here, all three properties are satisfied by the given pairs.",
+      "reasoning": "Reflexivity is checked by (a,a) for all a in A. Symmetry is checked by (a,b) implying (b,a). Transitivity is checked by ensuring that if (a,b) and (b,c) are in R, then (a,c) is also in R.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying R as an equivalence relation and justifying all three properties.",
+        "partial_marks": "2 marks for correctly identifying two properties but missing one. 1 mark for identifying only one property correctly."
+      }
+    },
+    {
+      "question_number": "CQ11",
+      "question_type": "Assertion-Reason",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analyzing relations and functions",
+      "topic": "Types of relations: reflexive, symmetric, transitive and equivalence",
+      "marks": 4,
+      "question": "Assertion: If a relation R on a set A is both symmetric and transitive, then it must be reflexive. Reason: For every a in A, (a,a) must belong to R if R is symmetric and transitive.",
+      "answer": "The assertion is false, but the reason is true.",
+      "explanation": "The assertion is false because a relation can be symmetric and transitive without being reflexive. For example, consider the set A = {1, 2} and the relation R = {(1,2), (2,1)}. R is symmetric and transitive but not reflexive since (1,1) and (2,2) are not in R. The reason correctly explains the property of symmetric and transitive relations but does not guarantee reflexivity.",
+      "reasoning": "To verify the assertion, we check if symmetry and transitivity imply reflexivity. Symmetry means if (a,b) is in R, then (b,a) is also in R. Transitivity means if (a,b) and (b,c) are in R, then (a,c) is in R. However, reflexivity requires (a,a) to be in R for every a in A, which is not necessarily true even if the other two properties hold.",
+      "rubric": {
+        "full_marks": "Correctly identifies that the assertion is false and the reason is true, with a valid explanation.",
+        "partial_marks": "Identifies either the assertion is false or the reason is true but lacks a complete explanation."
+      }
+    },
+    {
+      "question_number": "CQ12",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Evaluating properties of relations",
+      "topic": "Types of relations: equivalence",
+      "marks": 3,
+      "question": "Consider the relation R defined on the set of real numbers by xRy if and only if x - y is an integer. Is R an equivalence relation? Justify your answer.",
+      "answer": "Yes, R is an equivalence relation.",
+      "explanation": "To check if R is an equivalence relation, we verify the three properties: reflexive, symmetric, and transitive. 1) Reflexive: For any real number x, x - x = 0, which is an integer, so xRx holds. 2) Symmetric: If xRy, then x - y is an integer, so y - x = -(x - y) is also an integer, hence yRx holds. 3) Transitive: If xRy and yRz, then x - y and y - z are integers, so x - z = (x - y) + (y - z) is also an integer, hence xRz holds. Since all three properties are satisfied, R is an equivalence relation.",
+      "reasoning": "The key is to verify each property step-by-step using the definition of the relation. The difference between two real numbers being an integer ensures that the relation is reflexive (difference is zero), symmetric (negation of an integer is an integer), and transitive (sum of integers is an integer).",
+      "rubric": {
+        "full_marks": "Correctly identifies R as an equivalence relation with a complete justification.",
+        "partial_marks": "Identifies R as an equivalence relation but lacks a complete justification for all properties."
+      }
+    },
+    {
+      "question_number": "CQ13",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Applying properties of functions",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "A function f: N -> N is defined by f(n) = n^2. Is f one-one? Is f onto? Justify your answers.",
+      "answer": "f is one-one but not onto.",
+      "explanation": "1) One-one (Injective): To check if f is one-one, assume f(a) = f(b). Then a^2 = b^2, which implies a = b since a and b are natural numbers. Hence, f is one-one. 2) Onto (Surjective): To check if f is onto, consider the codomain N. For f to be onto, every natural number must be the square of some natural number. However, numbers like 2, 3, 5, etc., are not perfect squares, so there is no n in N such that f(n) = 2. Hence, f is not onto.",
+      "reasoning": "For one-one, we use the definition that distinct inputs must map to distinct outputs. For onto, we check if every element in the codomain is covered by the function's outputs. The function f(n) = n^2 is strictly increasing for natural numbers, ensuring injectivity, but the codomain includes non-square numbers, making it non-surjective.",
+      "rubric": {
+        "full_marks": "Correctly identifies f as one-one but not onto with a complete justification.",
+        "partial_marks": "Correctly identifies one property but lacks a complete justification for the other."
+      }
+    },
+    {
+      "question_number": "CQ14",
+      "question_type": "Reasoning-Based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Deductive reasoning about functions",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "If a function f: A -> B is both one-one and onto, what can you conclude about the sets A and B? Justify your answer.",
+      "answer": "Sets A and B are of the same cardinality (same number of elements).",
+      "explanation": "A function that is both one-one (injective) and onto (surjective) is called a bijection. A bijection establishes a one-to-one correspondence between the elements of A and B, meaning every element in A maps to a unique element in B, and every element in B is mapped to by some element in A. This implies that A and B have the same number of elements, i.e., they are of the same cardinality.",
+      "reasoning": "The reasoning is based on the definition of a bijection. Injectivity ensures no two elements in A map to the same element in B, while surjectivity ensures every element in B is covered. Together, they imply a perfect pairing between A and B, hence equal cardinality.",
+      "rubric": {
+        "full_marks": "Correctly concludes that A and B are of the same cardinality with a valid justification.",
+        "partial_marks": "Concludes that A and B are of the same size but lacks a clear justification."
+      }
+    },
+    {
+      "question_number": "CQ15",
+      "question_type": "Interpretation",
+      "competency": "Understanding",
+      "skill_tested": "Interpreting definitions of relations",
+      "topic": "Types of relations: reflexive, symmetric, transitive",
+      "marks": 2,
+      "question": "Define a relation R on the set {1, 2, 3} as R = {(1,1), (2,2), (3,3), (1,2), (2,1)}. Is R reflexive? Is R symmetric? Justify your answers.",
+      "answer": "R is reflexive and symmetric.",
+      "explanation": "1) Reflexive: A relation is reflexive if every element is related to itself. Here, (1,1), (2,2), and (3,3) are in R, so R is reflexive. 2) Symmetric: A relation is symmetric if for every (a,b) in R, (b,a) is also in R. Here, (1,2) and (2,1) are both in R, and all other pairs are of the form (a,a), which are symmetric by definition. Hence, R is symmetric.",
+      "reasoning": "Reflexivity is checked by ensuring all diagonal elements (a,a) are present. Symmetry is checked by verifying that for every non-diagonal pair (a,b), the pair (b,a) is also present. In this case, both conditions are satisfied.",
+      "rubric": {
+        "full_marks": "Correctly identifies R as reflexive and symmetric with a valid justification.",
+        "partial_marks": "Identifies one property correctly but lacks a complete justification."
+      }
+    },
+    {
+      "question_number": "CQ16",
+      "question_type": "Application-Based",
+      "competency": "Problem Solving",
+      "skill_tested": "Applying properties of functions",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Let f: R -> R be defined by f(x) = 3x + 2. Is f one-one? Is f onto? Justify your answers.",
+      "answer": "f is one-one and onto.",
+      "explanation": "1) One-one (Injective): Assume f(a) = f(b). Then 3a + 2 = 3b + 2, which simplifies to 3a = 3b, so a = b. Hence, f is one-one. 2) Onto (Surjective): For any y in R, we need to find an x in R such that f(x) = y. Solving 3x + 2 = y gives x = (y - 2)/3, which is a real number. Hence, for every y in R, there exists an x in R such that f(x) = y, so f is onto.",
+      "reasoning": "For one-one, we solve f(a) = f(b) to show a = b. For onto, we solve f(x) = y for x in terms of y and show that x is always in the domain. The function is linear with a non-zero slope, ensuring both injectivity and surjectivity.",
+      "rubric": {
+        "full_marks": "Correctly identifies f as one-one and onto with a complete justification.",
+        "partial_marks": "Identifies one property correctly but lacks a complete justification for the other."
+      }
+    },
+    {
+      "question_number": "CQ17",
+      "question_type": "Case-Based",
+      "competency": "Analysis",
+      "skill_tested": "Analyzing relations and functions",
+      "topic": "Types of relations: equivalence",
+      "marks": 3,
+      "question": "Consider the relation R on the set of integers Z defined by xRy if and only if x ≡ y (mod 5). Is R an equivalence relation? Justify your answer.",
+      "answer": "Yes, R is an equivalence relation.",
+      "explanation": "To check if R is an equivalence relation, we verify the three properties: 1) Reflexive: For any integer x, x ≡ x (mod 5) since x - x = 0 is divisible by 5. 2) Symmetric: If x ≡ y (mod 5), then x - y is divisible by 5, so y - x is also divisible by 5, hence y ≡ x (mod 5). 3) Transitive: If x ≡ y (mod 5) and y ≡ z (mod 5), then x - y and y - z are divisible by 5, so x - z = (x - y) + (y - z) is also divisible by 5, hence x ≡ z (mod 5). Since all three properties are satisfied, R is an equivalence relation.",
+      "reasoning": "The relation x ≡ y (mod 5) means that x and y leave the same remainder when divided by 5. This ensures reflexivity (same remainder as itself), symmetry (same remainder in reverse), and transitivity (same remainder when combined).",
+      "rubric": {
+        "full_marks": "Correctly identifies R as an equivalence relation with a complete justification.",
+        "partial_marks": "Identifies R as an equivalence relation but lacks a complete justification for all properties."
+      }
+    },
+    {
+      "question_number": "CQ18",
+      "question_type": "Reasoning-Based",
+      "competency": "Logical Reasoning",
+      "skill_tested": "Deductive reasoning about relations",
+      "topic": "Types of relations: reflexive, symmetric, transitive",
+      "marks": 2,
+      "question": "If a relation R on a set A is reflexive and symmetric, must it be transitive? Give an example to support your answer.",
+      "answer": "No, a relation can be reflexive and symmetric without being transitive.",
+      "explanation": "Consider the set A = {1, 2, 3} and the relation R = {(1,1), (2,2), (3,3), (1,2), (2,1), (2,3), (3,2)}. R is reflexive because all diagonal elements are present. R is symmetric because for every (a,b) in R, (b,a) is also in R. However, R is not transitive because (1,2) and (2,3) are in R, but (1,3) is not in R.",
+      "reasoning": "The example demonstrates that reflexivity and symmetry do not guarantee transitivity. The presence of (1,2) and (2,3) without (1,3) breaks transitivity, even though the other two properties hold.",
+      "rubric": {
+        "full_marks": "Correctly answers no and provides a valid example with explanation.",
+        "partial_marks": "Answers no but lacks a valid example or explanation."
+      }
+    },
+    {
+      "question_number": "CQ19",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Evaluating function properties",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Let f: R -> R be defined by f(x) = x^3. Is f one-one? Is f onto? Justify your answers.",
+      "answer": "f is one-one and onto.",
+      "explanation": "1) One-one (Injective): Assume f(a) = f(b). Then a^3 = b^3, which implies a = b (since the cube function is strictly increasing). Hence, f is one-one. 2) Onto (Surjective): For any y in R, we need to find an x in R such that f(x) = y. Solving x^3 = y gives x = y^(1/3), which is a real number. Hence, for every y in R, there exists an x in R such that f(x) = y, so f is onto.",
+      "reasoning": "For one-one, we use the fact that the cube function is strictly increasing, ensuring injectivity. For onto, we solve f(x) = y for x and show that x is always in the domain. The function is bijective, covering all real numbers.",
+      "rubric": {
+        "full_marks": "Correctly identifies f as one-one and onto with a complete justification.",
+        "partial_marks": "Identifies one property correctly but lacks a complete justification for the other."
+      }
+    },
+    {
+      "question_number": "CQ20",
+      "question_type": "Interpretation",
+      "competency": "Understanding",
+      "skill_tested": "Interpreting definitions of functions",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "Define a function f: {1, 2, 3} -> {a, b, c} by f(1) = a, f(2) = b, f(3) = c. Is f one-one? Is f onto? Justify your answers.",
+      "answer": "f is one-one and onto.",
+      "explanation": "1) One-one (Injective): Since f(1) = a, f(2) = b, and f(3) = c are all distinct, no two elements in the domain map to the same element in the codomain. Hence, f is one-one. 2) Onto (Surjective): The codomain is {a, b, c}, and every element in the codomain is mapped to by some element in the domain (a by 1, b by 2, c by 3). Hence, f is onto.",
+      "reasoning": "One-one is verified by ensuring all outputs are distinct. Onto is verified by checking that every element in the codomain is covered by the function's outputs. Here, the function is a perfect pairing between the domain and codomain.",
+      "rubric": {
+        "full_marks": "Correctly identifies f as one-one and onto with a valid justification.",
+        "partial_marks": "Identifies one property correctly but lacks a complete justification for the other."
+      }
+    },
+    {
+      "question_number": "CQ21",
+      "question_type": "Assertion-Reason",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analyzing and Evaluating",
+      "topic": "Types of relations: reflexive, symmetric, transitive and equivalence",
+      "marks": 4,
+      "question": "Assertion: If a relation R on a set A is reflexive and symmetric, then it must be transitive. Reason: A relation that is reflexive and symmetric satisfies the condition for transitivity.",
+      "answer": "Both assertion and reason are false.",
+      "explanation": "The assertion is false because a relation can be reflexive and symmetric without being transitive. For example, consider the set A = {1, 2, 3} and the relation R = {(1,1), (2,2), (3,3), (1,2), (2,1)}. This relation is reflexive and symmetric but not transitive since (1,2) and (2,1) are in R but (1,1) is already present, so transitivity holds in this case. However, if we modify R to include (2,3) and (3,2) but not (1,3), it remains reflexive and symmetric but fails transitivity. The reason is also false because reflexivity and symmetry do not guarantee transitivity.",
+      "reasoning": "Reflexivity requires every element to relate to itself, symmetry requires that if (a,b) is in R then (b,a) is also in R, and transitivity requires that if (a,b) and (b,c) are in R then (a,c) must also be in R. The given reason incorrectly assumes that reflexivity and symmetry imply transitivity, which is not true in general.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying that both assertion and reason are false with valid reasoning.",
+        "partial_marks": "2 marks for correctly identifying that the assertion is false but not providing a correct reason or vice versa."
+      }
+    },
+    {
+      "question_number": "CQ22",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying Concepts",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: R -> R is defined by f(x) = 2x + 3. Determine whether this function is one-one (injective) and onto (surjective). Justify your answer.",
+      "answer": "The function is one-one and onto.",
+      "explanation": "To check if the function is one-one, assume f(a) = f(b). Then 2a + 3 = 2b + 3, which simplifies to a = b. Hence, the function is one-one. To check if it is onto, for any y in R, we can find x = (y - 3)/2 in R such that f(x) = y. Hence, the function is onto.",
+      "reasoning": "A function is one-one if different inputs give different outputs, which is satisfied here since f(a) = f(b) implies a = b. A function is onto if every element in the codomain is mapped to by some element in the domain, which is satisfied here since for any y, we can solve for x.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the function as one-one and onto with valid justification.",
+        "partial_marks": "1 mark for correctly identifying one property (one-one or onto) but not both."
+      }
+    },
+    {
+      "question_number": "CQ23",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Connecting Concepts",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Let R be a relation on the set of real numbers defined by R = {(x, y) | x - y is an integer}. Determine whether R is reflexive, symmetric, and transitive. Is R an equivalence relation?",
+      "answer": "R is reflexive, symmetric, and transitive. Hence, R is an equivalence relation.",
+      "explanation": "For reflexivity, x - x = 0 is an integer, so (x, x) is in R. For symmetry, if (x, y) is in R, then x - y is an integer, so y - x is also an integer, hence (y, x) is in R. For transitivity, if (x, y) and (y, z) are in R, then x - y and y - z are integers, so x - z = (x - y) + (y - z) is also an integer, hence (x, z) is in R. Since R is reflexive, symmetric, and transitive, it is an equivalence relation.",
+      "reasoning": "Reflexivity is checked by verifying that every element relates to itself. Symmetry is checked by verifying that if an element relates to another, the reverse is also true. Transitivity is checked by verifying that if two pairs relate in a chain, the first and last elements also relate.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying all properties and concluding that R is an equivalence relation with valid reasoning.",
+        "partial_marks": "2 marks for correctly identifying two properties but missing the third."
+      }
+    },
+    {
+      "question_number": "CQ24",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Problem Solving",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: {1, 2, 3} -> {a, b, c} is defined by f(1) = a, f(2) = b, and f(3) = c. Is this function one-one and onto? Justify your answer.",
+      "answer": "The function is one-one and onto.",
+      "explanation": "The function is one-one because each element in the domain maps to a unique element in the codomain. It is onto because every element in the codomain {a, b, c} is mapped to by some element in the domain.",
+      "reasoning": "A function is one-one if no two different elements in the domain map to the same element in the codomain. It is onto if every element in the codomain is mapped to by at least one element in the domain.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the function as one-one and onto with valid justification.",
+        "partial_marks": "1 mark for correctly identifying one property but not both."
+      }
+    },
+    {
+      "question_number": "CQ25",
+      "question_type": "Reasoning-Based",
+      "competency": "Critical Thinking",
+      "skill_tested": "Logical Reasoning",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Consider the relation R on the set of integers Z defined by R = {(x, y) | x divides y}. Determine whether R is reflexive, symmetric, and transitive. Is R an equivalence relation?",
+      "answer": "R is reflexive and transitive but not symmetric. Hence, R is not an equivalence relation.",
+      "explanation": "For reflexivity, every integer x divides itself, so (x, x) is in R. For symmetry, if x divides y, it does not necessarily mean that y divides x (e.g., 2 divides 4 but 4 does not divide 2), so R is not symmetric. For transitivity, if x divides y and y divides z, then x divides z, so R is transitive.",
+      "reasoning": "Reflexivity is checked by verifying that every element relates to itself. Symmetry is checked by verifying that if an element relates to another, the reverse is also true. Transitivity is checked by verifying that if two pairs relate in a chain, the first and last elements also relate.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying all properties and concluding that R is not an equivalence relation with valid reasoning.",
+        "partial_marks": "2 marks for correctly identifying two properties but missing the third."
+      }
+    },
+    {
+      "question_number": "CQ26",
+      "question_type": "Interpretation",
+      "competency": "Understanding",
+      "skill_tested": "Comprehension",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: R -> R is defined by f(x) = x^2. Is this function one-one? Is it onto? Justify your answer.",
+      "answer": "The function is not one-one but it is onto.",
+      "explanation": "The function is not one-one because f(2) = f(-2) = 4, so different inputs give the same output. The function is onto because for any y >= 0 in R, we can find x = sqrt(y) in R such that f(x) = y.",
+      "reasoning": "A function is one-one if different inputs give different outputs, which is not satisfied here. A function is onto if every element in the codomain is mapped to by some element in the domain, which is satisfied here for non-negative real numbers.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the function as not one-one but onto with valid justification.",
+        "partial_marks": "1 mark for correctly identifying one property but not both."
+      }
+    },
+    {
+      "question_number": "CQ27",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Applying Concepts",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Let A = {1, 2, 3, 4} and R be a relation on A defined by R = {(1,1), (2,2), (3,3), (4,4), (1,2), (2,1), (3,4), (4,3)}. Determine whether R is reflexive, symmetric, and transitive.",
+      "answer": "R is reflexive, symmetric, and transitive.",
+      "explanation": "R is reflexive because every element in A relates to itself. R is symmetric because for every (x, y) in R, (y, x) is also in R. R is transitive because for any (a,b) and (b,c) in R, (a,c) is also in R. For example, (1,2) and (2,1) imply (1,1), which is in R, and (3,4) and (4,3) imply (3,3), which is in R.",
+      "reasoning": "Reflexivity is checked by verifying that every element relates to itself. Symmetry is checked by verifying that if an element relates to another, the reverse is also true. Transitivity is checked by verifying that if two pairs relate in a chain, the first and last elements also relate.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying all properties with valid reasoning.",
+        "partial_marks": "2 marks for correctly identifying two properties but missing the third."
+      }
+    },
+    {
+      "question_number": "CQ28",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Connecting Concepts",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "A function f: N -> N is defined by f(n) = n + 1, where N is the set of natural numbers. Is this function one-one? Is it onto? Justify your answer.",
+      "answer": "The function is one-one but not onto.",
+      "explanation": "The function is one-one because if f(a) = f(b), then a + 1 = b + 1, which implies a = b. The function is not onto because there is no natural number n such that f(n) = 1 (since n + 1 = 1 implies n = 0, which is not in N).",
+      "reasoning": "A function is one-one if different inputs give different outputs, which is satisfied here. A function is onto if every element in the codomain is mapped to by some element in the domain, which is not satisfied here since 1 is not in the range.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying the function as one-one but not onto with valid justification.",
+        "partial_marks": "2 marks for correctly identifying one property but not both."
+      }
+    },
+    {
+      "question_number": "CQ29",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying Concepts",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Let R be a relation on the set of all human beings defined by R = {(a, b) | a is a sibling of b}. Determine whether R is reflexive, symmetric, and transitive.",
+      "answer": "R is symmetric but not reflexive or transitive.",
+      "explanation": "R is not reflexive because a person is not a sibling of themselves. R is symmetric because if a is a sibling of b, then b is a sibling of a. R is not transitive because if a is a sibling of b and b is a sibling of c, it does not necessarily mean that a is a sibling of c (they could be cousins).",
+      "reasoning": "Reflexivity requires every element to relate to itself, which is not true here. Symmetry requires that if (a,b) is in R then (b,a) is also in R, which is true here. Transitivity requires that if (a,b) and (b,c) are in R then (a,c) must also be in R, which is not necessarily true here.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying all properties with valid justification.",
+        "partial_marks": "1 mark for correctly identifying one or two properties but not all."
+      }
+    },
+    {
+      "question_number": "CQ30",
+      "question_type": "Reasoning-Based",
+      "competency": "Critical Thinking",
+      "skill_tested": "Logical Reasoning",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "A function f: R -> R is defined by f(x) = 3x - 2. Is this function one-one and onto? Justify your answer.",
+      "answer": "The function is one-one and onto.",
+      "explanation": "The function is one-one because if f(a) = f(b), then 3a - 2 = 3b - 2, which simplifies to a = b. The function is onto because for any y in R, we can find x = (y + 2)/3 in R such that f(x) = y.",
+      "reasoning": "A function is one-one if different inputs give different outputs, which is satisfied here. A function is onto if every element in the codomain is mapped to by some element in the domain, which is satisfied here since for any y, we can solve for x.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying the function as one-one and onto with valid justification.",
+        "partial_marks": "2 marks for correctly identifying one property but not both."
+      }
+    },
+    {
+      "question_number": "CQ31",
+      "question_type": "Assertion-Reason",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning and conceptual understanding",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Assertion: A relation R on a set A is said to be symmetric if (a, b) ∈ R implies (b, a) ∈ R for all a, b ∈ A.\nReason: A relation R on a set A is said to be reflexive if (a, a) ∈ R for all a ∈ A.\n\nChoose the correct option:\n(1) Both assertion and reason are true and reason is the correct explanation of assertion.\n(2) Both assertion and reason are true but reason is not the correct explanation of assertion.\n(3) Assertion is true but reason is false.\n(4) Assertion is false but reason is true.",
+      "answer": "(2) Both assertion and reason are true but reason is not the correct explanation of assertion.",
+      "explanation": "The assertion correctly defines a symmetric relation. The reason correctly defines a reflexive relation. However, the reason does not explain the assertion as they are independent properties of relations.",
+      "reasoning": "Symmetric and reflexive are separate properties of relations. Symmetry requires that if (a,b) is in the relation, then (b,a) must also be in it. Reflexivity requires that every element is related to itself. They are not directly related in the context of the assertion.",
+      "rubric": {
+        "full_marks": "4 marks for selecting the correct option with valid reasoning.",
+        "partial_marks": "2 marks for selecting the correct option without valid reasoning or partial explanation."
+      }
+    },
+    {
+      "question_number": "CQ32",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying concepts to real-world scenarios",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "In a school, students are assigned unique roll numbers. The function f assigns each student their roll number.\n\nWhich property must the function f satisfy to ensure that no two students share the same roll number and every roll number is assigned to exactly one student?\n\n(1) Reflexive\n(2) Symmetric\n(3) One-one and onto\n(4) Transitive",
+      "answer": "(3) One-one and onto",
+      "explanation": "The function must be one-one (injective) to ensure no two students share the same roll number and onto (surjective) to ensure every roll number is assigned to exactly one student.",
+      "reasoning": "A one-one function ensures uniqueness of roll numbers, and an onto function ensures all roll numbers are covered. Together, they guarantee a unique assignment for each student.",
+      "rubric": {
+        "full_marks": "3 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "1 mark for selecting the correct option without explanation."
+      }
+    },
+    {
+      "question_number": "CQ33",
+      "question_type": "MCQ",
+      "competency": "Analysis",
+      "skill_tested": "Identifying properties of relations",
+      "topic": "Types of relations: reflexive, symmetric, transitive and equivalence",
+      "marks": 4,
+      "question": "Consider the relation R defined on the set of integers Z as R = {(a, b) | a - b is divisible by 5}. Which of the following properties does R satisfy? (1) Only reflexive and symmetric (2) Only reflexive and transitive (3) Reflexive, symmetric, and transitive (4) Only symmetric and transitive",
+      "answer": "(3) Reflexive, symmetric, and transitive",
+      "explanation": "R is reflexive because for any integer a, a - a = 0 is divisible by 5. R is symmetric because if a - b is divisible by 5, then b - a is also divisible by 5. R is transitive because if a - b and b - c are divisible by 5, then a - c = (a - b) + (b - c) is also divisible by 5.",
+      "reasoning": "The relation R partitions integers into equivalence classes based on their remainder when divided by 5, satisfying all three properties of an equivalence relation.",
+      "rubric": {
+        "full_marks": "4 marks for selecting the correct option with valid reasoning.",
+        "partial_marks": "2 marks for selecting the correct option with partial explanation."
+      }
+    },
+    {
+      "question_number": "CQ34",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Applying function properties to scenarios",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: {1, 2, 3} → {a, b, c} is defined as f(1) = a, f(2) = b, f(3) = c.\n\nWhich of the following statements is true about f?\n(1) f is one-one but not onto\n(2) f is onto but not one-one\n(3) f is both one-one and onto\n(4) f is neither one-one nor onto",
+      "answer": "(3) f is both one-one and onto",
+      "explanation": "f is one-one because each element in the domain maps to a unique element in the codomain. f is onto because every element in the codomain is mapped to by some element in the domain.",
+      "reasoning": "One-one (injective) means no two domain elements map to the same codomain element. Onto (surjective) means every codomain element is mapped to by at least one domain element.",
+      "rubric": {
+        "full_marks": "3 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "1 mark for selecting the correct option without explanation."
+      }
+    },
+    {
+      "question_number": "CQ35",
+      "question_type": "Reasoning-Based",
+      "competency": "Analysis",
+      "skill_tested": "Logical deduction and conceptual clarity",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Statement: If a relation R on a set A is symmetric and transitive, then it must also be reflexive.\n\nIs the statement true or false? Justify your answer with an example.",
+      "answer": "False",
+      "explanation": "The statement is false. Consider the set A = {1, 2} and the relation R = {(1, 2), (2, 1)}. R is symmetric and transitive but not reflexive because (1, 1) and (2, 2) are not in R.",
+      "reasoning": "Symmetric and transitive properties do not guarantee reflexivity. Reflexivity requires that every element is related to itself, which is not implied by symmetry and transitivity alone.",
+      "rubric": {
+        "full_marks": "4 marks for correctly stating false with valid example and reasoning.",
+        "partial_marks": "2 marks for correctly stating false with partial reasoning."
+      }
+    },
+    {
+      "question_number": "CQ36",
+      "question_type": "Interpretation-Style",
+      "competency": "Comprehension",
+      "skill_tested": "Understanding and interpreting definitions",
+      "topic": "One-one and onto functions",
+      "marks": 3,
+      "question": "A function f: N → N is defined as f(n) = n + 1.\n\nWhich of the following is correct about f?\n(1) f is one-one but not onto\n(2) f is onto but not one-one\n(3) f is both one-one and onto\n(4) f is neither one-one nor onto",
+      "answer": "(1) f is one-one but not onto",
+      "explanation": "f is one-one because if f(a) = f(b), then a + 1 = b + 1 implies a = b. f is not onto because there is no natural number n such that f(n) = 1.",
+      "reasoning": "One-one is satisfied as each input maps to a unique output. Onto is not satisfied because 1 is not in the range of f.",
+      "rubric": {
+        "full_marks": "3 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "1 mark for selecting the correct option without explanation."
+      }
+    },
+    {
+      "question_number": "CQ37",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Applying relation properties to solve problems",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Let R be a relation on the set of real numbers defined by R = {(x, y) | x^2 = y^2}.\n\nWhich property does R satisfy?\n(1) Only reflexive\n(2) Reflexive and symmetric\n(3) Reflexive, symmetric, and transitive\n(4) Only symmetric",
+      "answer": "(3) Reflexive, symmetric, and transitive",
+      "explanation": "R is reflexive because x^2 = x^2 for all x. R is symmetric because if x^2 = y^2, then y^2 = x^2. R is transitive because if x^2 = y^2 and y^2 = z^2, then x^2 = z^2.",
+      "reasoning": "The relation R groups real numbers based on their absolute values. This satisfies all three properties of an equivalence relation.",
+      "rubric": {
+        "full_marks": "3 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "1 mark for selecting the correct option without explanation."
+      }
+    },
+    {
+      "question_number": "CQ38",
+      "question_type": "Reasoning-Based",
+      "competency": "Analysis",
+      "skill_tested": "Logical reasoning and conceptual understanding",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Statement: If a function f: A → B is one-one, then it must be onto.\n\nIs the statement true or false? Justify your answer with an example.",
+      "answer": "False",
+      "explanation": "The statement is false. Consider the function f: {1, 2} → {a, b, c} defined as f(1) = a and f(2) = b. f is one-one but not onto because c is not mapped to by any element in the domain.",
+      "reasoning": "A one-one function ensures that no two domain elements map to the same codomain element, but it does not guarantee that every codomain element is mapped to.",
+      "rubric": {
+        "full_marks": "4 marks for correctly stating false with valid example and reasoning.",
+        "partial_marks": "2 marks for correctly stating false with partial reasoning."
+      }
+    },
+    {
+      "question_number": "CQ39",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying concepts to practical situations",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "In a social media platform, users can follow other users. The relation 'follows' is defined as R = {(a, b) | user a follows user b}.\n\nWhich property must R satisfy to ensure that if user a follows user b, then user b also follows user a?\n(1) Reflexive\n(2) Symmetric\n(3) Transitive\n(4) Equivalence",
+      "answer": "(2) Symmetric",
+      "explanation": "The relation must be symmetric to ensure that if user a follows user b, then user b also follows user a.",
+      "reasoning": "Symmetric property requires that if (a, b) is in the relation, then (b, a) must also be in it. This ensures mutual following.",
+      "rubric": {
+        "full_marks": "3 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "1 mark for selecting the correct option without explanation."
+      }
+    },
+    {
+      "question_number": "CQ40",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Critical thinking and problem-solving",
+      "topic": "One-one and onto functions",
+      "marks": 4,
+      "question": "Consider the function f: R → R defined as f(x) = 2x + 3.\n\nWhich of the following is true about f?\n(1) f is one-one but not onto\n(2) f is onto but not one-one\n(3) f is both one-one and onto\n(4) f is neither one-one nor onto",
+      "answer": "(3) f is both one-one and onto",
+      "explanation": "f is one-one because if f(a) = f(b), then 2a + 3 = 2b + 3 implies a = b. f is onto because for any y ∈ R, there exists x = (y - 3)/2 such that f(x) = y.",
+      "reasoning": "One-one is satisfied as each input maps to a unique output. Onto is satisfied because every real number y can be expressed as f(x) for some x.",
+      "rubric": {
+        "full_marks": "4 marks for selecting the correct option with valid explanation.",
+        "partial_marks": "2 marks for selecting the correct option with partial explanation."
+      }
+    },
+    {
+      "question_number": "CQ41",
+      "question_type": "Assertion-Reason",
+      "competency": "Critical Thinking",
+      "skill_tested": "Analyzing and Evaluating",
+      "topic": "Types of relations",
+      "marks": 4,
+      "question": "Assertion (A): A relation R on a set A is symmetric if (a,b) ∈ R implies (b,a) ∈ R for all a,b ∈ A.\nReason (R): A relation R on a set A is reflexive if (a,a) ∈ R for all a ∈ A.\nChoose the correct option:\n1. Both A and R are true and R is the correct explanation of A.\n2. Both A and R are true but R is not the correct explanation of A.\n3. A is true but R is false.\n4. A is false but R is true.",
+      "answer": "2",
+      "explanation": "The assertion defines a symmetric relation correctly. The reason defines a reflexive relation correctly. However, the reason does not explain the assertion as they are independent properties of relations.",
+      "reasoning": "Symmetric and reflexive relations are distinct properties. The assertion describes symmetry, while the reason describes reflexivity. Hence, both are true but not causally related.",
+      "rubric": {
+        "full_marks": "4 marks for selecting option 2 with correct reasoning.",
+        "partial_marks": "2 marks for selecting option 2 without correct reasoning or partial explanation."
+      }
+    },
+    {
+      "question_number": "CQ42",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying Concepts",
+      "topic": "One to one and onto functions",
+      "marks": 4,
+      "question": "Consider the function f: R -> R defined by f(x) = 2x + 3.\nCase 1: Check if f is one-one (injective).\nCase 2: Check if f is onto (surjective).\nCase 3: Find the inverse function if it exists.\nBased on the cases, answer the following:\nIs f a bijection? Justify your answer.",
+      "answer": "Yes, f is a bijection because it is both one-one and onto.",
+      "explanation": "For one-one: If f(x1) = f(x2), then 2x1 + 3 = 2x2 + 3 implies x1 = x2. Hence, f is injective. For onto: For any y in R, x = (y - 3)/2 exists in R such that f(x) = y. Hence, f is surjective. Since f is both one-one and onto, it is bijective. The inverse function is f^(-1)(x) = (x - 3)/2.",
+      "reasoning": "The function f(x) = 2x + 3 is linear with a non-zero slope, ensuring it is both injective and surjective over the real numbers.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying f as bijective with full justification.",
+        "partial_marks": "2 marks for correctly identifying bijectivity but incomplete justification."
+      }
+    },
+    {
+      "question_number": "CQ43",
+      "question_type": "HOTS",
+      "competency": "Analysis",
+      "skill_tested": "Connecting Concepts",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Let R be a relation on the set of integers Z defined by R = {(a,b) | a - b is divisible by 5}.\nIs R an equivalence relation? Justify your answer by checking reflexivity, symmetry, and transitivity.",
+      "answer": "Yes, R is an equivalence relation.",
+      "explanation": "Reflexive: For any a ∈ Z, a - a = 0 is divisible by 5. Hence, (a,a) ∈ R. Symmetric: If (a,b) ∈ R, then a - b is divisible by 5 ⇒ b - a is divisible by 5 ⇒ (b,a) ∈ R. Transitive: If (a,b) ∈ R and (b,c) ∈ R, then a - b and b - c are divisible by 5 ⇒ a - c = (a - b) + (b - c) is divisible by 5 ⇒ (a,c) ∈ R.",
+      "reasoning": "The relation R satisfies all three properties of an equivalence relation: reflexivity, symmetry, and transitivity.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying R as an equivalence relation with full justification.",
+        "partial_marks": "1 mark for partial justification or missing one property."
+      }
+    },
+    {
+      "question_number": "CQ44",
+      "question_type": "Scenario-Based",
+      "competency": "Application",
+      "skill_tested": "Problem Solving",
+      "topic": "One to one and onto functions",
+      "marks": 4,
+      "question": "A function f: {1,2,3,4} → {1,2,3,4,5} is defined by f(1)=2, f(2)=3, f(3)=4, f(4)=5.\nIs f one-one? Is f onto? Justify your answers.",
+      "answer": "f is one-one but not onto.",
+      "explanation": "One-one: Each element in the domain maps to a unique element in the codomain. Hence, f is injective. Onto: The element 1 in the codomain is not mapped by any element in the domain. Hence, f is not surjective.",
+      "reasoning": "The function is injective because no two domain elements share the same image. However, it is not surjective because the codomain has an element (1) not covered by the function.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying one-one and not onto with full justification.",
+        "partial_marks": "2 marks for correct identification but incomplete reasoning."
+      }
+    },
+    {
+      "question_number": "CQ45",
+      "question_type": "Reasoning-Based",
+      "competency": "Critical Thinking",
+      "skill_tested": "Evaluating Arguments",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Statement: If a relation R on a set A is symmetric and transitive, then it must be reflexive.\nIs the statement true or false? Justify your answer with an example.",
+      "answer": "False",
+      "explanation": "Counterexample: Let A = {1,2} and R = {(1,2), (2,1)}. R is symmetric (if (a,b) ∈ R then (b,a) ∈ R) and transitive (if (a,b) ∈ R and (b,c) ∈ R then (a,c) ∈ R). However, R is not reflexive because (1,1) and (2,2) are not in R.",
+      "reasoning": "The statement is false as shown by the counterexample where symmetry and transitivity do not guarantee reflexivity.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying the statement as false with a valid counterexample and reasoning.",
+        "partial_marks": "1 mark for identifying the statement as false but without a valid example."
+      }
+    },
+    {
+      "question_number": "CQ46",
+      "question_type": "Application-Based",
+      "competency": "Application",
+      "skill_tested": "Using Concepts",
+      "topic": "One to one and onto functions",
+      "marks": 4,
+      "question": "Let f: R → R be defined by f(x) = x^3. Determine if f is one-one and onto. Also, find its inverse function if it exists.",
+      "answer": "f is one-one and onto. The inverse function is f^(-1)(x) = x^(1/3).",
+      "explanation": "One-one: If f(x1) = f(x2), then x1^3 = x2^3 ⇒ x1 = x2. Hence, f is injective. Onto: For any y ∈ R, x = y^(1/3) exists in R such that f(x) = y. Hence, f is surjective. The inverse function is f^(-1)(x) = x^(1/3).",
+      "reasoning": "The cubic function is strictly increasing, ensuring it is both injective and surjective over the real numbers. The inverse is the cube root function.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying f as bijective and providing the inverse function.",
+        "partial_marks": "2 marks for correctly identifying bijectivity but missing the inverse function."
+      }
+    },
+    {
+      "question_number": "CQ47",
+      "question_type": "Interpretation-Style",
+      "competency": "Analysis",
+      "skill_tested": "Interpreting Data",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Given a relation R on the set {a,b,c} defined by R = {(a,a), (b,b), (c,c), (a,b), (b,a)}.\nIs R reflexive? Is R symmetric? Justify your answers.",
+      "answer": "R is reflexive and symmetric.",
+      "explanation": "Reflexive: (a,a), (b,b), (c,c) are in R. Hence, R is reflexive. Symmetric: (a,b) ∈ R ⇒ (b,a) ∈ R and vice versa. Hence, R is symmetric.",
+      "reasoning": "The relation includes all diagonal elements (reflexivity) and pairs are reciprocated (symmetry).",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying reflexivity and symmetry with full justification.",
+        "partial_marks": "1 mark for partial identification or missing justification."
+      }
+    },
+    {
+      "question_number": "CQ48",
+      "question_type": "HOTS",
+      "competency": "Evaluation",
+      "skill_tested": "Critical thinking and problem-solving",
+      "topic": "One to one and onto functions",
+      "marks": 4,
+      "question": "Let f: A -> B and g: B -> C be two functions. If both f and g are one-one, prove that the composite function g ∘ f is also one-one. If both f and g are onto, prove that g ∘ f is also onto.",
+      "answer": "If f and g are one-one, then g ∘ f is one-one. If f and g are onto, then g ∘ f is onto.",
+      "explanation": "One-one: Let (g ∘ f)(x1) = (g ∘ f)(x2). Then g(f(x1)) = g(f(x2)) implies f(x1) = f(x2) (since g is one-one) implies x1 = x2 (since f is one-one). Hence, g ∘ f is one-one. Onto: For any z in C, since g is onto, there exists y in B such that g(y) = z. Since f is onto, there exists x in A such that f(x) = y. Thus, (g ∘ f)(x) = z. Hence, g ∘ f is onto.",
+      "reasoning": "The composition of one-one functions preserves injectivity, and the composition of onto functions preserves surjectivity.",
+      "rubric": {
+        "full_marks": "4 marks for correct proofs for both one-one and onto properties.",
+        "partial_marks": "2 marks for correct proof for one property only."
+      }
+    },
+    {
+      "question_number": "CQ49",
+      "question_type": "Case-Based",
+      "competency": "Application",
+      "skill_tested": "Applying Concepts",
+      "topic": "Types of relations",
+      "marks": 3,
+      "question": "Consider the relation R on the set of real numbers R defined by R = {(x,y) | x^2 + y^2 = 1}.\nIs R reflexive? Is R symmetric? Justify your answers.",
+      "answer": "R is symmetric but not reflexive.",
+      "explanation": "Reflexive: For x = 1, (1,1) ∉ R because 1^2 + 1^2 = 2 ≠ 1. Hence, R is not reflexive. Symmetric: If (x,y) ∈ R, then x^2 + y^2 = 1 ⇒ y^2 + x^2 = 1 ⇒ (y,x) ∈ R. Hence, R is symmetric.",
+      "reasoning": "The relation is symmetric because the equation is symmetric in x and y, but not reflexive as not all elements satisfy x^2 + x^2 = 1.",
+      "rubric": {
+        "full_marks": "3 marks for correctly identifying symmetry and lack of reflexivity with full justification.",
+        "partial_marks": "1 mark for partial identification or missing justification."
+      }
+    },
+    {
+      "question_number": "CQ50",
+      "question_type": "Reasoning-Based",
+      "competency": "Critical Thinking",
+      "skill_tested": "Evaluating Arguments",
+      "topic": "One to one and onto functions",
+      "marks": 4,
+      "question": "Statement 1: A function f: A → B is one-one if and only if no two distinct elements in A have the same image in B.\nStatement 2: A function f: A → B is onto if and only if every element in B is the image of some element in A.\nAre the statements true? Justify your answers.",
+      "answer": "Both statements are true.",
+      "explanation": "Statement 1: By definition, a function is one-one (injective) if distinct elements in the domain map to distinct elements in the codomain. Statement 2: By definition, a function is onto (surjective) if every element in the codomain is mapped by some element in the domain.",
+      "reasoning": "The statements directly reflect the standard definitions of one-one and onto functions.",
+      "rubric": {
+        "full_marks": "4 marks for correctly identifying both statements as true with full justification.",
+        "partial_marks": "2 marks for identifying both as true but with incomplete reasoning."
+      }
+    }
+  ]
+}
